@@ -1,0 +1,431 @@
+IDhistorico,IDfuncionario,IDcargo_antigo,IDcargo_novo,salario_antigo,salario_novo,data_modificacao,motivo
+1,2,1,2,1977.08,2217.88,2024-01-29,Promoção por tempo de casa
+2,4,2,3,2418.15,3698.14,2021-08-18,Resultado de avaliação de desempenho
+3,8,34,35,6679.91,10599.45,2020-09-28,Resultado de avaliação de desempenho
+4,10,2,3,2254.98,3163.4,2022-02-26,Promoção por mérito
+5,11,13,14,3687.44,5764.28,2022-05-04,Resultado de avaliação de desempenho
+6,14,13,14,4329.76,5142.65,2021-11-06,Promoção por tempo de casa
+7,18,7,8,2747.95,4153.82,2020-05-31,Promoção por tempo de casa
+8,21,29,30,2770.93,4239.49,2023-07-19,Resultado de avaliação de desempenho
+9,21,30,31,4884.56,6747.5,2024-07-05,Reestruturação de cargos
+10,23,19,20,4717.71,5747.69,2023-10-16,Reestruturação de cargos
+11,24,18,19,2567.86,4598.49,2022-08-18,Promoção por tempo de casa
+12,29,8,9,3216.89,5510.05,2023-04-14,Promoção por mérito
+13,31,1,2,2143.23,2539.64,2021-05-08,Promoção por tempo de casa
+14,31,2,3,2307.18,3958.35,2023-10-28,Resultado de avaliação de desempenho
+15,31,3,4,3057.16,5664.7,2024-12-16,Promoção por tempo de casa
+16,33,25,26,2920.17,3863.36,2021-11-15,Resultado de avaliação de desempenho
+17,33,26,27,4796.74,5989.28,2023-04-19,Promoção por mérito
+18,33,27,28,6563.15,10658.55,2024-04-08,Reestruturação de cargos
+19,36,8,9,3869.0,4843.67,2022-08-13,Reestruturação de cargos
+20,36,9,10,5658.26,6296.69,2024-11-17,Reestruturação de cargos
+21,40,30,31,4491.65,6263.08,2019-09-06,Reestruturação de cargos
+22,40,31,32,6495.96,9037.26,2022-10-31,Promoção por tempo de casa
+23,45,1,2,1818.01,2743.2,2023-04-12,Reestruturação de cargos
+24,50,29,30,2214.13,4430.99,2023-08-06,Promoção por mérito
+25,52,25,26,2542.61,3525.36,2023-02-09,Promoção por mérito
+26,52,26,27,4364.35,6033.61,2024-06-21,Resultado de avaliação de desempenho
+27,55,5,6,7901.72,13144.86,2021-10-17,Resultado de avaliação de desempenho
+28,56,15,16,7606.86,10153.03,2023-06-15,Promoção por tempo de casa
+29,57,12,13,3266.66,3885.2,2020-10-22,Promoção por mérito
+30,58,2,3,2637.38,3089.81,2021-07-10,Reestruturação de cargos
+31,58,3,4,3073.29,5807.68,2022-10-22,Promoção por tempo de casa
+32,61,1,2,2012.79,2588.36,2022-07-16,Resultado de avaliação de desempenho
+33,61,2,3,2221.8,3174.03,2024-09-26,Resultado de avaliação de desempenho
+34,63,17,18,1938.79,3034.99,2024-03-25,Promoção por tempo de casa
+35,64,17,18,2258.78,2474.71,2024-12-01,Resultado de avaliação de desempenho
+36,75,12,13,3279.46,4400.11,2022-10-31,Reestruturação de cargos
+37,75,13,14,3703.02,5785.1,2024-08-14,Promoção por mérito
+38,78,17,18,2203.27,2532.04,2024-01-30,Reestruturação de cargos
+39,79,29,30,2126.83,4494.5,2024-03-04,Promoção por mérito
+40,81,4,5,5408.43,7843.13,2024-04-18,Reestruturação de cargos
+41,87,18,19,2771.41,5194.34,2023-12-11,Reestruturação de cargos
+42,89,2,3,2440.55,3572.4,2023-01-02,Resultado de avaliação de desempenho
+43,89,3,4,3923.36,5689.61,2024-08-08,Promoção por mérito
+44,90,17,18,2055.98,3135.69,2024-01-24,Promoção por mérito
+45,91,3,4,3406.71,6246.1,2020-02-28,Reestruturação de cargos
+46,92,7,8,2526.34,3578.99,2023-01-01,Resultado de avaliação de desempenho
+47,95,7,8,2576.94,3834.99,2022-11-23,Reestruturação de cargos
+48,95,8,9,3337.35,5172.26,2023-11-28,Resultado de avaliação de desempenho
+49,96,1,2,1948.38,2421.41,2024-10-20,Resultado de avaliação de desempenho
+50,98,2,3,2517.41,3950.88,2020-10-15,Resultado de avaliação de desempenho
+51,99,1,2,1893.91,2656.12,2021-10-03,Promoção por mérito
+52,104,2,3,2658.07,3949.13,2022-11-18,Resultado de avaliação de desempenho
+53,105,13,14,3748.01,4838.53,2024-05-23,Reestruturação de cargos
+54,109,3,4,3257.4,5106.77,2023-11-05,Promoção por mérito
+55,112,7,8,2912.36,3504.09,2023-05-04,Promoção por tempo de casa
+56,116,12,13,2958.49,3991.73,2023-10-09,Reestruturação de cargos
+57,119,25,26,2316.88,3571.62,2023-05-19,Reestruturação de cargos
+58,119,26,27,4250.76,5502.3,2024-07-09,Promoção por tempo de casa
+59,120,12,13,3491.83,3942.04,2021-08-20,Reestruturação de cargos
+60,121,3,4,3997.71,5727.07,2023-12-24,Resultado de avaliação de desempenho
+61,122,1,2,2144.17,2531.35,2020-01-25,Promoção por mérito
+62,124,7,8,2634.9,3672.22,2024-01-22,Resultado de avaliação de desempenho
+63,125,13,14,3631.91,4704.76,2023-04-14,Promoção por tempo de casa
+64,126,2,3,2366.88,3267.17,2021-10-07,Resultado de avaliação de desempenho
+65,129,25,26,2653.26,3977.26,2024-11-20,Promoção por mérito
+66,130,33,34,5272.72,6344.4,2023-06-15,Resultado de avaliação de desempenho
+67,130,34,35,6999.96,9956.06,2024-06-06,Resultado de avaliação de desempenho
+68,132,17,18,1998.46,2923.83,2019-11-16,Reestruturação de cargos
+69,139,7,8,2555.22,3432.19,2024-04-09,Promoção por tempo de casa
+70,141,12,13,2932.41,3924.31,2023-09-13,Reestruturação de cargos
+71,142,1,2,1889.13,2342.32,2021-05-02,Reestruturação de cargos
+72,143,4,5,5285.74,8316.46,2019-01-19,Resultado de avaliação de desempenho
+73,145,22,23,3033.49,5028.48,2024-01-21,Promoção por tempo de casa
+74,146,22,23,3265.12,4705.17,2024-03-12,Promoção por tempo de casa
+75,148,2,3,2628.52,3876.46,2024-02-13,Resultado de avaliação de desempenho
+76,155,3,4,3552.17,6352.41,2018-07-08,Reestruturação de cargos
+77,155,4,5,6066.13,7608.73,2019-08-08,Promoção por tempo de casa
+78,171,17,18,2121.94,3033.1,2021-11-20,Reestruturação de cargos
+79,171,18,19,3157.8,4245.05,2023-01-03,Reestruturação de cargos
+80,171,19,20,4633.19,6327.0,2024-03-24,Reestruturação de cargos
+81,172,1,2,2148.86,2449.59,2024-07-01,Promoção por tempo de casa
+82,174,1,2,1854.52,2280.67,2020-03-12,Resultado de avaliação de desempenho
+83,174,2,3,2544.17,3811.77,2021-02-24,Promoção por mérito
+84,177,8,9,3608.29,5025.17,2021-01-12,Resultado de avaliação de desempenho
+85,178,22,23,3900.9,5961.82,2024-09-02,Resultado de avaliação de desempenho
+86,181,12,13,3226.77,3953.65,2023-09-25,Reestruturação de cargos
+87,183,1,2,1869.42,2454.41,2022-03-06,Reestruturação de cargos
+88,190,22,23,3170.63,5748.04,2023-05-11,Promoção por mérito
+89,195,12,13,3120.92,4181.13,2024-07-11,Promoção por mérito
+90,196,25,26,2729.53,3726.44,2023-01-28,Promoção por tempo de casa
+91,199,14,15,5874.44,6517.89,2023-12-21,Resultado de avaliação de desempenho
+92,199,15,16,7459.29,12955.68,2024-12-11,Promoção por mérito
+93,201,1,2,2129.94,2448.35,2022-11-23,Promoção por tempo de casa
+94,201,2,3,2755.4,3504.55,2024-03-31,Promoção por mérito
+95,202,7,8,2875.78,3358.75,2021-05-07,Resultado de avaliação de desempenho
+96,207,33,34,5633.32,6120.31,2022-08-25,Reestruturação de cargos
+97,207,34,35,7155.83,10274.75,2023-09-05,Reestruturação de cargos
+98,207,35,36,10137.83,12560.72,2024-09-08,Promoção por tempo de casa
+99,210,18,19,3035.54,4149.59,2021-02-28,Promoção por mérito
+100,210,19,20,4128.93,6427.05,2022-06-29,Promoção por mérito
+101,211,22,23,3041.96,4748.31,2023-02-24,Reestruturação de cargos
+102,214,7,8,2535.0,4116.33,2022-11-19,Promoção por mérito
+103,214,8,9,3654.41,5667.19,2024-08-24,Promoção por mérito
+104,225,4,5,5477.51,7135.36,2024-08-20,Promoção por mérito
+105,229,2,3,2649.06,3943.61,2022-05-14,Promoção por tempo de casa
+106,234,10,11,6785.73,10721.83,2022-07-11,Promoção por tempo de casa
+107,235,1,2,2071.65,2630.6,2024-11-25,Reestruturação de cargos
+108,236,18,19,2992.03,4002.26,2021-01-21,Promoção por tempo de casa
+109,236,19,20,4303.54,6422.28,2023-01-20,Reestruturação de cargos
+110,238,2,3,2382.84,3678.09,2017-07-01,Resultado de avaliação de desempenho
+111,241,4,5,6206.66,7051.83,2022-07-23,Promoção por mérito
+112,246,34,35,8298.27,8710.21,2024-01-23,Reestruturação de cargos
+113,247,9,10,5435.87,6855.66,2023-03-19,Resultado de avaliação de desempenho
+114,247,10,11,6140.71,10519.08,2024-06-22,Promoção por tempo de casa
+115,248,17,18,2048.47,3015.33,2021-04-12,Reestruturação de cargos
+116,255,13,14,3517.54,5650.44,2024-01-18,Promoção por mérito
+117,259,22,23,3027.78,4659.28,2022-11-19,Reestruturação de cargos
+118,262,7,8,2725.81,3508.54,2018-09-17,Resultado de avaliação de desempenho
+119,264,17,18,2041.33,2829.35,2024-12-30,Resultado de avaliação de desempenho
+120,265,1,2,2058.3,2227.15,2023-09-23,Promoção por tempo de casa
+121,271,13,14,4163.25,4949.69,2022-11-29,Promoção por mérito
+122,274,13,14,3723.04,5661.91,2019-10-05,Promoção por mérito
+123,275,13,14,4204.37,4786.18,2021-09-04,Promoção por tempo de casa
+124,277,17,18,2310.3,2848.71,2022-10-06,Promoção por mérito
+125,279,18,19,2636.86,4915.11,2023-11-13,Promoção por mérito
+126,281,2,3,2794.86,3297.95,2023-03-05,Promoção por mérito
+127,281,3,4,3103.98,5874.27,2024-02-04,Reestruturação de cargos
+128,281,4,5,5393.22,8590.81,2024-12-30,Promoção por mérito
+129,282,3,4,3042.58,5582.4,2020-11-27,Resultado de avaliação de desempenho
+130,282,4,5,5663.37,8048.83,2023-09-12,Promoção por tempo de casa
+131,282,5,6,8663.82,14273.51,2024-08-07,Reestruturação de cargos
+132,286,2,3,2461.21,3129.3,2022-05-03,Reestruturação de cargos
+133,286,3,4,3658.5,5167.69,2023-05-28,Promoção por tempo de casa
+134,286,4,5,6072.29,8955.82,2024-09-21,Resultado de avaliação de desempenho
+135,288,22,23,3305.64,4848.33,2019-01-22,Promoção por mérito
+136,290,30,31,4693.76,5513.9,2021-11-16,Promoção por mérito
+137,291,12,13,2863.03,4438.56,2022-10-12,Resultado de avaliação de desempenho
+138,292,1,2,2037.62,2567.78,2022-04-15,Promoção por mérito
+139,292,2,3,2591.01,3648.29,2024-11-24,Promoção por tempo de casa
+140,296,12,13,3086.87,3761.55,2024-10-26,Promoção por tempo de casa
+141,301,1,2,1877.36,2237.05,2023-07-07,Resultado de avaliação de desempenho
+142,302,3,4,3631.81,5662.76,2024-12-20,Reestruturação de cargos
+143,305,1,2,2019.93,2620.23,2020-03-18,Promoção por mérito
+144,310,1,2,2136.98,2526.67,2023-07-01,Promoção por tempo de casa
+145,313,1,2,1980.44,2621.97,2019-12-25,Resultado de avaliação de desempenho
+146,315,22,23,3857.79,4978.36,2020-12-04,Promoção por tempo de casa
+147,318,17,18,2203.9,3106.21,2023-03-11,Promoção por tempo de casa
+148,318,18,19,2571.59,4478.1,2024-08-19,Resultado de avaliação de desempenho
+149,320,29,30,2268.98,4951.68,2024-02-03,Promoção por mérito
+150,331,17,18,1893.03,2511.97,2022-11-29,Promoção por tempo de casa
+151,333,8,9,3352.35,4847.15,2023-10-31,Promoção por tempo de casa
+152,338,29,30,2750.32,3864.81,2024-03-27,Promoção por mérito
+153,339,17,18,2190.39,2737.99,2022-10-30,Reestruturação de cargos
+154,339,18,19,3060.42,4250.57,2024-01-01,Promoção por mérito
+155,339,19,20,5284.45,6639.38,2024-12-02,Reestruturação de cargos
+156,341,14,15,5200.63,6190.72,2020-03-11,Resultado de avaliação de desempenho
+157,346,34,35,8559.69,9502.38,2024-01-01,Promoção por tempo de casa
+158,347,1,2,1871.28,2568.32,2024-02-20,Promoção por mérito
+159,352,1,2,2013.55,2532.84,2022-07-16,Promoção por tempo de casa
+160,353,1,2,1855.35,2394.66,2018-02-04,Resultado de avaliação de desempenho
+161,354,2,3,2395.69,3602.34,2023-07-18,Resultado de avaliação de desempenho
+162,354,3,4,3628.27,6357.81,2024-09-07,Promoção por mérito
+163,358,25,26,2414.49,4145.92,2022-10-07,Resultado de avaliação de desempenho
+164,369,13,14,4062.44,4831.55,2021-05-30,Resultado de avaliação de desempenho
+165,374,29,30,2220.64,4273.99,2022-11-20,Promoção por tempo de casa
+166,380,18,19,3071.12,5378.02,2024-08-21,Reestruturação de cargos
+167,388,2,3,2675.4,3041.61,2021-11-27,Promoção por tempo de casa
+168,396,1,2,2134.28,2576.69,2022-08-20,Promoção por mérito
+169,398,2,3,2440.13,3732.72,2024-04-07,Promoção por mérito
+170,403,3,4,3520.08,6314.89,2024-09-29,Promoção por tempo de casa
+171,404,17,18,2133.33,2441.43,2023-07-17,Promoção por mérito
+172,410,1,2,2133.36,2611.94,2020-10-23,Promoção por mérito
+173,411,2,3,2208.74,3351.54,2021-10-03,Resultado de avaliação de desempenho
+174,414,1,2,1937.97,2670.28,2024-05-10,Resultado de avaliação de desempenho
+175,417,1,2,1942.36,2208.28,2024-01-15,Promoção por tempo de casa
+176,420,22,23,3261.06,5086.1,2023-07-05,Promoção por tempo de casa
+177,425,2,3,2501.59,3576.65,2022-08-12,Resultado de avaliação de desempenho
+178,440,1,2,2155.42,2340.17,2022-08-09,Promoção por mérito
+179,443,25,26,2305.22,3560.49,2021-05-23,Promoção por mérito
+180,445,7,8,3168.28,3948.08,2021-10-22,Resultado de avaliação de desempenho
+181,449,1,2,1951.13,2300.79,2021-12-23,Promoção por tempo de casa
+182,450,1,2,2148.9,2303.68,2023-11-22,Promoção por tempo de casa
+183,451,1,2,1873.69,2570.19,2021-03-18,Promoção por tempo de casa
+184,453,5,6,8295.03,13174.63,2024-10-01,Reestruturação de cargos
+185,454,12,13,3015.11,4412.68,2023-04-22,Resultado de avaliação de desempenho
+186,456,1,2,2038.92,2339.66,2022-03-15,Resultado de avaliação de desempenho
+187,457,13,14,4034.38,5605.59,2024-01-04,Reestruturação de cargos
+188,458,1,2,1933.21,2408.62,2020-04-27,Promoção por mérito
+189,458,2,3,2299.73,3845.22,2022-11-01,Promoção por mérito
+190,459,19,20,4987.62,5542.31,2023-08-17,Promoção por mérito
+191,463,29,30,2775.93,4241.98,2019-04-28,Resultado de avaliação de desempenho
+192,463,30,31,4658.6,6769.72,2023-10-11,Promoção por tempo de casa
+193,467,2,3,2550.67,3948.79,2022-04-22,Reestruturação de cargos
+194,470,1,2,1846.26,2501.41,2022-03-12,Resultado de avaliação de desempenho
+195,470,2,3,2420.95,3639.1,2024-03-26,Promoção por mérito
+196,471,17,18,2117.46,3029.62,2017-07-02,Promoção por mérito
+197,473,9,10,4960.88,6476.45,2023-10-27,Resultado de avaliação de desempenho
+198,483,25,26,2295.27,3726.7,2023-01-14,Reestruturação de cargos
+199,489,17,18,1821.99,2585.09,2023-12-09,Promoção por mérito
+200,489,18,19,2577.8,4130.54,2024-11-16,Promoção por mérito
+201,490,9,10,5532.57,6679.83,2018-12-07,Promoção por tempo de casa
+202,492,25,26,2949.07,4269.47,2022-03-21,Promoção por tempo de casa
+203,492,26,27,4718.13,7255.79,2024-04-26,Promoção por mérito
+204,494,3,4,3009.64,6035.77,2024-12-30,Resultado de avaliação de desempenho
+205,497,1,2,1963.44,2587.33,2023-07-28,Promoção por tempo de casa
+206,504,26,27,4034.36,5928.64,2024-04-23,Resultado de avaliação de desempenho
+207,505,17,18,2097.94,3091.7,2021-04-12,Resultado de avaliação de desempenho
+208,508,18,19,2871.08,4595.73,2021-06-11,Promoção por mérito
+209,512,13,14,4388.66,5521.13,2024-08-11,Resultado de avaliação de desempenho
+210,513,29,30,2487.67,4605.1,2021-01-16,Promoção por mérito
+211,515,17,18,2004.17,2635.03,2024-07-20,Promoção por tempo de casa
+212,518,25,26,2330.98,4799.59,2024-02-09,Promoção por mérito
+213,520,1,2,1916.2,2541.64,2024-05-12,Reestruturação de cargos
+214,522,2,3,2665.89,3168.61,2023-11-01,Reestruturação de cargos
+215,527,12,13,3106.63,3933.67,2022-07-24,Reestruturação de cargos
+216,530,2,3,2511.94,3945.45,2023-10-22,Promoção por mérito
+217,530,3,4,3842.59,5383.68,2024-12-21,Promoção por mérito
+218,535,1,2,2128.0,2321.0,2021-11-29,Reestruturação de cargos
+219,537,29,30,2369.7,4889.35,2022-12-23,Reestruturação de cargos
+220,537,30,31,4873.86,6503.53,2023-12-29,Reestruturação de cargos
+221,547,22,23,3994.91,5347.52,2024-03-10,Promoção por mérito
+222,548,1,2,1811.87,2349.15,2024-10-16,Reestruturação de cargos
+223,552,7,8,3084.0,3288.02,2024-09-02,Promoção por mérito
+224,557,1,2,2029.14,2707.55,2023-12-19,Promoção por mérito
+225,557,2,3,2467.18,3964.43,2024-12-29,Promoção por mérito
+226,566,8,9,3828.0,5321.71,2024-11-24,Reestruturação de cargos
+227,569,7,8,2508.32,3867.16,2024-12-26,Reestruturação de cargos
+228,570,1,2,1848.74,2344.68,2018-04-27,Promoção por mérito
+229,570,2,3,2206.26,3808.3,2020-08-01,Promoção por tempo de casa
+230,574,8,9,3443.35,5544.19,2021-11-10,Resultado de avaliação de desempenho
+231,576,23,24,5783.38,8659.97,2024-12-30,Promoção por mérito
+232,577,2,3,2379.6,3193.5,2020-05-30,Resultado de avaliação de desempenho
+233,578,34,35,8798.0,8358.06,2023-08-19,Resultado de avaliação de desempenho
+234,579,2,3,2749.01,3005.65,2024-11-18,Promoção por mérito
+235,580,29,30,2479.67,4660.49,2024-06-03,Promoção por tempo de casa
+236,581,2,3,2236.21,3525.4,2024-06-22,Promoção por mérito
+237,589,23,24,5175.54,7848.42,2022-06-25,Promoção por tempo de casa
+238,590,34,35,8461.23,9939.68,2024-12-30,Promoção por tempo de casa
+239,594,1,2,1951.93,2347.66,2019-05-22,Promoção por mérito
+240,594,2,3,2596.01,3357.7,2020-11-09,Promoção por tempo de casa
+241,597,19,20,4632.74,6692.53,2023-09-11,Resultado de avaliação de desempenho
+242,600,1,2,1951.08,2351.65,2019-11-09,Reestruturação de cargos
+243,601,1,2,1830.62,2735.98,2023-12-28,Resultado de avaliação de desempenho
+244,601,2,3,2775.34,3990.08,2024-12-18,Reestruturação de cargos
+245,610,12,13,2826.23,4498.73,2024-05-29,Promoção por mérito
+246,611,1,2,1857.08,2451.82,2018-06-30,Resultado de avaliação de desempenho
+247,611,2,3,2280.59,3733.23,2020-11-16,Promoção por mérito
+248,612,1,2,1981.32,2597.61,2024-10-06,Promoção por tempo de casa
+249,614,7,8,2515.13,3418.82,2024-09-11,Resultado de avaliação de desempenho
+250,617,12,13,3286.62,3878.52,2024-08-05,Promoção por mérito
+251,618,4,5,6145.3,7445.8,2023-11-13,Reestruturação de cargos
+252,632,1,2,2138.34,2273.97,2023-05-18,Reestruturação de cargos
+253,632,2,3,2732.96,3789.56,2024-06-20,Promoção por mérito
+254,633,18,19,3167.88,4146.58,2022-11-09,Promoção por mérito
+255,642,29,30,2472.52,3596.12,2022-03-24,Promoção por mérito
+256,650,7,8,2814.65,3703.17,2023-07-17,Reestruturação de cargos
+257,651,25,26,2953.66,4023.66,2021-03-14,Resultado de avaliação de desempenho
+258,651,26,27,4953.99,6649.79,2022-09-25,Promoção por tempo de casa
+259,655,1,2,1827.13,2708.43,2019-02-15,Promoção por tempo de casa
+260,655,2,3,2736.66,3341.99,2021-06-30,Promoção por mérito
+261,658,3,4,3268.53,6013.72,2023-10-18,Reestruturação de cargos
+262,659,30,31,4242.12,6056.79,2024-05-10,Reestruturação de cargos
+263,661,1,2,2136.08,2453.91,2019-12-17,Promoção por mérito
+264,665,1,2,2100.26,2526.39,2020-11-05,Resultado de avaliação de desempenho
+265,665,2,3,2216.9,3372.31,2022-07-23,Resultado de avaliação de desempenho
+266,673,17,18,1846.88,2462.73,2022-03-17,Resultado de avaliação de desempenho
+267,676,12,13,2920.67,4387.69,2024-12-30,Promoção por mérito
+268,680,14,15,4648.83,6618.74,2024-12-30,Resultado de avaliação de desempenho
+269,681,2,3,2527.69,3028.57,2021-09-27,Resultado de avaliação de desempenho
+270,685,7,8,2734.65,3459.81,2023-09-09,Promoção por tempo de casa
+271,691,2,3,2403.38,3475.8,2018-06-28,Reestruturação de cargos
+272,691,3,4,3030.03,5273.61,2019-07-03,Promoção por mérito
+273,692,1,2,2186.28,2312.67,2024-12-03,Promoção por mérito
+274,695,8,9,3952.64,4995.37,2019-08-28,Promoção por mérito
+275,698,8,9,3740.54,5281.71,2022-10-11,Resultado de avaliação de desempenho
+276,702,18,19,2548.51,4232.49,2020-06-27,Promoção por mérito
+277,710,4,5,5166.44,8638.1,2024-03-02,Promoção por tempo de casa
+278,713,1,2,1902.73,2433.16,2024-01-27,Promoção por tempo de casa
+279,716,22,23,3293.14,4587.45,2023-09-05,Promoção por tempo de casa
+280,717,4,5,5023.1,8921.17,2022-06-29,Reestruturação de cargos
+281,718,1,2,2102.13,2349.26,2021-12-07,Promoção por tempo de casa
+282,723,4,5,6196.75,7895.0,2021-11-27,Resultado de avaliação de desempenho
+283,730,19,20,5384.42,6001.58,2022-11-01,Resultado de avaliação de desempenho
+284,738,1,2,1943.64,2419.16,2024-05-18,Reestruturação de cargos
+285,743,17,18,2148.87,2898.43,2024-11-19,Promoção por mérito
+286,744,13,14,4493.37,4565.22,2022-02-11,Reestruturação de cargos
+287,753,25,26,2999.3,4126.0,2023-10-23,Promoção por mérito
+288,755,25,26,2608.94,4557.7,2021-11-09,Promoção por tempo de casa
+289,756,3,4,3109.54,5048.79,2018-08-27,Reestruturação de cargos
+290,756,4,5,5929.57,8834.22,2022-09-21,Promoção por tempo de casa
+291,767,29,30,2102.29,4093.42,2024-11-28,Promoção por tempo de casa
+292,773,17,18,2102.5,2468.25,2021-06-06,Promoção por mérito
+293,775,25,26,2419.46,3781.24,2021-03-17,Promoção por mérito
+294,775,26,27,3752.26,5824.25,2023-11-24,Promoção por tempo de casa
+295,776,1,2,2146.49,2415.57,2024-01-17,Reestruturação de cargos
+296,776,2,3,2200.89,3960.97,2024-12-16,Promoção por tempo de casa
+297,778,22,23,3376.9,5240.2,2024-12-16,Reestruturação de cargos
+298,781,12,13,2803.38,3831.11,2024-04-25,Promoção por mérito
+299,783,29,30,2463.72,4040.28,2018-03-16,Promoção por mérito
+300,784,25,26,2856.32,3708.3,2023-09-15,Resultado de avaliação de desempenho
+301,784,26,27,3802.31,7016.88,2024-09-17,Resultado de avaliação de desempenho
+302,787,17,18,2244.01,2894.22,2023-11-21,Resultado de avaliação de desempenho
+303,787,18,19,2407.13,4640.58,2024-12-13,Reestruturação de cargos
+304,794,26,27,4082.76,6791.3,2021-07-15,Promoção por mérito
+305,803,2,3,2249.49,3098.25,2024-10-20,Promoção por mérito
+306,805,23,24,5332.94,7666.58,2024-10-31,Reestruturação de cargos
+307,807,8,9,3350.08,5506.69,2022-01-15,Promoção por mérito
+308,808,29,30,2009.63,3653.56,2024-12-04,Reestruturação de cargos
+309,813,30,31,4915.17,6198.54,2022-02-24,Reestruturação de cargos
+310,815,1,2,1976.65,2629.67,2022-01-23,Promoção por mérito
+311,815,2,3,2235.14,3137.95,2023-07-14,Promoção por mérito
+312,815,3,4,3810.11,5925.41,2024-09-26,Promoção por mérito
+313,817,8,9,3713.34,4923.39,2023-12-28,Reestruturação de cargos
+314,819,7,8,2523.58,3438.58,2023-06-11,Reestruturação de cargos
+315,821,1,2,2075.53,2303.85,2020-09-18,Promoção por tempo de casa
+316,828,8,9,3544.44,5778.76,2022-04-16,Resultado de avaliação de desempenho
+317,830,7,8,2933.83,3825.21,2022-02-01,Promoção por tempo de casa
+318,833,2,3,2306.01,3631.55,2018-08-18,Reestruturação de cargos
+319,833,3,4,3345.95,5986.89,2023-01-20,Promoção por mérito
+320,834,25,26,2906.7,3591.25,2024-01-11,Promoção por tempo de casa
+321,834,26,27,3828.59,6890.78,2024-12-09,Reestruturação de cargos
+322,835,12,13,2889.45,3855.31,2022-02-21,Promoção por tempo de casa
+323,837,1,2,2151.59,2421.15,2024-04-30,Promoção por tempo de casa
+324,838,17,18,1841.19,3087.48,2024-07-05,Promoção por mérito
+325,841,7,8,2508.07,3933.81,2022-12-16,Resultado de avaliação de desempenho
+326,848,22,23,3970.65,5119.42,2019-10-30,Reestruturação de cargos
+327,852,2,3,2379.91,3382.0,2024-08-16,Promoção por mérito
+328,853,29,30,2005.47,4934.28,2024-01-30,Resultado de avaliação de desempenho
+329,858,1,2,1893.95,2736.38,2023-12-27,Resultado de avaliação de desempenho
+330,859,1,2,2176.08,2654.12,2021-02-22,Promoção por tempo de casa
+331,859,2,3,2695.63,3668.18,2022-07-10,Promoção por tempo de casa
+332,859,3,4,3394.24,5194.86,2023-11-19,Promoção por mérito
+333,864,1,2,2113.27,2747.57,2023-09-22,Promoção por tempo de casa
+334,867,29,30,2707.1,4154.09,2024-03-13,Resultado de avaliação de desempenho
+335,869,13,14,3973.3,5744.8,2019-04-26,Promoção por tempo de casa
+336,869,14,15,5367.27,7278.22,2023-09-19,Reestruturação de cargos
+337,869,15,16,6030.09,10362.67,2024-10-28,Resultado de avaliação de desempenho
+338,875,25,26,2300.44,4611.58,2019-05-06,Reestruturação de cargos
+339,884,2,3,2290.49,3772.56,2019-07-25,Reestruturação de cargos
+340,886,10,11,6626.81,12508.77,2024-12-09,Promoção por tempo de casa
+341,888,2,3,2210.32,3659.33,2019-06-05,Resultado de avaliação de desempenho
+342,891,1,2,1840.43,2626.15,2022-12-21,Resultado de avaliação de desempenho
+343,891,2,3,2664.47,3924.86,2024-01-18,Promoção por mérito
+344,892,3,4,3857.17,6082.1,2021-08-13,Resultado de avaliação de desempenho
+345,893,2,3,2552.06,3326.13,2023-05-11,Reestruturação de cargos
+346,898,31,32,6305.26,11312.49,2022-07-31,Resultado de avaliação de desempenho
+347,903,1,2,2197.19,2309.05,2023-12-04,Promoção por tempo de casa
+348,903,2,3,2689.11,3693.16,2024-11-10,Reestruturação de cargos
+349,910,1,2,2083.29,2622.92,2024-11-16,Promoção por mérito
+350,914,7,8,2570.34,3929.98,2024-01-15,Resultado de avaliação de desempenho
+351,914,8,9,3252.87,5849.18,2024-12-14,Promoção por mérito
+352,917,8,9,3750.76,5388.34,2020-10-11,Promoção por mérito
+353,917,9,10,4620.27,6281.03,2024-03-08,Reestruturação de cargos
+354,918,29,30,2735.19,4130.19,2021-11-03,Resultado de avaliação de desempenho
+355,921,13,14,4089.69,5199.95,2022-03-24,Resultado de avaliação de desempenho
+356,921,14,15,4568.38,6612.99,2023-05-29,Promoção por mérito
+357,925,1,2,2191.11,2794.37,2020-07-19,Reestruturação de cargos
+358,925,2,3,2259.11,3665.55,2024-11-28,Reestruturação de cargos
+359,930,1,2,2051.47,2332.22,2018-01-16,Promoção por mérito
+360,931,1,2,1935.08,2668.77,2021-08-08,Promoção por tempo de casa
+361,935,17,18,2066.18,3194.08,2024-10-31,Promoção por mérito
+362,936,25,26,2244.99,3840.05,2021-11-14,Promoção por mérito
+363,936,26,27,4918.24,6328.39,2024-11-26,Promoção por mérito
+364,937,26,27,4668.8,6439.96,2023-08-21,Promoção por tempo de casa
+365,937,27,28,5759.56,10264.46,2024-08-13,Promoção por tempo de casa
+366,943,7,8,2874.83,3457.91,2022-07-30,Resultado de avaliação de desempenho
+367,944,2,3,2726.98,3017.55,2023-09-30,Promoção por mérito
+368,953,25,26,2225.18,4645.38,2024-06-12,Promoção por tempo de casa
+369,958,12,13,2913.59,3700.02,2021-11-20,Promoção por mérito
+370,974,29,30,2094.72,4518.81,2024-03-02,Reestruturação de cargos
+371,979,2,3,2703.24,3487.45,2023-08-10,Reestruturação de cargos
+372,981,12,13,2952.31,4176.49,2020-07-19,Reestruturação de cargos
+373,987,12,13,3291.97,4194.84,2022-04-02,Promoção por tempo de casa
+374,987,13,14,4077.89,4650.09,2023-09-30,Reestruturação de cargos
+375,989,18,19,2408.18,4803.75,2020-01-04,Promoção por mérito
+376,995,29,30,2080.75,4421.63,2023-08-30,Promoção por mérito
+377,1004,7,8,3107.42,3814.46,2023-02-12,Reestruturação de cargos
+378,1004,8,9,3432.67,5924.51,2024-12-14,Promoção por mérito
+379,1005,2,3,2728.28,3329.29,2024-12-30,Reestruturação de cargos
+380,1010,2,3,2713.31,3122.28,2023-12-02,Resultado de avaliação de desempenho
+381,1010,3,4,3246.78,6007.4,2024-12-20,Reestruturação de cargos
+382,1012,30,31,4319.01,5614.54,2019-02-28,Resultado de avaliação de desempenho
+383,1012,31,32,6861.41,12671.71,2020-10-30,Reestruturação de cargos
+384,1020,4,5,5389.4,7902.98,2021-11-08,Resultado de avaliação de desempenho
+385,1025,19,20,4028.29,6740.89,2022-07-13,Reestruturação de cargos
+386,1027,14,15,5134.28,6925.15,2022-08-18,Promoção por tempo de casa
+387,1027,15,16,6073.36,11131.87,2024-04-25,Promoção por mérito
+388,1028,4,5,5091.72,7470.97,2020-10-29,Resultado de avaliação de desempenho
+389,1030,1,2,2012.62,2558.32,2023-05-12,Promoção por tempo de casa
+390,1031,29,30,2078.16,4031.45,2019-05-22,Reestruturação de cargos
+391,1033,9,10,5833.0,6816.85,2019-12-28,Reestruturação de cargos
+392,1036,7,8,2970.2,3364.98,2023-09-13,Resultado de avaliação de desempenho
+393,1037,22,23,3259.56,5697.33,2022-09-30,Resultado de avaliação de desempenho
+394,1049,1,2,2073.28,2588.3,2022-11-11,Promoção por tempo de casa
+395,1050,8,9,3406.53,4965.15,2024-11-20,Reestruturação de cargos
+396,1055,26,27,4213.83,6546.18,2024-10-03,Promoção por tempo de casa
+397,1066,25,26,2837.86,3802.01,2024-04-03,Resultado de avaliação de desempenho
+398,1070,12,13,3346.12,3948.33,2024-07-06,Promoção por tempo de casa
+399,1102,29,30,2329.2,4921.73,2024-11-23,Promoção por mérito
+400,1122,14,15,4720.74,6037.25,2024-12-30,Promoção por tempo de casa
+401,1128,1,2,1823.85,2367.67,2024-12-30,Promoção por tempo de casa
+402,1134,23,24,5745.2,7249.53,2024-12-30,Resultado de avaliação de desempenho
+403,1146,2,3,2268.41,3935.06,2024-12-30,Reestruturação de cargos
+404,1152,7,8,3084.88,3301.28,2024-03-21,Promoção por mérito
+405,1162,29,30,2597.5,3610.6,2024-09-12,Promoção por mérito
+406,1163,14,15,4776.58,6719.82,2024-12-30,Resultado de avaliação de desempenho
+407,1173,13,14,3950.58,5474.61,2024-12-30,Promoção por mérito
+408,1180,2,3,2732.26,3683.54,2024-12-30,Promoção por mérito
+409,1192,7,8,2628.48,3568.65,2024-12-20,Reestruturação de cargos
+410,1198,2,3,2295.95,3792.35,2024-12-26,Reestruturação de cargos
+411,1216,2,3,2356.07,3499.58,2024-12-11,Promoção por tempo de casa
+412,1231,22,23,3462.02,5882.3,2024-12-07,Promoção por tempo de casa
+413,1242,30,31,4733.37,5663.91,2024-10-08,Promoção por tempo de casa
+414,1247,9,10,5725.66,5663.79,2024-10-08,Promoção por mérito
+415,1249,2,3,2471.54,3007.23,2024-09-30,Reestruturação de cargos
+416,1253,2,3,2786.34,3925.04,2024-11-12,Resultado de avaliação de desempenho
+417,1257,4,5,5560.45,8882.96,2024-11-25,Resultado de avaliação de desempenho
+418,1277,7,8,2895.53,4097.22,2024-12-30,Promoção por tempo de casa
+419,1284,29,30,2621.3,4540.59,2024-12-21,Reestruturação de cargos
+420,1292,3,4,3584.78,6495.2,2024-07-03,Promoção por tempo de casa
+421,1296,1,2,2182.96,2361.64,2024-12-30,Promoção por tempo de casa
+422,1308,2,3,2793.59,3845.25,2024-07-12,Reestruturação de cargos
+423,1329,2,3,2725.09,3666.33,2024-12-30,Reestruturação de cargos
+424,1332,1,2,2124.74,2383.87,2024-12-30,Promoção por mérito
+425,1339,4,5,6128.99,8768.08,2024-12-30,Promoção por mérito
+426,1346,17,18,2344.6,2617.2,2024-05-21,Promoção por tempo de casa
+427,1355,14,15,5382.0,6790.93,2024-12-30,Reestruturação de cargos
+428,1356,1,2,1872.9,2497.58,2024-12-24,Reestruturação de cargos
+429,1363,1,2,2081.2,2360.47,2024-09-02,Promoção por mérito
+430,1397,1,2,2063.94,2284.52,2024-11-09,Reestruturação de cargos

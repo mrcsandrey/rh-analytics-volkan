@@ -1,0 +1,1401 @@
+IDfuncionario,nome,sexo,IDplanta,IDdepartamento,IDcargo,IDturno,salario,admissao,status
+1,Carolina Azevedo,F,1,1,1,3,1889.28,2016-02-24,ativo
+2,Nicole Viana,F,1,1,2,1,2217.88,2017-08-10,ativo
+3,Pedro Porto,M,1,1,2,1,2526.96,2020-01-14,ativo
+4,Maitê Cunha,F,1,1,3,2,3698.14,2018-02-12,ativo
+5,Maria Cecília Montenegro,F,1,1,1,2,1838.69,2021-10-08,ativo
+6,Yago Lima,M,1,2,7,1,3145.61,2021-03-11,ativo
+7,Letícia Ferreira,F,1,7,30,4,3788.43,2015-07-07,ativo
+8,Ana Carolina Carvalho,F,1,8,35,4,10599.45,2018-02-12,ativo
+9,Luiza Vieira,F,1,1,1,3,2068.07,2022-08-31,ativo
+10,Lucas Gabriel Cavalcanti,M,1,1,3,2,3163.4,2018-01-10,inativo
+11,Mariane Silveira,F,1,3,14,4,5764.28,2017-07-27,ativo
+12,Sophia Alves,F,1,2,7,3,3139.2,2024-10-29,ativo
+13,Davi Lucca Farias,M,1,2,10,4,6464.28,2017-12-20,ativo
+14,Mariana Brito,F,1,3,14,4,5142.65,2019-01-22,ativo
+15,Ana Sophia Rodrigues,F,1,2,7,1,2532.98,2016-09-18,ativo
+16,Alexia Machado,F,1,2,7,2,2767.13,2020-12-07,ativo
+17,Yan Castro,M,1,7,30,4,3671.83,2023-08-15,ativo
+18,Pedro Henrique Vargas,M,1,2,8,3,4153.82,2017-12-14,inativo
+19,Maria Alice Câmara,F,1,2,7,3,2937.71,2020-09-10,ativo
+20,Sr. Luan Moreira,M,1,5,23,4,5667.94,2021-09-19,ativo
+21,Sr. Marcos Vinicius Vieira,M,1,7,31,4,6747.5,2017-09-07,ativo
+22,Luara da Cruz,F,1,7,29,4,2388.79,2023-07-13,ativo
+23,Isaque Montenegro,M,1,4,20,4,5747.69,2017-05-17,inativo
+24,Ana Carolina Fogaça,F,1,4,19,4,4598.49,2019-11-30,inativo
+25,Arthur Miguel Monteiro,M,1,1,1,3,1808.41,2017-07-31,ativo
+26,Theo Castro,M,1,4,17,1,1840.44,2024-08-22,ativo
+27,Bruno Cunha,M,1,1,2,3,2523.54,2024-11-23,ativo
+28,Thales Oliveira,M,1,5,23,4,4785.61,2022-05-23,ativo
+29,Erick da Conceição,M,1,2,9,4,5510.05,2015-09-06,ativo
+30,Arthur Gabriel Vasconcelos,M,1,6,25,4,2352.17,2016-07-28,ativo
+31,Dr. Davi Lucas Abreu,M,1,1,4,4,5664.7,2015-07-27,ativo
+32,Pedro Henrique Porto,M,1,1,1,1,2101.43,2016-11-12,ativo
+33,Sr. Benício Caldeira,M,1,6,28,4,10658.55,2019-05-19,ativo
+34,Luiza da Mota,F,1,2,8,3,4157.32,2022-06-04,ativo
+35,Breno Souza,M,1,1,5,4,8158.36,2023-05-22,ativo
+36,Arthur Guerra,M,1,2,10,4,6296.69,2020-09-11,ativo
+37,Vinícius Melo,M,1,3,14,4,4852.81,2024-12-25,ativo
+38,Theodoro Sampaio,M,1,1,1,3,2062.95,2020-11-11,ativo
+39,Lucca Vieira,M,1,4,17,1,1959.37,2022-07-14,ativo
+40,Dr. Nathan Cavalcanti,M,1,7,32,4,9037.26,2015-10-28,ativo
+41,Antony Machado,M,1,1,1,1,1827.52,2019-02-22,ativo
+42,Mathias Casa Grande,M,1,3,12,3,3488.7,2020-12-06,ativo
+43,Camila Castro,F,1,1,2,1,2763.36,2017-12-19,ativo
+44,Caio Ferreira,M,1,3,12,3,3223.38,2018-11-05,ativo
+45,Ana Carvalho,F,1,1,2,1,2743.2,2016-01-14,ativo
+46,Agatha Andrade,F,1,1,1,2,1852.33,2016-10-23,ativo
+47,Liam Aparecida,M,1,2,7,3,2552.67,2016-09-02,ativo
+48,Maria Clara Pimenta,F,1,3,12,2,2889.21,2019-02-02,inativo
+49,Allana Teixeira,F,1,6,27,4,5920.15,2022-06-24,ativo
+50,Mariah Sales,F,1,7,30,4,4430.99,2017-08-27,inativo
+51,Sophie Pereira,F,1,5,24,4,7049.57,2023-10-10,inativo
+52,Maria Moraes,F,1,6,27,4,6033.61,2019-04-16,inativo
+53,Sra. Maysa Nunes,F,1,1,3,2,3460.3,2024-03-14,ativo
+54,João Pedro Rios,M,1,1,1,1,1931.3,2023-09-03,ativo
+55,Daniela Camargo,F,1,1,6,4,13144.86,2016-04-17,inativo
+56,Vitor Gabriel Jesus,M,1,3,16,4,10153.03,2018-11-16,ativo
+57,Antony Nascimento,M,1,3,13,3,3885.2,2017-02-17,ativo
+58,Cecilia Dias,F,1,1,4,4,5807.68,2019-01-31,ativo
+59,Maria Cecília Ramos,F,1,7,30,4,4495.08,2023-01-27,inativo
+60,Levi Nogueira,M,1,4,17,3,2218.33,2016-06-05,ativo
+61,Hellena Ribeiro,F,1,1,3,3,3174.03,2018-05-17,ativo
+62,Laura Macedo,F,1,1,1,3,2114.3,2022-05-05,ativo
+63,Théo Fogaça,M,1,4,18,3,3034.99,2016-11-26,ativo
+64,Thiago Monteiro,M,1,4,18,1,2474.71,2022-07-18,ativo
+65,Lunna Carvalho,F,1,1,1,3,2193.57,2024-07-12,ativo
+66,Anthony Gabriel Castro,M,1,7,30,4,4577.52,2020-07-17,ativo
+67,Isaque da Rocha,M,1,4,20,4,6790.66,2023-09-24,ativo
+68,João Pedro Gonçalves,M,1,7,30,4,3575.33,2024-07-06,ativo
+69,Pedro Moraes,M,1,2,8,2,3758.93,2023-06-21,inativo
+70,Lucas Gabriel Pimenta,M,1,4,18,3,3064.46,2020-01-01,inativo
+71,Maria Laura Silveira,F,1,2,7,3,2673.07,2018-02-09,ativo
+72,Gael Rios,M,1,3,12,2,2854.24,2017-08-18,ativo
+73,Dr. Nathan Lopes,M,1,3,12,3,2961.88,2016-09-17,ativo
+74,Henry Gabriel Correia,M,1,2,8,1,3615.77,2024-05-04,ativo
+75,Valentina Albuquerque,F,1,3,14,4,5785.1,2020-05-07,ativo
+76,Sr. Luan Sousa,M,1,4,20,4,6930.15,2021-01-13,ativo
+77,Noah Siqueira,M,1,3,12,2,2953.6,2020-06-12,ativo
+78,Vinícius da Mata,M,1,4,18,2,2532.04,2016-06-06,inativo
+79,Antony da Cruz,M,1,7,30,4,4494.5,2022-03-17,ativo
+80,Olívia Sampaio,F,1,1,1,2,1930.94,2018-08-31,ativo
+81,Maria Flor Novais,F,1,1,5,4,7843.13,2020-04-10,ativo
+82,Levi das Neves,M,1,8,33,4,6300.29,2023-06-17,ativo
+83,Heitor Albuquerque,M,1,6,26,4,3857.82,2022-07-05,ativo
+84,Allana Carvalho,F,1,2,7,3,2758.23,2021-10-23,inativo
+85,Srta. Nina Dias,F,1,5,22,1,3311.04,2018-07-01,ativo
+86,Giovanna Pimenta,F,1,1,5,4,7396.66,2016-02-22,ativo
+87,Luiz Henrique Casa Grande,M,1,4,19,4,5194.34,2018-11-23,ativo
+88,Ágatha Fernandes,F,1,1,2,2,2207.59,2024-03-22,ativo
+89,Sr. Heitor Melo,M,1,1,4,4,5689.61,2019-11-19,ativo
+90,Cauê das Neves,M,1,4,18,2,3135.69,2020-03-19,ativo
+91,Júlia da Conceição,F,1,1,4,4,6246.1,2018-02-16,inativo
+92,Rafael Santos,M,1,2,8,1,3578.99,2020-07-17,inativo
+93,Rafael Santos,M,1,1,3,3,3340.34,2022-11-12,inativo
+94,João Lucas Mendonça,M,1,2,7,2,2668.95,2020-06-24,ativo
+95,Mathias Macedo,M,1,2,9,4,5172.26,2016-01-17,ativo
+96,Enrico Gonçalves,M,1,1,2,3,2421.41,2020-12-14,ativo
+97,Maria Flor Alves,F,1,3,13,2,3953.75,2017-10-26,ativo
+98,Cecilia Gonçalves,F,1,1,3,3,3950.88,2017-01-28,ativo
+99,Lívia Rocha,F,1,1,2,3,2656.12,2018-03-05,inativo
+100,Valentina Lopes,F,1,1,1,3,1920.91,2020-12-27,ativo
+101,Cauã Marques,M,1,1,1,3,2177.64,2024-09-27,ativo
+102,Dr. Leandro Azevedo,M,1,1,1,2,1991.49,2017-01-25,inativo
+103,Asafe Freitas,M,1,6,25,4,2252.27,2015-10-31,ativo
+104,Maria Vitória Rezende,F,1,1,3,1,3949.13,2017-10-13,ativo
+105,Eloá da Conceição,F,1,3,14,4,4838.53,2020-01-20,inativo
+106,Cauê Freitas,M,1,3,13,1,4068.63,2021-11-02,inativo
+107,João Melo,M,1,5,23,4,4896.97,2016-10-05,ativo
+108,Erick da Costa,M,1,1,2,2,2613.62,2018-04-07,ativo
+109,Benicio Andrade,M,1,1,4,4,5106.77,2017-12-19,ativo
+110,Natália Vieira,F,1,4,20,4,6137.71,2022-04-06,ativo
+111,Sr. Henry Jesus,M,1,1,1,3,2117.05,2023-05-26,ativo
+112,Maria Isis Martins,F,1,2,8,2,3504.09,2018-01-20,ativo
+113,Ryan Gonçalves,M,1,1,1,2,1972.81,2021-10-08,ativo
+114,Dante Cirino,M,1,8,35,4,9725.6,2023-07-30,ativo
+115,Oliver Vasconcelos,M,1,1,3,3,3470.5,2019-12-17,inativo
+116,José Sales,M,1,3,13,1,3991.73,2020-04-09,ativo
+117,Théo Ramos,M,1,4,20,4,5994.71,2018-03-26,ativo
+118,Eduardo da Cruz,M,1,5,22,2,3088.06,2018-08-17,ativo
+119,Dra. Ana Costela,F,1,6,27,4,5502.3,2019-08-20,ativo
+120,Vinicius Andrade,M,1,3,13,1,3942.04,2017-04-13,ativo
+121,Gustavo Henrique Campos,M,1,1,4,4,5727.07,2022-01-24,ativo
+122,Dr. Vicente Pinto,M,1,1,2,1,2531.35,2017-07-09,inativo
+123,Srta. Bárbara Gonçalves,F,1,2,7,2,3082.5,2023-01-14,ativo
+124,Sra. Aurora Campos,F,1,2,8,2,3672.22,2021-03-07,ativo
+125,Asafe Vieira,M,1,3,14,4,4704.76,2018-02-05,ativo
+126,Srta. Maria Eduarda da Luz,F,1,1,3,1,3267.17,2018-03-04,ativo
+127,Ayla Lima,F,1,3,14,4,5797.89,2021-01-15,ativo
+128,Dr. Yago da Cruz,M,1,5,22,1,3932.85,2022-10-27,ativo
+129,Luiz Otávio da Conceição,M,1,6,26,4,3977.26,2022-11-28,inativo
+130,Luan Almeida,M,1,8,35,4,9956.06,2020-07-21,inativo
+131,Breno Ramos,M,1,8,33,4,5200.73,2016-02-13,ativo
+132,Dr. Bryan Azevedo,M,1,4,18,1,2923.83,2015-11-03,ativo
+133,Lara Macedo,F,1,1,2,2,2589.9,2024-07-23,ativo
+134,Eduardo Moreira,M,1,7,30,4,4831.16,2024-10-13,ativo
+135,Pedro Miguel da Cruz,M,1,1,2,1,2372.43,2023-05-17,ativo
+136,Srta. Ágatha Garcia,F,1,5,23,4,4650.76,2022-10-13,ativo
+137,Noah Jesus,M,1,1,1,2,1943.39,2016-08-19,ativo
+138,Otto Porto,M,1,4,17,3,1905.04,2024-10-06,ativo
+139,Sra. Fernanda Vasconcelos,F,1,2,8,3,3432.19,2017-11-06,ativo
+140,Ana Duarte,F,1,7,30,4,3931.45,2015-10-30,ativo
+141,João Gabriel Nunes,M,1,3,13,2,3924.31,2020-02-15,ativo
+142,Josué Jesus,M,1,1,2,3,2342.32,2019-01-10,ativo
+143,Sarah Costela,F,1,1,5,4,8316.46,2015-02-03,ativo
+144,Sabrina Garcia,F,1,4,17,2,2163.84,2024-05-04,inativo
+145,Carlos Eduardo Porto,M,1,5,23,4,5028.48,2021-12-18,ativo
+146,Juliana Marques,F,1,5,23,4,4705.17,2022-01-14,ativo
+147,Apollo da Mata,M,1,2,8,1,3932.36,2018-04-23,ativo
+148,Anthony Vasconcelos,M,1,1,3,2,3876.46,2020-12-14,ativo
+149,Liam da Cruz,M,1,1,4,4,6416.28,2023-05-16,inativo
+150,Catarina Moreira,F,1,2,7,1,3027.91,2024-08-24,ativo
+151,Bianca Brito,F,1,1,3,1,3557.31,2023-11-13,ativo
+152,Bernardo Aparecida,M,1,1,1,2,2099.6,2021-07-22,ativo
+153,Lorena Câmara,F,1,1,2,3,2482.89,2024-11-30,inativo
+154,Vitor Cirino,M,1,3,13,2,4135.4,2022-11-11,ativo
+155,Rafael Azevedo,M,1,1,5,4,7608.73,2016-04-20,ativo
+156,Marcela Carvalho,F,1,1,2,3,2602.29,2022-10-23,inativo
+157,Dom Duarte,M,1,4,17,1,2048.93,2024-05-07,ativo
+158,Igor Sampaio,M,1,7,29,4,2296.42,2019-12-27,inativo
+159,Anna Liz Guerra,F,1,1,2,3,2526.68,2019-01-09,ativo
+160,Dr. João Guilherme Caldeira,M,1,8,36,4,16945.15,2022-06-07,ativo
+161,Dra. Maria Flor Pastor,F,1,8,33,4,5667.02,2023-10-29,ativo
+162,José da Mata,M,1,5,22,1,3215.95,2018-09-07,ativo
+163,Bella Fogaça,F,1,3,12,1,3488.82,2021-01-21,ativo
+164,Dr. José Pedro Rocha,M,1,4,17,1,1808.92,2021-08-08,ativo
+165,Noah Ribeiro,M,1,1,3,3,3526.09,2015-09-18,ativo
+166,Sabrina Leão,F,1,2,7,3,2852.69,2015-06-27,ativo
+167,Ana Beatriz Teixeira,F,1,4,17,1,2186.0,2015-09-07,inativo
+168,Sra. Camila Duarte,F,1,2,7,2,2998.68,2015-10-29,inativo
+169,Carlos Eduardo Câmara,M,1,1,1,3,2049.73,2021-02-24,ativo
+170,Davi Luiz da Cruz,M,1,3,12,2,3153.89,2016-02-11,ativo
+171,Vitor Hugo Vieira,M,1,4,20,4,6327.0,2019-10-28,ativo
+172,Dr. Caleb Moraes,M,1,1,2,1,2449.59,2018-07-04,ativo
+173,Dra. Ana Clara Costa,F,1,1,1,1,2169.19,2016-01-09,ativo
+174,Benjamim Pires,M,1,1,3,3,3811.77,2015-09-03,ativo
+175,Marcos Vinicius Marques,M,1,1,1,3,1941.44,2023-06-01,ativo
+176,Maria Julia Almeida,F,1,1,1,1,1924.98,2021-06-25,ativo
+177,Sr. Juan Araújo,M,1,2,9,4,5025.17,2016-04-15,ativo
+178,Dr. Vinicius Alves,M,1,5,23,4,5961.82,2021-10-30,inativo
+179,Luiza Aragão,F,1,1,1,2,2081.08,2018-10-23,ativo
+180,Dr. Arthur Gabriel Vasconcelos,M,1,1,2,3,2241.75,2022-02-06,inativo
+181,Isaac Pastor,M,1,3,13,1,3953.65,2019-02-24,ativo
+182,João Miguel Aparecida,M,1,7,30,4,4825.01,2016-10-06,ativo
+183,Pedro da Mata,M,1,1,2,3,2454.41,2019-12-16,ativo
+184,Luiz Gustavo Moura,M,1,2,7,3,2577.62,2022-08-11,ativo
+185,Sr. Leandro Carvalho,M,1,1,1,1,2193.78,2015-02-01,ativo
+186,Yasmin Costa,F,1,5,23,4,4934.17,2015-02-01,ativo
+187,Sr. Otto Costa,M,1,1,2,3,2338.07,2024-05-06,ativo
+188,Pietro Pinto,M,1,1,3,2,3436.22,2015-11-15,inativo
+189,Nicolas Azevedo,M,1,3,14,4,5126.54,2019-07-18,ativo
+190,Felipe Ramos,M,1,5,23,4,5748.04,2015-12-27,ativo
+191,Thomas Pimenta,M,1,2,8,2,3278.65,2023-05-13,ativo
+192,Guilherme Lopes,M,1,1,2,3,2268.42,2017-03-05,inativo
+193,Marcelo da Mota,M,1,4,19,4,5222.56,2016-02-26,ativo
+194,Sr. Benicio Aparecida,M,1,3,14,4,5483.26,2023-09-01,ativo
+195,Luiz Miguel Araújo,M,1,3,13,3,4181.13,2022-03-18,ativo
+196,Heloisa das Neves,F,1,6,26,4,3726.44,2020-04-04,ativo
+197,Rafael Cunha,M,1,1,1,2,2002.93,2020-03-06,ativo
+198,João Lucas Gonçalves,M,1,6,25,4,2891.4,2021-11-24,ativo
+199,Antony Pastor,M,1,3,16,4,12955.68,2020-01-17,inativo
+200,Cauã Novais,M,1,1,2,1,2500.82,2020-01-20,ativo
+201,Laura Montenegro,F,1,1,3,1,3504.55,2015-06-10,ativo
+202,Emanuel Pereira,M,1,2,8,2,3358.75,2018-03-04,ativo
+203,Cecília Garcia,F,1,4,17,2,2178.53,2015-09-27,ativo
+204,Liam Pimenta,M,1,1,1,3,2140.63,2024-10-16,ativo
+205,Antônio Andrade,M,1,4,20,4,5965.35,2016-06-12,ativo
+206,Zoe Sousa,F,1,1,1,1,2116.66,2022-07-07,ativo
+207,Emanuella Oliveira,F,1,8,36,4,12560.72,2020-09-13,ativo
+208,Vicente Montenegro,M,1,1,1,2,2179.07,2017-02-25,ativo
+209,Antônio Rios,M,1,1,3,3,3101.14,2024-05-13,ativo
+210,Luiz Henrique Rocha,M,1,4,20,4,6427.05,2016-09-23,ativo
+211,Srta. Camila Peixoto,F,1,5,23,4,4748.31,2015-06-28,ativo
+212,Camila Vasconcelos,F,1,1,2,3,2370.96,2023-10-16,ativo
+213,Dr. Lucas Gabriel Costa,M,1,1,3,1,3469.02,2019-02-15,ativo
+214,João Felipe da Luz,M,1,2,9,4,5667.19,2016-10-25,ativo
+215,Ana Sophia das Neves,F,1,1,1,2,2056.47,2021-03-21,inativo
+216,Ana Cecília Sampaio,F,1,2,7,1,2558.71,2018-01-22,ativo
+217,Sr. Lorenzo Fogaça,M,1,6,25,4,2928.4,2024-12-02,ativo
+218,Davi Andrade,M,1,1,2,1,2341.47,2019-03-16,ativo
+219,Asafe Andrade,M,1,1,3,1,3335.29,2016-07-17,ativo
+220,Beatriz Borges,F,1,2,9,4,5638.26,2020-01-12,ativo
+221,Isabela Mendes,F,1,1,1,3,1859.81,2021-10-29,ativo
+222,Théo Leão,M,1,1,1,2,1819.1,2022-03-02,ativo
+223,Arthur Martins,M,1,1,4,4,5895.11,2022-02-01,ativo
+224,Marcelo Moraes,M,1,1,2,1,2568.89,2021-05-26,ativo
+225,Jade Freitas,F,1,1,5,4,7135.36,2019-05-19,inativo
+226,Yan Montenegro,M,1,1,1,2,2098.93,2023-11-04,ativo
+227,Pedro Miguel Monteiro,M,1,4,17,2,2149.14,2016-06-30,ativo
+228,Raul Cavalcanti,M,1,5,22,2,3779.14,2022-10-19,ativo
+229,Vitor Fonseca,M,1,1,3,1,3943.61,2018-04-16,ativo
+230,Sophie da Luz,F,1,7,29,4,2248.06,2024-02-22,ativo
+231,Dante Lima,M,1,4,17,1,2014.18,2024-09-16,ativo
+232,Nicolas Moreira,M,1,5,22,2,3400.02,2019-05-03,ativo
+233,Luiz Gustavo Sá,M,1,4,18,2,3037.83,2023-12-26,ativo
+234,Thomas da Rosa,M,1,2,11,4,10721.83,2018-08-08,ativo
+235,José Miguel Novais,M,1,1,2,1,2630.6,2022-09-26,ativo
+236,Francisco Viana,M,1,4,20,4,6422.28,2018-01-29,ativo
+237,Stella Guerra,F,1,1,2,3,2443.73,2023-12-26,ativo
+238,Francisco Correia,M,1,1,3,2,3678.09,2015-05-23,ativo
+239,Miguel Montenegro,M,1,4,18,1,3159.57,2021-10-14,ativo
+240,Sr. José Miguel Albuquerque,M,1,1,2,1,2246.13,2020-12-08,ativo
+241,João Vitor Gonçalves,M,1,1,5,4,7051.83,2020-08-06,ativo
+242,Dra. Antonella Montenegro,F,1,1,3,1,3704.04,2021-11-11,ativo
+243,Sra. Ana Júlia Alves,F,1,2,7,2,3096.98,2016-12-08,inativo
+244,Rodrigo Pacheco,M,1,1,2,2,2707.31,2022-06-28,ativo
+245,Ravi Lucca Aragão,M,1,3,15,4,7702.72,2023-11-25,ativo
+246,Dr. Bento Sales,M,1,8,35,4,8710.21,2015-04-18,ativo
+247,Dr. Luigi Moreira,M,1,2,11,4,10519.08,2015-09-27,ativo
+248,Ana Cecília Porto,F,1,4,18,3,3015.33,2015-10-30,ativo
+249,Pedro Sousa,M,1,1,2,1,2510.42,2024-11-05,ativo
+250,João Vitor Costa,M,1,3,14,4,4693.55,2024-04-28,ativo
+251,Vitor Viana,M,1,1,1,2,2083.73,2020-10-26,inativo
+252,Sabrina Cunha,F,1,1,2,1,2530.5,2022-01-04,ativo
+253,Isaque Costela,M,1,2,7,1,3159.12,2016-12-02,ativo
+254,Dra. Olivia Moreira,F,1,3,14,4,5345.43,2015-11-29,ativo
+255,Giovanna Brito,F,1,3,14,4,5650.44,2021-12-06,ativo
+256,Gustavo Henrique Silveira,M,1,3,12,2,3469.66,2017-09-30,ativo
+257,Sofia Fogaça,F,1,1,1,2,1823.97,2019-08-30,ativo
+258,Thales Machado,M,1,3,12,3,3302.85,2024-08-26,ativo
+259,Nicolas Gomes,M,1,5,23,4,4659.28,2020-03-25,ativo
+260,João Lucas Oliveira,M,1,1,1,3,2178.15,2019-09-09,ativo
+261,Ana Vitória da Cunha,F,1,1,1,2,2031.07,2017-02-16,ativo
+262,Otávio Santos,M,1,2,8,1,3508.54,2016-01-04,inativo
+263,Sr. Vinicius Santos,M,1,8,33,4,5705.79,2018-02-26,ativo
+264,Ayla Correia,F,1,4,18,1,2829.35,2019-11-01,ativo
+265,Dr. Antony Garcia,M,1,1,2,1,2227.15,2021-05-24,ativo
+266,Dr. Gabriel Vieira,M,1,1,1,3,1980.14,2018-02-19,ativo
+267,Heloísa Freitas,F,1,3,12,2,2867.68,2023-11-30,inativo
+268,Vitor Caldeira,M,1,1,1,2,2040.99,2020-08-10,ativo
+269,Luiz Otávio Carvalho,M,1,4,19,4,4779.0,2021-10-19,inativo
+270,Henry Martins,M,1,7,29,4,2314.36,2021-08-28,ativo
+271,Esther Costa,F,1,3,14,4,4949.69,2019-02-17,ativo
+272,Isaac Almeida,M,1,2,7,3,3129.14,2022-01-21,ativo
+273,Gael Henrique das Neves,M,1,8,35,4,10328.49,2023-02-02,ativo
+274,Sr. Gustavo Henrique Garcia,M,1,3,14,4,5661.91,2016-08-28,ativo
+275,Enzo Gabriel Rezende,M,1,3,14,4,4786.18,2018-07-08,ativo
+276,Francisco Gomes,M,1,1,2,2,2566.89,2024-10-15,ativo
+277,Bella da Mota,F,1,4,18,3,2848.71,2020-05-13,ativo
+278,Rhavi Jesus,M,1,1,4,4,5513.49,2022-07-31,ativo
+279,Isabelly Moreira,F,1,4,19,4,4915.11,2017-10-06,ativo
+280,Leandro da Costa,M,1,7,32,4,12084.7,2022-09-28,ativo
+281,Breno Moreira,M,1,1,5,4,8590.81,2018-03-24,ativo
+282,Dra. Rebeca Lopes,F,1,1,6,4,14273.51,2018-04-04,ativo
+283,Sra. Maya Mendonça,F,1,1,4,4,5983.96,2017-05-26,ativo
+284,Isaac Sampaio,M,1,7,30,4,3705.91,2017-09-20,ativo
+285,Sra. Sabrina Silva,F,1,1,1,2,1840.08,2023-01-17,ativo
+286,Maria Laura Lopes,F,1,1,5,4,8955.82,2019-07-25,ativo
+287,Srta. Gabrielly Marques,F,1,2,9,4,5633.87,2018-08-08,ativo
+288,Calebe Sousa,M,1,5,23,4,4848.33,2016-12-18,ativo
+289,Sra. Isabel Rios,F,1,7,29,4,2668.96,2017-02-02,inativo
+290,Isadora Martins,F,1,7,31,4,5513.9,2018-10-04,ativo
+291,Dra. Gabriela Lima,F,1,3,13,3,4438.56,2020-04-01,ativo
+292,Pietra Sales,F,1,1,3,3,3648.29,2017-02-01,ativo
+293,Sr. João da Rocha,M,1,1,2,3,2315.9,2024-08-07,ativo
+294,Dante Ferreira,M,1,2,7,1,2780.58,2017-01-26,inativo
+295,Caleb Siqueira,M,1,7,29,4,2306.86,2023-06-15,ativo
+296,Davi Lucas Macedo,M,1,3,13,2,3761.55,2022-10-08,ativo
+297,Dra. Emilly Pacheco,F,1,2,7,3,2980.25,2023-08-20,ativo
+298,Carlos Eduardo Rocha,M,1,7,29,4,2491.7,2016-07-01,ativo
+299,Thales Borges,M,1,8,33,4,6403.88,2023-06-30,ativo
+300,Luara Alves,F,1,1,1,1,2101.9,2020-11-22,ativo
+301,Bianca Aragão,F,1,1,2,3,2237.05,2020-09-01,ativo
+302,Matteo Sampaio,M,1,1,4,4,5662.76,2023-01-15,ativo
+303,Isaac Gomes,M,1,2,9,4,5180.15,2020-02-15,ativo
+304,Dr. Gael Henrique Garcia,M,1,4,17,2,1813.06,2024-02-27,ativo
+305,Vinícius Porto,M,1,1,2,3,2620.23,2015-09-04,inativo
+306,Asafe Camargo,M,1,7,29,4,2327.09,2023-08-03,ativo
+307,Lavínia da Rosa,F,1,8,33,4,6782.67,2024-10-01,inativo
+308,Dr. José Pedro Martins,M,1,1,5,4,8749.11,2022-04-30,inativo
+309,Dr. Apollo Lima,M,1,8,33,4,5254.69,2024-05-12,ativo
+310,Pedro Miguel Dias,M,1,1,2,3,2526.67,2019-04-03,ativo
+311,Marcos Vinicius Souza,M,1,1,1,3,2174.96,2023-08-02,ativo
+312,Maria Laura Peixoto,F,1,2,9,4,5825.63,2017-09-12,ativo
+313,Luiz Otávio Gonçalves,M,1,1,2,1,2621.97,2017-09-29,ativo
+314,Danilo Jesus,M,1,1,1,1,2145.49,2016-07-27,ativo
+315,Henry Gabriel Abreu,M,1,5,23,4,4978.36,2017-08-28,ativo
+316,Henry Gabriel Barros,M,1,4,17,1,1980.3,2021-03-30,inativo
+317,Fernanda Pacheco,F,1,7,30,4,4140.8,2015-07-12,inativo
+318,Maya Santos,F,1,4,19,4,4478.1,2019-07-31,ativo
+319,José Costela,M,1,4,18,2,3079.47,2024-08-13,ativo
+320,Ana Laura Nogueira,F,1,7,30,4,4951.68,2019-05-10,ativo
+321,Benício Cavalcanti,M,1,4,20,4,6770.7,2021-01-02,ativo
+322,Josué Moreira,M,1,1,2,1,2561.75,2017-02-09,ativo
+323,Yago Fernandes,M,1,4,17,2,1925.33,2018-05-26,inativo
+324,Pedro Rodrigues,M,1,7,32,4,9469.26,2017-09-20,ativo
+325,Letícia Siqueira,F,1,1,1,2,1928.65,2019-04-09,ativo
+326,Ana Laura Montenegro,F,1,1,1,2,2153.12,2016-02-08,ativo
+327,Raquel Cardoso,F,1,5,22,2,3203.13,2019-08-23,ativo
+328,Letícia da Rocha,F,1,4,17,3,2131.99,2021-06-30,ativo
+329,João Miguel Leão,M,1,1,1,1,2027.92,2020-08-07,ativo
+330,Eduarda Guerra,F,1,1,3,3,3488.62,2022-03-13,ativo
+331,Vinicius Cirino,M,1,4,18,3,2511.97,2020-06-23,ativo
+332,Daniela da Costa,F,1,8,36,4,15143.67,2024-03-04,ativo
+333,Evelyn da Rocha,F,1,2,9,4,4847.15,2015-02-07,ativo
+334,Valentim Alves,M,1,1,2,2,2760.34,2022-05-24,ativo
+335,Mathias Fonseca,M,1,3,12,2,3170.59,2021-01-03,inativo
+336,Guilherme Albuquerque,M,1,5,23,4,5709.25,2016-03-14,inativo
+337,Fernando Cirino,M,1,1,2,2,2351.45,2017-12-30,ativo
+338,Luiz Miguel Sá,M,1,7,30,4,3864.81,2018-05-13,ativo
+339,Olivia Macedo,F,1,4,20,4,6639.38,2019-07-19,ativo
+340,Bento Correia,M,1,1,1,2,1868.55,2024-06-24,ativo
+341,Isabela Fernandes,F,1,3,15,4,6190.72,2017-07-30,ativo
+342,Ana Carolina Lima,F,1,7,30,4,3569.84,2022-09-04,inativo
+343,Olivia Caldeira,F,1,3,12,2,3450.14,2015-03-06,inativo
+344,Igor Nunes,M,1,4,19,4,4597.44,2018-05-10,ativo
+345,José Dias,M,1,6,26,4,4844.79,2019-04-22,ativo
+346,Dr. Pedro Lucas Farias,M,1,8,35,4,9502.38,2015-08-08,ativo
+347,Dr. Lucca Melo,M,1,1,2,3,2568.32,2019-06-13,inativo
+348,Kaique Abreu,M,1,3,14,4,5175.83,2018-12-28,ativo
+349,Henry Gabriel Alves,M,1,1,2,3,2428.04,2018-04-24,ativo
+350,Emanuelly Abreu,F,1,1,1,3,2084.67,2016-09-23,ativo
+351,João Miguel Silva,M,1,1,1,2,1923.31,2023-07-16,ativo
+352,Davi Rodrigues,M,1,1,2,2,2532.84,2016-02-28,ativo
+353,Diego Rodrigues,M,1,1,2,2,2394.66,2015-02-20,ativo
+354,Yago Casa Grande,M,1,1,4,4,6357.81,2021-05-31,ativo
+355,Srta. Maria Liz da Mota,F,1,1,1,1,1907.36,2015-09-17,ativo
+356,Davi Miguel Teixeira,M,1,1,3,1,3361.12,2023-01-31,ativo
+357,Sr. Bruno Moraes,M,1,1,1,2,1921.86,2018-09-22,ativo
+358,Sr. Yago Nunes,M,1,6,26,4,4145.92,2018-05-15,ativo
+359,Maria Clara Pires,F,1,1,1,2,2185.83,2018-04-08,ativo
+360,Marcela Cardoso,F,1,8,35,4,8977.66,2024-02-27,ativo
+361,Antony Barbosa,M,1,7,29,4,2797.81,2022-08-24,ativo
+362,Henry Novaes,M,1,4,20,4,5814.47,2024-04-27,ativo
+363,Marcela Rocha,F,1,5,22,2,3499.3,2017-09-18,ativo
+364,Lucas da Rocha,M,1,2,8,3,3649.07,2020-05-16,ativo
+365,Sr. Renan Macedo,M,1,7,31,4,6127.45,2023-11-13,inativo
+366,Vitória Vieira,F,1,5,23,4,5871.6,2023-08-16,ativo
+367,Mariana Freitas,F,1,1,2,3,2537.93,2022-08-06,ativo
+368,Isadora Pereira,F,1,1,3,1,3105.94,2017-11-25,ativo
+369,Valentina da Mata,F,1,3,14,4,4831.55,2019-05-22,ativo
+370,Sra. Emilly Cavalcanti,F,1,4,17,2,2398.62,2016-03-04,ativo
+371,Bianca Brito,F,1,1,3,2,3730.15,2018-07-01,ativo
+372,Dra. Emilly Duarte,F,1,3,12,3,2868.34,2022-10-24,ativo
+373,Francisco da Cruz,M,1,1,3,2,3022.59,2022-04-08,ativo
+374,Olívia Monteiro,F,1,7,30,4,4273.99,2018-09-17,ativo
+375,Clara Pinto,F,1,1,2,3,2310.67,2022-05-16,ativo
+376,Arthur Miguel Vieira,M,1,3,12,2,3214.54,2015-01-19,ativo
+377,Henry da Conceição,M,1,4,19,4,4093.85,2023-12-19,inativo
+378,Leonardo Casa Grande,M,1,1,2,2,2357.41,2020-12-01,inativo
+379,Sr. André da Paz,M,1,1,1,2,1845.69,2024-06-25,ativo
+380,Isaac Correia,M,1,4,19,4,5378.02,2022-07-15,ativo
+381,Bryan Borges,M,1,1,1,3,2077.37,2019-05-11,ativo
+382,Dr. João Vitor Pimenta,M,1,1,1,3,2054.2,2022-03-27,inativo
+383,Mathias Rezende,M,1,1,1,2,1874.84,2021-12-12,ativo
+384,Rodrigo Siqueira,M,1,1,1,3,2126.09,2020-09-01,ativo
+385,Oliver Correia,M,1,2,9,4,5165.78,2015-12-05,ativo
+386,Sara da Conceição,F,1,1,1,2,1889.94,2016-11-19,ativo
+387,Theo Correia,M,1,5,22,1,3510.81,2018-01-02,ativo
+388,Dra. Sarah Siqueira,F,1,1,3,3,3041.61,2019-12-13,ativo
+389,Anna Liz Pires,F,1,1,3,2,3751.35,2024-10-23,inativo
+390,Luiz Fernando da Mota,M,1,1,3,1,3439.07,2023-09-12,ativo
+391,Davi Dias,M,1,4,19,4,5291.57,2016-11-10,ativo
+392,Maria Helena da Conceição,F,1,5,23,4,5355.11,2021-09-10,ativo
+393,Bryan Fonseca,M,1,4,17,3,1960.41,2022-08-14,ativo
+394,Ravi Lucca Aragão,M,1,4,18,2,2447.43,2024-09-21,ativo
+395,Sra. Eduarda Mendonça,F,1,1,1,1,1928.84,2023-07-16,ativo
+396,Davi Miguel Costa,M,1,1,2,2,2576.69,2020-01-26,ativo
+397,Sra. Laís Azevedo,F,1,5,22,2,3749.8,2020-02-06,inativo
+398,Gael Henrique Castro,M,1,1,3,3,3732.72,2020-02-21,ativo
+399,Letícia Aparecida,F,1,6,27,4,6295.43,2024-04-01,ativo
+400,Miguel Monteiro,M,1,6,26,4,4366.9,2023-11-03,ativo
+401,Stephany Aparecida,F,1,1,1,2,2113.56,2015-03-08,ativo
+402,Cecilia Cardoso,F,1,2,7,1,3170.62,2022-09-21,inativo
+403,Maria Luísa Aparecida,F,1,1,4,4,6314.89,2022-05-05,ativo
+404,Yuri Mendonça,M,1,4,18,3,2441.43,2018-06-05,ativo
+405,Ana Clara Macedo,F,1,2,7,1,2566.63,2020-05-07,ativo
+406,Vitor Novais,M,1,2,8,2,3208.06,2024-02-29,ativo
+407,Dra. Valentina Costela,F,1,4,18,1,2583.16,2023-03-13,ativo
+408,Danilo Cunha,M,1,1,1,1,1953.09,2022-03-12,inativo
+409,Sr. João Felipe Fogaça,M,1,3,12,2,3255.01,2018-12-09,ativo
+410,Sra. Maria Laura da Costa,F,1,1,2,1,2611.94,2015-12-22,inativo
+411,Apollo Alves,M,1,1,3,2,3351.54,2018-07-12,ativo
+412,Igor Monteiro,M,1,4,17,3,2160.6,2021-10-24,ativo
+413,Lívia Marques,F,1,1,3,1,3875.83,2020-10-21,ativo
+414,Dr. Josué Lopes,M,1,1,2,1,2670.28,2020-07-20,ativo
+415,José Sales,M,1,3,12,1,3422.11,2019-01-19,inativo
+416,Luigi Costela,M,1,6,26,4,4048.12,2023-07-22,ativo
+417,Fernanda Jesus,F,1,1,2,1,2208.28,2015-06-13,inativo
+418,Mirella Barbosa,F,1,1,1,2,2085.05,2019-10-01,ativo
+419,Juan Lima,M,1,3,13,2,3777.47,2015-11-20,ativo
+420,Igor das Neves,M,1,5,23,4,5086.1,2018-06-24,ativo
+421,Ana Laura Silveira,F,1,6,25,4,2268.97,2016-04-20,ativo
+422,Caleb Novaes,M,1,1,3,1,3740.66,2015-02-21,ativo
+423,Maria Alice da Costa,F,1,1,5,4,8046.01,2016-11-14,ativo
+424,Luísa Gonçalves,F,1,6,27,4,5736.11,2018-10-04,ativo
+425,Luigi Azevedo,M,1,1,3,1,3576.65,2020-07-25,ativo
+426,Eduardo Guerra,M,1,2,8,2,3567.69,2023-09-03,ativo
+427,Ravi Cavalcante,M,1,4,17,1,2105.29,2024-08-18,inativo
+428,Theo Almeida,M,1,2,8,1,3350.08,2021-03-14,ativo
+429,Ana Carolina Brito,F,1,4,17,3,1948.96,2018-08-03,ativo
+430,Diego Montenegro,M,1,1,2,1,2741.16,2017-07-03,ativo
+431,Ana Beatriz Campos,F,1,7,29,4,2372.08,2023-09-04,ativo
+432,Ravi Moreira,M,1,3,12,3,2940.47,2023-10-19,ativo
+433,Valentina Aragão,F,1,2,8,1,3693.36,2023-03-20,inativo
+434,Mirella Cunha,F,1,1,1,1,1964.01,2021-01-27,ativo
+435,Sra. Alexia Aragão,F,1,6,28,4,10005.85,2024-07-09,ativo
+436,Dr. Henry Gabriel Guerra,M,1,1,6,4,12679.26,2016-08-06,ativo
+437,Mateus Monteiro,M,1,7,31,4,6279.64,2020-02-21,inativo
+438,Asafe Ribeiro,M,1,1,1,1,2127.99,2021-08-21,ativo
+439,Vinicius Brito,M,1,8,33,4,5521.98,2023-12-25,ativo
+440,Larissa Moraes,F,1,1,2,1,2340.17,2016-07-11,ativo
+441,Yuri Barbosa,M,1,1,1,2,1986.42,2016-05-09,ativo
+442,Maria Liz Ramos,F,1,1,1,1,1906.0,2016-01-06,ativo
+443,Catarina Nascimento,F,1,6,26,4,3560.49,2016-08-30,ativo
+444,Davi Luiz Fernandes,M,1,1,2,2,2606.31,2024-03-13,inativo
+445,Bernardo Rocha,M,1,2,8,1,3948.08,2016-01-23,ativo
+446,Maria Eduarda Martins,F,1,1,1,1,2132.15,2016-06-19,ativo
+447,João Gabriel Pinto,M,1,4,20,4,5626.06,2024-02-12,ativo
+448,Nicole da Paz,F,1,1,2,1,2685.58,2024-07-02,ativo
+449,Bernardo Carvalho,M,1,1,2,3,2300.79,2019-11-10,ativo
+450,Rafael Sousa,M,1,1,2,1,2303.68,2017-02-05,ativo
+451,Isaque Correia,M,1,1,2,3,2570.19,2018-04-23,ativo
+452,Maria Julia da Conceição,F,1,2,7,2,2768.11,2017-03-27,ativo
+453,Fernanda Campos,F,1,1,6,4,13174.63,2019-04-16,ativo
+454,Ravi Câmara,M,1,3,13,3,4412.68,2018-08-10,ativo
+455,Matheus da Paz,M,1,1,1,2,2158.31,2015-08-28,ativo
+456,João Miguel Pacheco,M,1,1,2,1,2339.66,2016-02-15,ativo
+457,Antônio Pires,M,1,3,14,4,5605.59,2021-06-16,ativo
+458,Dra. Aylla da Costa,F,1,1,3,1,3845.22,2017-08-26,ativo
+459,Srta. Mariana Lopes,F,1,4,20,4,5542.31,2021-05-14,ativo
+460,Lucas Gabriel Marques,M,1,1,6,4,14526.51,2021-01-29,ativo
+461,Bernardo Mendes,M,1,1,1,3,1887.52,2020-05-11,ativo
+462,Ana Liz Silva,F,1,1,1,2,2086.78,2015-09-01,ativo
+463,Luiz Henrique Pastor,M,1,7,31,4,6769.72,2015-10-25,ativo
+464,Letícia Martins,F,1,1,1,1,1920.71,2016-10-07,ativo
+465,Davi Luiz Mendonça,M,1,3,13,3,3817.28,2021-04-20,ativo
+466,Isabelly Barros,F,1,5,22,1,3588.95,2019-03-30,ativo
+467,Eduarda Ribeiro,F,1,1,3,3,3948.79,2019-05-23,inativo
+468,Brenda Ferreira,F,1,3,12,3,3022.75,2017-06-23,ativo
+469,Benjamim Cardoso,M,1,2,7,2,2554.46,2018-08-01,ativo
+470,Liz Vieira,F,1,1,3,2,3639.1,2020-01-04,ativo
+471,Léo Vasconcelos,M,1,4,18,3,3029.62,2015-01-06,ativo
+472,Sr. Luiz Otávio Andrade,M,1,2,7,2,2789.81,2018-12-09,ativo
+473,Francisco Costa,M,1,2,10,4,6476.45,2016-10-28,ativo
+474,Ana Laura Silveira,F,1,1,1,1,1904.45,2015-10-31,ativo
+475,Clarice da Paz,F,1,1,1,1,2176.73,2018-10-16,ativo
+476,Theodoro Santos,M,1,2,7,1,3159.71,2021-10-23,inativo
+477,Nicolas Macedo,M,1,1,1,3,1875.99,2021-03-19,ativo
+478,Alícia Barbosa,F,1,1,1,1,1895.02,2019-05-29,ativo
+479,Manuella Pereira,F,1,1,1,2,1971.04,2024-03-28,ativo
+480,Joaquim da Mata,M,1,1,1,2,1868.33,2015-12-02,ativo
+481,Davi Miguel Vasconcelos,M,1,5,22,2,3894.88,2016-01-09,ativo
+482,Sr. João Gabriel Rezende,M,1,1,1,1,1874.63,2017-12-14,ativo
+483,Dr. Bruno Leão,M,1,6,26,4,3726.7,2015-12-18,ativo
+484,Alícia Farias,F,1,2,9,4,4841.27,2024-06-05,ativo
+485,Dr. Dante Santos,M,1,8,34,4,8809.08,2020-05-04,ativo
+486,Danilo Melo,M,1,6,25,4,2656.98,2016-05-07,inativo
+487,Luan Silva,M,1,7,29,4,2169.51,2016-05-31,ativo
+488,Benjamim Alves,M,1,4,17,1,2293.54,2024-05-09,ativo
+489,Breno da Mata,M,1,4,19,4,4130.54,2021-03-11,ativo
+490,Luiz Henrique Dias,M,1,2,10,4,6679.83,2016-04-05,ativo
+491,Levi Jesus,M,1,3,14,4,5909.47,2021-04-23,ativo
+492,Pietra Barbosa,F,1,6,27,4,7255.79,2019-04-18,ativo
+493,Guilherme Campos,M,1,2,7,3,2782.08,2021-10-29,ativo
+494,Diogo Leão,M,1,1,4,4,6035.77,2023-05-13,ativo
+495,Dom Pacheco,M,1,1,1,2,2117.46,2018-02-22,ativo
+496,Srta. Emanuelly Vieira,F,1,4,21,4,9911.83,2023-05-05,ativo
+497,Emanuelly Vasconcelos,F,1,1,2,1,2587.33,2019-12-15,ativo
+498,Lorena Novais,F,1,4,19,4,5300.78,2020-10-11,ativo
+499,Yago da Costa,M,1,4,18,3,3024.41,2024-11-10,ativo
+500,Enzo Gabriel Brito,M,1,6,25,4,2246.1,2020-02-13,ativo
+501,Danilo Mendonça,M,1,1,1,2,1985.69,2022-02-15,inativo
+502,Maysa Melo,F,1,1,2,2,2467.66,2021-07-31,ativo
+503,Theodoro Mendes,M,1,6,25,4,2864.7,2018-03-13,ativo
+504,Théo Santos,M,1,6,27,4,5928.64,2022-04-05,ativo
+505,Augusto Campos,M,1,4,18,3,3091.7,2015-02-06,ativo
+506,Thales Garcia,M,1,1,3,3,3223.77,2024-01-11,inativo
+507,Luana Viana,F,1,4,17,2,2337.29,2020-02-24,ativo
+508,Renan Vargas,M,1,4,19,4,4595.73,2015-01-31,ativo
+509,Sophie Fonseca,F,1,6,26,4,4471.01,2018-05-07,ativo
+510,Benjamin Campos,M,1,1,1,2,1930.05,2017-12-05,ativo
+511,Marina Lima,F,1,4,17,1,2110.38,2015-08-21,ativo
+512,Maya Montenegro,F,1,3,14,4,5521.13,2022-05-08,ativo
+513,Leonardo Mendonça,M,1,7,30,4,4605.1,2018-11-06,ativo
+514,Thomas da Mota,M,1,3,14,4,5859.79,2020-09-08,ativo
+515,Arthur Vargas,M,1,4,18,2,2635.03,2016-06-08,ativo
+516,Srta. Milena da Cruz,F,1,3,15,4,7893.85,2022-05-04,ativo
+517,Rodrigo Aparecida,M,1,4,17,2,2272.85,2019-03-03,ativo
+518,Pedro Pinto,M,1,6,26,4,4799.59,2020-04-18,inativo
+519,Brayan Leão,M,1,6,26,4,3947.53,2024-10-06,inativo
+520,Théo Castro,M,1,1,2,2,2541.64,2016-08-09,ativo
+521,Eloá da Cunha,F,1,5,22,1,3631.03,2018-07-07,ativo
+522,Thomas Fernandes,M,1,1,3,1,3168.61,2020-06-28,ativo
+523,Srta. Isabella Rodrigues,F,1,1,2,2,2457.65,2020-05-09,ativo
+524,Cauê Rocha,M,1,1,1,2,1805.63,2023-06-28,ativo
+525,João Pedro Ramos,M,1,4,18,3,2599.06,2024-11-01,ativo
+526,Theo Borges,M,1,1,2,1,2300.21,2018-05-06,inativo
+527,Miguel Aparecida,M,1,3,13,3,3933.67,2016-07-02,ativo
+528,Stephany Vargas,F,1,1,1,2,2179.23,2015-03-20,ativo
+529,Ana Clara Farias,F,1,1,3,1,3589.69,2016-05-19,ativo
+530,Hadassa Alves,F,1,1,4,4,5383.68,2021-08-29,inativo
+531,Júlia Novais,F,1,4,17,2,2213.85,2019-12-25,ativo
+532,Benjamin Azevedo,M,1,2,7,3,2986.63,2015-02-08,ativo
+533,Sabrina Câmara,F,1,4,17,1,2163.38,2019-09-12,ativo
+534,João Gabriel da Luz,M,1,4,17,1,1868.41,2020-07-31,ativo
+535,Liam Nascimento,M,1,1,2,3,2321.0,2019-08-06,ativo
+536,Mathias Vasconcelos,M,1,2,7,2,3153.19,2017-08-18,ativo
+537,Maria Clara Sá,F,1,7,31,4,6503.53,2016-01-04,ativo
+538,Davi Miguel Macedo,M,1,4,20,4,6466.51,2018-04-27,ativo
+539,João Felipe da Rosa,M,1,5,24,4,8704.5,2023-12-28,ativo
+540,Cauê Azevedo,M,1,1,4,4,6335.44,2024-07-21,ativo
+541,Giovanna Silva,F,1,1,4,4,6432.63,2024-11-07,ativo
+542,Sr. Benjamim Lima,M,1,1,1,2,1960.1,2018-01-18,ativo
+543,Alana da Paz,F,1,2,8,1,4086.12,2016-04-08,ativo
+544,Ana Luiza Moura,F,1,8,35,4,8311.14,2023-12-31,ativo
+545,Cauã Nascimento,M,1,3,14,4,5417.04,2020-06-01,inativo
+546,Sr. Levi Gonçalves,M,1,2,7,2,2683.13,2015-02-20,ativo
+547,Elisa Macedo,F,1,5,23,4,5347.52,2020-10-27,ativo
+548,Cecilia Cavalcante,F,1,1,2,2,2349.15,2022-06-11,ativo
+549,Noah Cardoso,M,1,6,26,4,4981.69,2015-02-17,ativo
+550,José Miguel Vasconcelos,M,1,6,27,4,7238.83,2023-06-05,ativo
+551,Diego Cirino,M,1,8,33,4,5445.41,2019-07-10,ativo
+552,João Miguel Ribeiro,M,1,2,8,2,3288.02,2020-01-06,ativo
+553,Maria Laura Ribeiro,F,1,4,17,1,2042.06,2021-04-01,ativo
+554,Maria Flor Cavalcanti,F,1,5,24,4,8275.08,2022-05-05,ativo
+555,Clara da Paz,F,1,1,1,2,1889.17,2018-09-21,ativo
+556,João Pedro Pinto,M,1,2,9,4,5573.87,2016-02-04,ativo
+557,Dr. João Vasconcelos,M,1,1,3,2,3964.43,2021-02-21,ativo
+558,Ana Julia Cirino,F,1,1,1,3,1856.18,2023-04-30,ativo
+559,Brayan Cirino,M,1,3,12,2,3451.15,2017-06-02,ativo
+560,Sra. Manuella Rezende,F,1,4,17,3,2048.68,2024-05-23,ativo
+561,Lucas Gonçalves,M,1,7,30,4,4383.97,2020-08-05,ativo
+562,Bianca Farias,F,1,3,13,3,4085.12,2023-10-05,inativo
+563,Oliver Araújo,M,1,3,14,4,4692.57,2022-05-17,ativo
+564,Ana Liz Sampaio,F,1,2,8,3,4179.5,2023-07-20,ativo
+565,Luiz Henrique Machado,M,1,1,1,1,2121.92,2019-08-18,ativo
+566,Daniela Ramos,F,1,2,9,4,5321.71,2022-12-25,ativo
+567,Mathias Monteiro,M,1,1,1,3,2085.75,2018-11-15,inativo
+568,Gael Rezende,M,1,4,21,4,9711.25,2022-12-19,ativo
+569,Mateus Vasconcelos,M,1,2,8,2,3867.16,2022-07-24,ativo
+570,Joana da Rosa,F,1,1,3,3,3808.3,2016-03-12,ativo
+571,Ryan Viana,M,1,4,17,1,2250.11,2018-03-19,ativo
+572,Theodoro Souza,M,1,1,3,3,3204.0,2015-05-13,ativo
+573,Rodrigo da Mota,M,1,3,14,4,5342.83,2023-04-29,ativo
+574,Sr. Diogo Leão,M,1,2,9,4,5544.19,2019-04-12,ativo
+575,Srta. Luna da Mata,F,1,8,33,4,6104.25,2023-05-05,ativo
+576,Heloisa da Luz,F,1,5,24,4,8659.97,2023-06-20,ativo
+577,Olivia Pires,F,1,1,3,2,3193.5,2016-12-27,inativo
+578,Marcelo da Luz,M,1,8,35,4,8358.06,2019-10-22,ativo
+579,Levi Montenegro,M,1,1,3,2,3005.65,2022-12-16,inativo
+580,Enzo Gabriel Ramos,M,1,7,30,4,4660.49,2020-07-02,ativo
+581,Vinícius Lopes,M,1,1,3,1,3525.4,2020-11-02,ativo
+582,Vinicius Vasconcelos,M,1,2,8,1,3291.95,2024-11-27,ativo
+583,João Vitor Garcia,M,1,1,1,3,2101.06,2020-04-29,inativo
+584,Maria Sophia Ferreira,F,1,8,33,4,6337.88,2017-09-11,inativo
+585,Diego Mendes,M,1,3,16,4,12730.21,2019-04-12,inativo
+586,Mariane Lopes,F,1,1,2,3,2369.7,2024-03-21,ativo
+587,Luiz Felipe Pinto,M,1,2,8,3,3496.43,2017-02-27,ativo
+588,Danilo Fogaça,M,1,1,5,4,8546.64,2022-01-11,ativo
+589,Mirella Campos,F,1,5,24,4,7848.42,2017-04-22,ativo
+590,Emanuella Barros,F,1,8,35,4,9939.68,2023-05-18,ativo
+591,Dr. Brayan da Luz,M,1,4,17,1,1843.95,2023-11-28,ativo
+592,Mathias Nogueira,M,1,6,28,4,11630.53,2022-01-25,ativo
+593,Mateus Freitas,M,1,1,1,3,1802.36,2021-12-07,ativo
+594,Maria Isis Moraes,F,1,1,3,3,3357.7,2016-03-10,ativo
+595,Dra. Alana Abreu,F,1,3,12,2,3448.68,2019-06-07,ativo
+596,Otávio Câmara,M,1,1,1,3,2098.7,2018-04-23,inativo
+597,Sr. Pietro Abreu,M,1,4,20,4,6692.53,2015-02-15,ativo
+598,Diego Marques,M,1,1,1,3,2038.66,2021-02-20,inativo
+599,Vicente Marques,M,1,4,20,4,6015.78,2022-03-30,inativo
+600,Caleb Novaes,M,1,1,2,1,2351.65,2017-01-12,ativo
+601,Francisco Lima,M,2,1,3,3,3990.08,2020-03-04,ativo
+602,Thales Cassiano,M,2,4,17,3,1918.45,2020-06-18,inativo
+603,João Lucas Pastor,M,2,4,17,1,1971.08,2017-03-03,ativo
+604,Levi Ramos,M,2,3,12,3,3208.92,2021-05-10,ativo
+605,Apollo Pereira,M,2,2,7,1,2672.32,2022-12-27,ativo
+606,João Pedro Cirino,M,2,5,22,2,3732.97,2020-03-10,ativo
+607,Sophie Pinto,F,2,2,7,1,2951.89,2024-06-09,ativo
+608,Dra. Juliana Araújo,F,2,6,25,4,2786.84,2023-02-27,ativo
+609,Luiz Gustavo Guerra,M,2,2,7,2,2907.32,2023-08-17,ativo
+610,Maria Cecília Vieira,F,2,3,13,2,4498.73,2022-05-02,ativo
+611,Calebe Fonseca,M,2,1,3,2,3733.23,2016-07-02,ativo
+612,Oliver Viana,M,2,1,2,3,2597.61,2022-09-03,ativo
+613,Cauã Pastor,M,2,2,7,3,3164.1,2024-10-12,inativo
+614,Alícia da Costa,F,2,2,8,2,3418.82,2017-08-07,ativo
+615,Nathan Cunha,M,2,1,1,2,2163.09,2019-05-09,ativo
+616,Henry Lopes,M,2,1,6,4,12296.28,2024-05-12,ativo
+617,Pietro Montenegro,M,2,3,13,3,3878.52,2022-04-30,inativo
+618,Marcos Vinicius Machado,M,2,1,5,4,7445.8,2018-12-16,ativo
+619,Dr. Henrique Pimenta,M,2,5,24,4,7013.2,2019-12-07,ativo
+620,Henry Gabriel Ferreira,M,2,3,12,2,2930.83,2021-10-01,ativo
+621,Benjamim Gomes,M,2,1,3,2,3720.26,2022-07-28,ativo
+622,Gael Sá,M,2,1,3,1,3022.45,2016-06-07,ativo
+623,João Lucas Teixeira,M,2,3,12,1,3200.59,2016-11-12,ativo
+624,João Vitor Costela,M,2,7,30,4,4345.41,2024-11-07,ativo
+625,Dra. Manuella Souza,F,2,1,1,2,1979.68,2024-09-22,ativo
+626,Marcelo Siqueira,M,2,1,1,1,2033.06,2021-12-27,ativo
+627,Cauã da Rosa,M,2,4,17,3,2072.08,2015-10-09,ativo
+628,Bryan da Mata,M,2,1,1,3,2143.84,2022-09-04,ativo
+629,Arthur Gabriel Garcia,M,2,1,2,1,2568.85,2024-11-04,ativo
+630,Vicente Cunha,M,2,1,2,3,2278.2,2021-01-17,ativo
+631,Letícia Freitas,F,2,4,18,2,2817.64,2024-10-23,ativo
+632,Davi Barros,M,2,1,3,2,3789.56,2018-12-06,ativo
+633,Maria Liz Pinto,F,2,4,19,4,4146.58,2017-11-08,ativo
+634,Mathias Abreu,M,2,6,25,4,2901.41,2017-11-21,ativo
+635,Ana Carolina Souza,F,2,4,18,1,2494.26,2019-03-17,ativo
+636,Heloisa Ferreira,F,2,1,1,3,1861.91,2021-07-25,ativo
+637,Maria Fernanda Fogaça,F,2,2,8,3,3475.56,2019-06-16,ativo
+638,Cauê Abreu,M,2,4,18,3,2696.17,2020-06-04,ativo
+639,João Felipe Rios,M,2,1,3,3,3735.78,2016-05-02,ativo
+640,Gustavo Henrique Castro,M,2,4,17,2,1928.67,2023-10-25,ativo
+641,Sr. Brayan da Mata,M,2,4,19,4,4241.11,2024-01-08,ativo
+642,Vinicius da Luz,M,2,7,30,4,3596.12,2019-02-27,ativo
+643,Rhavi Oliveira,M,2,1,6,4,13455.86,2022-12-24,inativo
+644,Dr. João Pedro da Luz,M,2,4,17,1,2096.62,2017-04-06,inativo
+645,Lívia Azevedo,F,2,2,7,3,3048.77,2020-10-13,ativo
+646,Igor Almeida,M,2,4,18,1,2924.02,2015-12-22,inativo
+647,Larissa Almeida,F,2,1,1,3,2034.43,2015-03-04,ativo
+648,Miguel Cavalcanti,M,2,1,1,3,2131.91,2018-11-26,ativo
+649,Ágatha Teixeira,F,2,1,5,4,7909.52,2021-06-12,ativo
+650,Pedro Miguel da Conceição,M,2,2,8,2,3703.17,2016-04-24,ativo
+651,Ísis Sá,F,2,6,27,4,6649.79,2019-03-25,ativo
+652,Maria Luiza Marques,F,2,4,21,4,10835.39,2021-07-31,inativo
+653,Bruno Mendes,M,2,1,1,1,2115.46,2022-08-04,ativo
+654,Sra. Nina Sampaio,F,2,1,1,3,2014.26,2024-05-01,ativo
+655,Davi Luiz da Luz,M,2,1,3,3,3341.99,2017-01-01,ativo
+656,Valentim Moreira,M,2,6,25,4,2957.69,2020-08-05,ativo
+657,Diego Almeida,M,2,1,1,1,1891.68,2024-05-18,ativo
+658,Luiz Fernando Azevedo,M,2,1,4,4,6013.72,2021-11-19,ativo
+659,Carolina da Paz,F,2,7,31,4,6056.79,2020-07-09,inativo
+660,Sra. Ana Clara Jesus,F,2,3,12,3,2928.01,2018-02-21,ativo
+661,Gabriela Novaes,F,2,1,2,3,2453.91,2015-05-14,ativo
+662,Calebe Cassiano,M,2,4,17,3,2385.9,2020-10-23,ativo
+663,Yasmin Azevedo,F,2,1,1,2,2032.4,2019-01-21,ativo
+664,Miguel Duarte,M,2,3,12,3,3129.94,2018-11-06,ativo
+665,Thomas da Mata,M,2,1,3,2,3372.31,2018-02-19,ativo
+666,Danilo Correia,M,2,7,30,4,4721.29,2024-01-07,ativo
+667,Brayan Vieira,M,2,1,1,1,2183.66,2020-04-21,ativo
+668,João Vitor Alves,M,2,2,11,4,13397.56,2023-10-22,ativo
+669,Samuel da Mota,M,2,6,25,4,2279.18,2015-09-03,ativo
+670,Rodrigo Barros,M,2,5,22,2,3744.59,2019-01-18,ativo
+671,Juan Marques,M,2,5,22,2,3411.76,2024-09-22,ativo
+672,Luan Costela,M,2,3,13,2,4038.44,2018-12-25,ativo
+673,Théo da Rocha,M,2,4,18,3,2462.73,2018-03-19,ativo
+674,Dra. Zoe Viana,F,2,6,26,4,4892.85,2022-01-29,ativo
+675,Bruno Fogaça,M,2,6,25,4,2474.9,2018-07-21,ativo
+676,Sabrina Peixoto,F,2,3,13,2,4387.69,2023-05-22,ativo
+677,Heloísa Barros,F,2,1,1,3,1809.24,2017-08-19,ativo
+678,Heloísa Costa,F,2,4,17,1,1900.15,2016-01-27,ativo
+679,Sra. Sophia Sampaio,F,2,3,12,1,3077.91,2016-03-01,ativo
+680,Henry Brito,M,2,3,15,4,6618.74,2023-04-10,ativo
+681,Alice Silva,F,2,1,3,3,3028.57,2019-01-01,inativo
+682,Dr. João Miguel Freitas,M,2,2,11,4,12162.34,2021-02-24,ativo
+683,Cecília Oliveira,F,2,4,17,3,2158.55,2023-05-26,ativo
+684,Enzo Gabriel Monteiro,M,2,2,8,2,3509.66,2020-05-26,ativo
+685,Clarice das Neves,F,2,2,8,2,3459.81,2015-02-13,ativo
+686,Gabrielly Brito,F,2,5,22,1,3469.2,2022-09-18,inativo
+687,Rebeca Duarte,F,2,2,7,2,2801.3,2021-09-11,ativo
+688,João da Rocha,M,2,1,2,2,2536.33,2017-10-20,ativo
+689,Kamilly da Rocha,F,2,1,1,2,1905.19,2022-01-05,ativo
+690,Marina da Paz,F,2,6,27,4,6869.28,2022-04-10,ativo
+691,Brenda Fonseca,F,2,1,4,4,5273.61,2016-03-28,ativo
+692,Luiz Miguel Marques,M,2,1,2,1,2312.67,2016-09-15,ativo
+693,Dr. Fernando Pimenta,M,2,1,1,3,1907.68,2019-12-01,ativo
+694,Gustavo Montenegro,M,2,1,2,2,2405.15,2023-10-24,ativo
+695,Hellena Fogaça,F,2,2,9,4,4995.37,2015-08-18,ativo
+696,Francisco Mendonça,M,2,3,12,2,3426.99,2024-03-01,ativo
+697,Enzo Gabriel Mendonça,M,2,7,30,4,4077.2,2017-10-09,ativo
+698,Dr. Fernando Rodrigues,M,2,2,9,4,5281.71,2020-04-20,ativo
+699,Elisa Borges,F,2,7,29,4,2582.59,2017-11-03,ativo
+700,Fernando Cunha,M,2,1,1,1,2066.68,2017-08-24,ativo
+701,Ravi Lucca Jesus,M,2,1,1,1,1847.86,2015-02-06,inativo
+702,Miguel Brito,M,2,4,19,4,4232.49,2017-10-15,ativo
+703,Dante Fernandes,M,2,3,15,4,7993.95,2015-09-02,ativo
+704,Sr. Eduardo Mendes,M,2,2,7,2,2841.49,2021-04-06,ativo
+705,Maria Flor Jesus,F,2,5,22,2,3192.97,2019-01-07,ativo
+706,Nicolas Aragão,M,2,1,3,3,3559.02,2022-10-26,ativo
+707,Gabriel Vargas,M,2,3,12,3,3127.88,2024-08-25,ativo
+708,Cauã Fernandes,M,2,1,1,2,1905.34,2020-02-03,ativo
+709,Heloisa Vieira,F,2,1,1,2,1807.49,2023-09-14,ativo
+710,Matteo Cirino,M,2,1,5,4,8638.1,2020-11-16,ativo
+711,Stephany Silva,F,2,1,1,2,1963.92,2016-03-28,ativo
+712,Laís Carvalho,F,2,1,5,4,7357.28,2017-04-07,ativo
+713,Matteo Pacheco,M,2,1,2,2,2433.16,2020-11-23,ativo
+714,Noah Pereira,M,2,1,1,1,2087.14,2017-05-04,ativo
+715,Júlia Rocha,F,2,5,22,2,3638.92,2021-04-04,ativo
+716,Ana Laura Melo,F,2,5,23,4,4587.45,2020-12-06,ativo
+717,Dr. Renan Montenegro,M,2,1,5,4,8921.17,2016-02-19,ativo
+718,Calebe Pastor,M,2,1,2,3,2349.26,2017-01-02,ativo
+719,Dr. Raul Siqueira,M,2,4,19,4,4864.85,2022-11-17,ativo
+720,Ana Beatriz Câmara,F,2,1,1,2,1960.62,2022-05-17,ativo
+721,Mariane da Conceição,F,2,2,8,2,3515.15,2024-06-22,ativo
+722,Bárbara Vasconcelos,F,2,2,9,4,5412.62,2019-03-17,ativo
+723,Marina da Luz,F,2,1,5,4,7895.0,2015-01-01,ativo
+724,Ana Julia Cavalcanti,F,2,3,13,2,4493.41,2015-01-27,ativo
+725,João Lucas Vasconcelos,M,2,6,25,4,2857.55,2021-03-17,ativo
+726,Arthur Miguel Melo,M,2,3,12,1,3122.26,2016-07-20,ativo
+727,Dra. Laura Barros,F,2,1,1,3,1920.12,2019-06-26,ativo
+728,João Guilherme Casa Grande,M,2,1,1,2,1993.01,2024-04-05,inativo
+729,Julia Leão,F,2,5,22,1,3642.25,2023-03-13,ativo
+730,Luiz Gustavo Araújo,M,2,4,20,4,6001.58,2019-09-03,inativo
+731,João Guilherme Pacheco,M,2,4,19,4,5274.22,2022-02-09,ativo
+732,Juan Cirino,M,2,1,1,1,2015.97,2018-08-31,ativo
+733,Apollo Alves,M,2,1,3,2,3392.88,2023-06-11,ativo
+734,Ryan Fernandes,M,2,1,1,1,1957.73,2018-10-08,ativo
+735,Luiz Gustavo Gonçalves,M,2,1,1,3,1834.03,2019-11-15,ativo
+736,Thomas Costela,M,2,1,2,3,2492.72,2021-05-29,ativo
+737,Bryan Pacheco,M,2,4,17,2,1842.99,2018-08-17,ativo
+738,Heitor Abreu,M,2,1,2,1,2419.16,2018-08-06,ativo
+739,Cecilia Leão,F,2,4,17,2,2009.83,2021-12-27,ativo
+740,Josué Teixeira,M,2,5,22,1,3373.82,2016-04-05,ativo
+741,Davi Lucas Gonçalves,M,2,3,12,2,3382.71,2015-02-26,ativo
+742,Marcela Fernandes,F,2,1,2,3,2399.13,2021-01-12,ativo
+743,Sr. Henrique Sales,M,2,4,18,1,2898.43,2022-10-18,ativo
+744,Kevin Alves,M,2,3,14,4,4565.22,2015-09-04,ativo
+745,Ana Carolina Albuquerque,F,2,3,12,1,3258.33,2015-09-30,ativo
+746,João Casa Grande,M,2,5,23,4,5796.42,2018-04-13,inativo
+747,Sra. Ana Beatriz Alves,F,2,1,1,1,2190.64,2018-07-16,ativo
+748,Yago Pereira,M,2,1,1,3,2186.72,2022-12-28,ativo
+749,Dr. Ravy Melo,M,2,2,7,1,2775.38,2015-03-17,ativo
+750,Davi Lucas Machado,M,2,3,12,3,3484.77,2018-02-03,ativo
+751,Bruna Almeida,F,2,6,27,4,7129.72,2021-03-23,inativo
+752,Heitor Martins,M,2,1,1,3,1854.9,2019-04-15,ativo
+753,Sra. Clarice Fonseca,F,2,6,26,4,4126.0,2019-10-13,inativo
+754,Bárbara Ferreira,F,2,1,2,1,2324.05,2021-07-07,ativo
+755,Maria Liz Camargo,F,2,6,26,4,4557.7,2019-10-28,inativo
+756,Dra. Ágatha Teixeira,F,2,1,5,4,8834.22,2015-10-05,ativo
+757,Manuella Camargo,F,2,1,1,3,2151.86,2015-05-01,ativo
+758,Stephany Campos,F,2,1,2,3,2465.8,2023-04-13,ativo
+759,Isabel Pereira,F,2,1,1,3,2104.98,2021-12-02,ativo
+760,Kaique Novaes,M,2,1,1,2,2074.95,2015-11-22,ativo
+761,Vitor Cavalcante,M,2,2,8,2,3912.02,2017-01-23,inativo
+762,Rhavi Porto,M,2,1,1,1,1812.89,2018-01-10,inativo
+763,João Guilherme Camargo,M,2,4,17,1,1922.74,2019-12-05,inativo
+764,João Caldeira,M,2,1,2,2,2348.07,2023-09-15,ativo
+765,Maria Flor Nogueira,F,2,1,1,3,2044.6,2021-05-31,ativo
+766,Arthur Oliveira,M,2,6,27,4,6541.3,2020-02-15,ativo
+767,Leandro da Mota,M,2,7,30,4,4093.42,2021-04-03,ativo
+768,Sra. Ana Carolina Fernandes,F,2,7,29,4,2351.64,2023-09-04,ativo
+769,Davi Macedo,M,2,2,8,3,3254.55,2016-08-05,ativo
+770,Ana Liz Aparecida,F,2,1,2,3,2307.86,2022-10-22,ativo
+771,Dr. Thomas Rezende,M,2,1,1,3,1981.47,2017-04-07,inativo
+772,Rodrigo Borges,M,2,1,2,1,2626.88,2023-01-21,ativo
+773,Dom Peixoto,M,2,4,18,3,2468.25,2019-04-23,ativo
+774,Sra. Ísis Vargas,F,2,3,12,1,3185.24,2023-08-13,ativo
+775,Rodrigo Teixeira,M,2,6,27,4,5824.25,2017-01-02,ativo
+776,Davi Luiz Lima,M,2,1,3,2,3960.97,2022-01-09,ativo
+777,Sra. Anna Liz Jesus,F,2,7,29,4,2612.32,2020-02-22,ativo
+778,João da Luz,M,2,5,23,4,5240.2,2021-08-08,ativo
+779,Vitor Novaes,M,2,2,8,3,3206.57,2018-02-13,ativo
+780,Pedro Henrique Cunha,M,2,5,22,2,3148.26,2015-05-31,ativo
+781,Otto Montenegro,M,2,3,13,1,3831.11,2015-07-20,ativo
+782,Maitê Peixoto,F,2,1,1,3,2064.37,2021-09-02,ativo
+783,Benício Caldeira,M,2,7,30,4,4040.28,2016-01-17,ativo
+784,Davi Miguel Ramos,M,2,6,27,4,7016.88,2018-04-14,ativo
+785,Henrique Fernandes,M,2,6,26,4,4120.64,2022-10-21,ativo
+786,Vitor Gabriel Moraes,M,2,3,16,4,12115.79,2020-06-04,ativo
+787,Fernando Viana,M,2,4,19,4,4640.58,2017-11-29,ativo
+788,Ana Luiza Almeida,F,2,1,1,3,2025.05,2023-03-06,ativo
+789,Sr. Enzo Rios,M,2,1,2,1,2625.15,2015-01-07,ativo
+790,Anthony Almeida,M,2,5,23,4,4811.0,2019-08-23,ativo
+791,Sr. Lucas Gabriel Alves,M,2,5,22,2,3640.62,2017-11-08,ativo
+792,João Miguel Caldeira,M,2,2,7,3,2504.29,2018-09-27,ativo
+793,Sra. Esther Azevedo,F,2,3,12,2,2922.94,2024-05-08,ativo
+794,Sofia Rodrigues,F,2,6,27,4,6791.3,2016-09-28,ativo
+795,Melina Montenegro,F,2,2,7,2,3048.79,2023-04-30,ativo
+796,João Vitor Farias,M,2,3,14,4,5332.77,2017-05-03,ativo
+797,Valentim da Cunha,M,2,6,27,4,5632.43,2018-02-22,ativo
+798,Vicente Dias,M,2,1,2,3,2299.58,2019-05-15,ativo
+799,Henry Pereira,M,2,4,17,3,2314.69,2015-05-10,ativo
+800,Lucas Gabriel Mendes,M,2,6,26,4,4744.19,2017-06-04,ativo
+801,Bruno Pinto,M,2,1,1,1,1880.84,2019-12-23,ativo
+802,Esther Cunha,F,2,6,25,4,2472.09,2023-03-20,inativo
+803,Luan da Cruz,M,2,1,3,3,3098.25,2022-08-03,inativo
+804,Antony das Neves,M,2,1,1,1,2145.92,2015-01-17,ativo
+805,Luiz Otávio Vieira,M,2,5,24,4,7666.58,2016-02-27,ativo
+806,Letícia Abreu,F,2,1,2,1,2387.29,2018-08-07,ativo
+807,Léo Machado,M,2,2,9,4,5506.69,2016-09-03,ativo
+808,Dr. Marcelo Pacheco,M,2,7,30,4,3653.56,2021-02-28,ativo
+809,Luan Mendonça,M,2,4,17,1,1946.9,2018-06-29,ativo
+810,Sr. Noah Sousa,M,2,2,7,3,2829.51,2015-07-26,ativo
+811,Felipe Rocha,M,2,2,7,3,2917.28,2022-01-22,ativo
+812,Manuella Vasconcelos,F,2,3,12,3,3372.21,2023-07-04,ativo
+813,Pedro da Rocha,M,2,7,31,4,6198.54,2016-01-16,ativo
+814,Allana Rodrigues,F,2,2,8,3,3884.48,2023-08-06,ativo
+815,João Casa Grande,M,2,1,4,4,5925.41,2019-05-25,ativo
+816,Luara Lima,F,2,1,4,4,5487.14,2015-05-04,ativo
+817,Sr. Igor Aragão,M,2,2,9,4,4923.39,2021-10-11,ativo
+818,Gustavo Farias,M,2,1,3,3,3106.98,2022-04-14,ativo
+819,João Felipe Aparecida,M,2,2,8,1,3438.58,2021-02-22,ativo
+820,André Andrade,M,2,1,1,2,2077.62,2023-10-18,inativo
+821,Benjamim Leão,M,2,1,2,3,2303.85,2015-11-16,ativo
+822,Dra. Bianca Sá,F,2,5,22,2,3596.08,2021-03-23,ativo
+823,Davi Lucca Vasconcelos,M,2,1,2,3,2558.96,2024-02-17,ativo
+824,Maria Isis Campos,F,2,1,2,1,2236.89,2024-02-29,ativo
+825,Benjamim Borges,M,2,4,19,4,5135.62,2020-01-30,ativo
+826,Samuel Gomes,M,2,3,12,2,3277.06,2018-05-12,ativo
+827,Camila Gonçalves,F,2,1,5,4,7869.45,2016-01-01,ativo
+828,Vicente Cirino,M,2,2,9,4,5778.76,2019-02-21,inativo
+829,Brenda Cunha,F,2,1,2,1,2787.22,2024-08-28,ativo
+830,Leandro Sampaio,M,2,2,8,3,3825.21,2019-04-17,ativo
+831,Cauã Lima,M,2,1,1,3,1855.63,2019-04-25,ativo
+832,Yuri Santos,M,2,2,7,1,3110.91,2016-07-04,ativo
+833,Lorena Rodrigues,F,2,1,4,4,5986.89,2015-12-13,ativo
+834,Srta. Jade Montenegro,F,2,6,27,4,6890.78,2021-12-27,ativo
+835,Mathias Carvalho,M,2,3,13,1,3855.31,2019-10-06,ativo
+836,José Miguel Alves,M,2,5,22,2,3501.73,2021-02-15,ativo
+837,Yago Casa Grande,M,2,1,2,3,2421.15,2020-05-26,inativo
+838,Luiz Felipe Albuquerque,M,2,4,18,2,3087.48,2020-03-19,ativo
+839,Erick Castro,M,2,3,12,3,3241.46,2022-07-02,ativo
+840,Dra. Luiza Brito,F,2,5,22,2,3052.77,2020-12-31,ativo
+841,Sr. Daniel Sales,M,2,2,8,2,3933.81,2018-12-16,inativo
+842,Maitê Cavalcante,F,2,1,1,3,2169.15,2018-05-30,ativo
+843,Sr. Apollo Aragão,M,2,1,2,1,2301.45,2022-05-12,inativo
+844,Maya Dias,F,2,3,12,3,2857.76,2015-11-11,inativo
+845,Thomas Teixeira,M,2,1,1,1,2143.14,2023-04-25,ativo
+846,Fernando Moraes,M,2,3,12,1,3112.66,2017-12-06,ativo
+847,Dr. Pietro Andrade,M,2,1,2,1,2219.85,2016-08-17,ativo
+848,Brenda Pacheco,F,2,5,23,4,5119.42,2017-09-01,ativo
+849,Olívia Ribeiro,F,2,1,2,1,2705.1,2022-03-15,ativo
+850,Lavínia Cardoso,F,2,1,2,2,2485.74,2023-05-15,inativo
+851,Maria Sophia Monteiro,F,2,1,2,2,2434.04,2016-08-17,ativo
+852,Dr. Luigi Nascimento,M,2,1,3,2,3382.0,2020-12-11,ativo
+853,Joaquim Farias,M,2,7,30,4,4934.28,2021-11-05,inativo
+854,Ester Pastor,F,2,1,1,3,1839.31,2021-07-20,ativo
+855,Srta. Laura Albuquerque,F,2,4,19,4,4883.09,2020-10-30,ativo
+856,Giovanna Vieira,F,2,1,2,1,2603.68,2015-02-18,ativo
+857,Dr. Otávio Fonseca,M,2,4,18,2,2980.2,2017-03-01,ativo
+858,Lucas Gabriel Ferreira,M,2,1,2,1,2736.38,2021-09-21,ativo
+859,Maria Laura Jesus,F,2,1,4,4,5194.86,2016-03-30,ativo
+860,Dr. Emanuel Freitas,M,2,2,10,4,6458.17,2023-08-18,ativo
+861,Sra. Isabella Teixeira,F,2,4,17,1,1897.18,2018-02-09,ativo
+862,Nicolas Dias,M,2,1,1,2,2182.24,2016-12-29,ativo
+863,Sr. Mateus Sousa,M,2,7,30,4,3767.66,2016-03-20,ativo
+864,Dra. Luiza Viana,F,2,1,2,3,2747.57,2017-11-26,ativo
+865,Sr. Erick Vasconcelos,M,2,3,12,2,3112.12,2016-09-01,ativo
+866,Henrique Leão,M,2,1,1,2,1860.64,2019-05-22,ativo
+867,Oliver Duarte,M,2,7,30,4,4154.09,2021-01-21,ativo
+868,Sr. João Felipe Vieira,M,2,4,19,4,4181.81,2018-09-27,ativo
+869,Vitor Gabriel Pinto,M,2,3,16,4,10362.67,2015-11-26,ativo
+870,Maria Flor Pinto,F,2,1,1,2,2021.79,2022-05-30,ativo
+871,Luara Cassiano,F,2,6,26,4,4038.89,2024-12-04,ativo
+872,Carolina Garcia,F,2,1,1,3,2087.9,2017-09-03,ativo
+873,Kaique Campos,M,2,2,7,2,2873.76,2015-03-09,ativo
+874,Alexandre Moraes,M,2,4,17,3,1870.91,2022-06-26,ativo
+875,Lorena Barbosa,F,2,6,26,4,4611.58,2015-10-23,ativo
+876,Gabriel Sales,M,2,3,13,1,4418.02,2017-09-21,ativo
+877,Rael Sampaio,M,2,1,1,1,1922.93,2020-02-12,ativo
+878,Lunna Guerra,F,2,1,3,3,3114.18,2023-12-18,ativo
+879,Asafe da Mota,M,2,1,1,3,2134.36,2022-08-10,ativo
+880,Francisco Rocha,M,2,4,18,1,2657.27,2023-07-28,ativo
+881,Fernando Aparecida,M,2,1,1,1,2103.02,2022-10-23,ativo
+882,João Cirino,M,2,1,2,3,2280.02,2021-11-13,ativo
+883,Otto Câmara,M,2,6,25,4,2205.78,2022-12-04,ativo
+884,Natália Rocha,F,2,1,3,3,3772.56,2016-06-03,ativo
+885,Alana Silveira,F,2,2,8,3,4138.09,2022-10-04,ativo
+886,Ravy Lopes,M,2,2,11,4,12508.77,2018-11-25,ativo
+887,Sr. Renan Cavalcanti,M,2,1,6,4,14907.17,2024-09-03,ativo
+888,Yan da Paz,M,2,1,3,2,3659.33,2015-08-06,ativo
+889,Isabel Siqueira,F,2,4,21,4,10897.65,2016-10-16,ativo
+890,Anthony Fonseca,M,2,3,12,2,3104.27,2021-12-01,ativo
+891,Maria Liz Caldeira,F,2,1,3,1,3924.86,2016-10-09,ativo
+892,Dr. Vinícius Casa Grande,M,2,1,4,4,6082.1,2019-09-13,ativo
+893,Caroline Campos,F,2,1,3,1,3326.13,2017-08-29,ativo
+894,Sarah Machado,F,2,1,1,2,1988.4,2015-08-11,inativo
+895,Thomas Melo,M,2,7,30,4,4081.0,2020-02-18,ativo
+896,Ágatha Rocha,F,2,7,29,4,2101.77,2018-02-23,ativo
+897,Maria Cecília da Mota,F,2,2,7,2,2740.5,2021-10-08,ativo
+898,Maria Julia Moreira,F,2,7,32,4,11312.49,2015-12-21,ativo
+899,Thales Cavalcante,M,2,6,25,4,2578.79,2018-02-17,ativo
+900,Pedro Miguel da Rocha,M,2,6,25,4,2547.4,2024-12-31,inativo
+901,Dra. Laura Pinto,F,2,6,27,4,6335.54,2015-06-14,inativo
+902,Ana Júlia Carvalho,F,2,2,8,3,3594.32,2024-03-18,ativo
+903,Eduardo Farias,M,2,1,3,2,3693.16,2017-06-11,ativo
+904,Sr. Calebe Almeida,M,2,3,12,2,3135.85,2016-10-24,ativo
+905,Heloísa Nunes,F,2,4,17,1,2072.9,2024-10-20,ativo
+906,Joaquim Cavalcante,M,2,6,26,4,4555.85,2024-08-25,ativo
+907,Enrico Azevedo,M,2,4,18,2,2637.27,2022-10-30,inativo
+908,Bernardo Costa,M,2,5,23,4,4621.44,2023-04-02,inativo
+909,João Miguel da Mata,M,2,6,26,4,3577.34,2019-02-06,ativo
+910,Yan Jesus,M,2,1,2,3,2622.92,2022-12-15,ativo
+911,Pedro Henrique Moura,M,2,1,2,3,2589.42,2023-06-09,ativo
+912,Ayla Aparecida,F,2,1,3,2,3225.44,2017-12-31,ativo
+913,Heitor Novaes,M,2,1,1,3,1980.96,2020-11-27,ativo
+914,Igor Caldeira,M,2,2,9,4,5849.18,2021-12-18,ativo
+915,Larissa da Cunha,F,2,4,21,4,12532.52,2024-11-29,ativo
+916,Liam Moraes,M,2,6,25,4,2965.3,2016-11-05,ativo
+917,Luiza da Rocha,F,2,2,10,4,6281.03,2018-04-15,ativo
+918,Maria Alice da Rocha,F,2,7,30,4,4130.19,2018-04-09,ativo
+919,Raul Viana,M,2,5,23,4,5279.43,2019-08-14,ativo
+920,Sophie Duarte,F,2,4,18,3,2932.68,2024-06-10,ativo
+921,Matheus Vargas,M,2,3,15,4,6612.99,2017-07-17,ativo
+922,Luna Câmara,F,2,4,17,2,2011.87,2016-11-12,ativo
+923,Felipe Vargas,M,2,2,7,3,2622.75,2022-10-08,inativo
+924,Ísis Casa Grande,F,2,1,1,3,2197.51,2016-06-02,ativo
+925,Dr. Vitor Gabriel Carvalho,M,2,1,3,2,3665.55,2016-08-28,ativo
+926,Arthur Alves,M,2,1,1,2,2168.17,2020-08-07,ativo
+927,Srta. Ester Ribeiro,F,2,7,29,4,2776.12,2022-04-05,ativo
+928,Yago da Mata,M,2,1,5,4,8961.38,2023-12-20,ativo
+929,Ana Lívia Aparecida,F,2,2,9,4,5597.46,2016-07-25,ativo
+930,Pietro Cassiano,M,2,1,2,2,2332.22,2016-01-14,ativo
+931,Dante Rocha,M,2,1,2,2,2668.77,2017-03-12,ativo
+932,Sr. José Duarte,M,2,2,9,4,4631.07,2017-03-07,ativo
+933,Juan Lopes,M,2,2,7,2,2966.74,2016-08-28,ativo
+934,Lucas Gabriel Nogueira,M,2,1,1,2,1937.97,2019-12-31,inativo
+935,Gustavo Henrique Macedo,M,2,4,18,2,3194.08,2018-03-28,ativo
+936,Emanuella Sá,F,2,6,27,4,6328.39,2016-08-11,ativo
+937,Samuel Pastor,M,2,6,28,4,10264.46,2015-12-29,ativo
+938,Marcela da Luz,F,2,1,1,3,1984.85,2023-06-21,inativo
+939,Sr. Vitor Gabriel Cunha,M,2,5,22,2,3490.59,2024-05-11,ativo
+940,Vinicius Sousa,M,2,4,17,1,2274.73,2017-12-11,ativo
+941,Ana Mendonça,F,2,3,12,2,3266.14,2019-09-05,ativo
+942,Marcela Andrade,F,2,3,12,2,3335.3,2015-10-01,ativo
+943,Anthony Gabriel Pires,M,2,2,8,3,3457.91,2020-05-03,inativo
+944,Heloísa Borges,F,2,1,3,2,3017.55,2016-10-29,ativo
+945,Benjamin da Costa,M,2,2,9,4,5036.08,2018-01-21,ativo
+946,Ana Teixeira,F,2,7,29,4,2233.33,2020-10-05,ativo
+947,Srta. Isabella Aparecida,F,2,4,18,2,2533.71,2024-10-13,ativo
+948,Stephany Nascimento,F,2,5,22,2,3697.97,2016-01-28,ativo
+949,Sr. Davi Monteiro,M,2,1,1,2,1912.57,2019-08-15,ativo
+950,Alana Machado,F,2,1,1,1,1888.45,2023-12-01,inativo
+951,Rodrigo Vieira,M,2,5,23,4,5298.14,2019-09-06,ativo
+952,Dr. Oliver Sampaio,M,2,5,24,4,7959.04,2022-10-01,ativo
+953,Maria Flor Brito,F,2,6,26,4,4645.38,2016-12-06,ativo
+954,José Cardoso,M,2,5,22,1,3856.82,2022-09-19,ativo
+955,Kaique Andrade,M,2,1,1,1,2076.33,2015-11-15,ativo
+956,Dr. José Pedro Fogaça,M,2,2,7,3,2522.95,2020-10-04,ativo
+957,Benjamim Lima,M,2,6,25,4,2441.32,2023-06-18,ativo
+958,Benjamin Campos,M,2,3,13,3,3700.02,2018-12-10,ativo
+959,Davi Lucca Araújo,M,2,4,17,2,2147.85,2016-10-19,inativo
+960,Sra. Kamilly Pires,F,2,3,13,3,3568.34,2023-07-24,ativo
+961,André Correia,M,2,1,1,3,2160.66,2015-01-18,inativo
+962,André Ferreira,M,2,1,2,2,2624.65,2022-10-30,ativo
+963,Pedro Lucas Cavalcante,M,2,7,29,4,2283.86,2019-10-04,ativo
+964,Rhavi Pastor,M,2,1,6,4,11494.46,2020-10-29,ativo
+965,Maria Cecília da Paz,F,2,4,18,2,2432.49,2020-07-15,ativo
+966,Caleb Martins,M,2,3,12,2,3483.33,2017-07-14,ativo
+967,Sr. Otávio Leão,M,2,6,25,4,2255.69,2022-08-13,ativo
+968,Nicolas Campos,M,2,4,19,4,4594.55,2016-05-03,ativo
+969,Sr. Rael Casa Grande,M,2,3,12,1,3447.7,2015-09-23,ativo
+970,Breno Teixeira,M,2,1,3,1,3404.29,2024-05-25,ativo
+971,Guilherme Silva,M,2,4,19,4,4890.47,2018-12-29,ativo
+972,Vicente Fernandes,M,2,1,2,2,2367.33,2016-03-18,ativo
+973,Davi Lucas Ramos,M,2,1,5,4,7059.45,2024-04-23,ativo
+974,Carolina Câmara,F,2,7,30,4,4518.81,2018-05-25,ativo
+975,Sr. Davi Luiz da Rosa,M,2,1,3,2,3767.57,2017-04-07,ativo
+976,Kaique Jesus,M,2,2,8,3,4009.48,2021-02-16,ativo
+977,Maria Liz Casa Grande,F,2,7,31,4,5678.7,2018-07-12,inativo
+978,Erick da Rosa,M,2,1,1,2,2063.76,2024-12-02,ativo
+979,Nathan Vieira,M,2,1,3,1,3487.45,2021-05-19,ativo
+980,Bella Melo,F,2,4,18,1,2780.73,2020-09-06,ativo
+981,Davi Luiz Jesus,M,2,3,13,2,4176.49,2018-08-05,ativo
+982,Vinícius Rios,M,2,1,1,3,2123.82,2015-04-21,ativo
+983,Yasmin Mendonça,F,2,1,2,2,2795.17,2018-12-09,ativo
+984,Cauã Pimenta,M,2,1,1,3,1833.98,2015-09-26,inativo
+985,Nicolas Sousa,M,2,1,2,3,2222.43,2024-09-06,ativo
+986,Guilherme Brito,M,2,2,7,1,2828.79,2018-07-20,ativo
+987,Luiz Felipe Teixeira,M,2,3,14,4,4650.09,2018-10-08,ativo
+988,Alice Campos,F,2,4,17,2,1979.71,2017-04-06,ativo
+989,Srta. Lavínia Barros,F,2,4,19,4,4803.75,2017-12-22,ativo
+990,Melissa Araújo,F,2,1,1,1,2097.16,2023-01-18,ativo
+991,Gustavo Henrique Machado,M,2,1,1,2,2120.47,2019-10-16,ativo
+992,Joana Rocha,F,2,3,12,2,3362.89,2022-06-10,ativo
+993,Leandro Barbosa,M,2,1,2,3,2471.94,2017-01-09,inativo
+994,Anna Liz Guerra,F,2,2,7,3,2849.44,2024-03-28,ativo
+995,Davi Miguel Vasconcelos,M,2,7,30,4,4421.63,2021-05-07,ativo
+996,Luan Souza,M,2,1,2,3,2344.22,2022-09-08,ativo
+997,Sra. Laura Ferreira,F,2,1,4,4,6366.71,2024-06-27,ativo
+998,Maria Luísa Costa,F,2,3,12,2,3220.86,2017-09-03,ativo
+999,Anthony Gabriel Freitas,M,2,1,3,3,3464.16,2019-11-22,ativo
+1000,Sra. Ana Ribeiro,F,2,1,1,2,1811.66,2022-05-21,ativo
+1001,Hadassa Macedo,F,2,1,3,1,3782.23,2024-08-21,inativo
+1002,João Novaes,M,2,1,1,2,2182.04,2022-07-14,ativo
+1003,Theodoro Câmara,M,2,7,30,4,3710.84,2021-05-27,ativo
+1004,Esther Andrade,F,2,2,9,4,5924.51,2020-07-26,inativo
+1005,Benjamin Araújo,M,2,1,3,3,3329.29,2023-04-08,ativo
+1006,Ana Carolina Sousa,F,2,1,2,1,2286.57,2017-05-26,inativo
+1007,Pedro Caldeira,M,2,1,2,2,2494.22,2022-11-05,inativo
+1008,João Vitor Sá,M,2,2,9,4,5944.97,2019-01-26,ativo
+1009,Bryan Montenegro,M,2,1,2,1,2743.14,2024-06-08,ativo
+1010,Nina da Cruz,F,2,1,4,4,6007.4,2021-03-13,ativo
+1011,Ísis Sales,F,2,4,20,4,6527.87,2024-08-13,ativo
+1012,Ryan Costa,M,2,7,32,4,12671.71,2016-01-05,inativo
+1013,Bianca Rios,F,2,1,4,4,5240.34,2022-01-30,ativo
+1014,Lívia da Conceição,F,2,3,14,4,4911.05,2024-03-25,ativo
+1015,Arthur Cirino,M,2,4,20,4,5999.08,2024-10-31,inativo
+1016,José das Neves,M,2,1,1,2,1826.55,2021-10-02,ativo
+1017,Enzo Gabriel Guerra,M,2,1,2,3,2657.19,2022-03-12,ativo
+1018,Antônio Lopes,M,2,3,12,2,2940.05,2018-07-09,ativo
+1019,Gael Henrique Gomes,M,2,1,3,3,3767.61,2023-07-23,ativo
+1020,Ravi Lucca Caldeira,M,2,1,5,4,7902.98,2017-12-03,ativo
+1021,Sr. Oliver Pacheco,M,2,1,1,2,1833.76,2017-01-15,ativo
+1022,Luiz Henrique da Paz,M,2,5,23,4,4531.1,2021-04-06,ativo
+1023,Beatriz Albuquerque,F,2,6,28,4,10793.06,2015-07-23,ativo
+1024,Nicolas da Costa,M,2,1,1,3,1947.17,2016-04-25,ativo
+1025,Cauê Azevedo,M,2,4,20,4,6740.89,2016-04-30,ativo
+1026,Joaquim Caldeira,M,2,7,31,4,5899.3,2019-04-14,ativo
+1027,Dra. Lívia Novais,F,2,3,16,4,11131.87,2019-09-10,ativo
+1028,Stella Siqueira,F,2,1,5,4,7470.97,2017-10-14,ativo
+1029,Melissa Costa,F,2,2,7,2,2593.24,2022-10-09,ativo
+1030,Bryan Gomes,M,2,1,2,1,2558.32,2016-01-26,ativo
+1031,Vitor Hugo da Cruz,M,2,7,30,4,4031.45,2015-01-22,ativo
+1032,Rael Porto,M,2,1,1,3,1948.36,2015-06-18,ativo
+1033,Luigi da Paz,M,2,2,10,4,6816.85,2016-01-03,ativo
+1034,Anthony Albuquerque,M,2,1,1,1,1817.66,2020-08-06,inativo
+1035,Eloah Farias,F,2,4,20,4,5924.39,2021-11-15,ativo
+1036,Bruna Cassiano,F,2,2,8,3,3364.98,2020-07-05,ativo
+1037,Arthur Gabriel Lopes,M,2,5,23,4,5697.33,2017-02-12,ativo
+1038,Dr. André Castro,M,2,1,1,2,2082.39,2016-04-20,inativo
+1039,Camila Borges,F,2,1,1,2,2083.61,2020-02-18,ativo
+1040,Esther Pinto,F,2,6,25,4,2274.86,2017-01-09,ativo
+1041,Esther Novais,F,2,5,23,4,5494.71,2021-07-18,inativo
+1042,Rael Barbosa,M,2,4,17,1,2352.25,2023-08-13,ativo
+1043,Carlos Eduardo Macedo,M,2,1,1,1,2192.53,2019-06-03,ativo
+1044,Gabrielly Pinto,F,2,1,1,2,1811.55,2024-04-25,ativo
+1045,Henry Pimenta,M,2,3,12,2,3260.6,2015-06-29,ativo
+1046,Melissa Cunha,F,2,1,3,3,3734.32,2016-06-13,ativo
+1047,Raul Silva,M,2,3,12,1,2838.87,2021-02-19,inativo
+1048,Dr. Samuel Aragão,M,2,1,1,2,2186.02,2016-01-01,ativo
+1049,Sr. Carlos Eduardo Sampaio,M,2,1,2,3,2588.3,2016-09-23,ativo
+1050,Luiz Gustavo Pacheco,M,2,2,9,4,4965.15,2019-01-10,ativo
+1051,Sra. Ísis Carvalho,F,3,2,8,2,4085.41,2023-07-13,ativo
+1052,Leandro Montenegro,M,3,4,19,4,4920.8,2024-05-31,ativo
+1053,Gustavo Henrique Nogueira,M,3,7,30,4,4471.42,2024-10-20,ativo
+1054,Sra. Giovanna Andrade,F,3,1,2,2,2247.51,2023-09-17,ativo
+1055,Enrico Cassiano,M,3,6,27,4,6546.18,2022-04-17,ativo
+1056,Mariah Dias,F,3,2,8,2,3613.02,2023-06-12,ativo
+1057,João Miguel Sá,M,3,4,17,2,2244.31,2023-01-12,ativo
+1058,Srta. Alice Novais,F,3,1,2,2,2622.63,2024-07-29,ativo
+1059,Liam Cardoso,M,3,5,22,1,3918.11,2023-03-18,ativo
+1060,Isis Borges,F,3,3,15,4,6212.66,2022-01-21,ativo
+1061,Sr. Dante Sampaio,M,3,3,13,3,3905.09,2024-10-02,ativo
+1062,Sra. Laura Vieira,F,3,3,14,4,5944.71,2023-09-21,ativo
+1063,Luiz Miguel Freitas,M,3,1,3,1,3696.03,2022-03-05,ativo
+1064,Liz da Cruz,F,3,3,13,3,4126.06,2023-02-04,ativo
+1065,Manuela Cavalcanti,F,3,1,2,1,2269.88,2024-07-09,inativo
+1066,Gustavo Costela,M,3,6,26,4,3802.01,2022-04-24,ativo
+1067,Yan Gomes,M,3,5,22,2,3415.69,2023-08-28,ativo
+1068,José Miguel da Cunha,M,3,2,9,4,5902.92,2023-04-29,ativo
+1069,Leonardo Castro,M,3,2,7,3,2544.46,2024-05-13,inativo
+1070,Mateus Cardoso,M,3,3,13,2,3948.33,2022-02-21,ativo
+1071,Srta. Caroline da Conceição,F,3,2,8,3,3707.64,2023-12-05,inativo
+1072,Dra. Agatha Moura,F,3,4,18,3,3106.54,2024-03-19,inativo
+1073,Joana Moraes,F,3,4,19,4,5193.96,2023-03-10,ativo
+1074,Maya Guerra,F,3,4,17,3,1919.69,2024-10-13,ativo
+1075,Thales Dias,M,3,7,29,4,2167.55,2022-02-16,ativo
+1076,Thales Cassiano,M,3,4,17,3,2315.68,2022-03-16,ativo
+1077,Lucas Abreu,M,3,1,1,2,2024.79,2023-06-22,inativo
+1078,Ísis Pimenta,F,3,4,19,4,4835.53,2024-11-30,ativo
+1079,Daniel Moreira,M,3,1,5,4,8597.97,2022-08-14,ativo
+1080,Lucas da Paz,M,3,6,25,4,2649.98,2022-12-18,ativo
+1081,Ayla Duarte,F,3,6,25,4,2433.7,2024-11-11,ativo
+1082,Melina Fogaça,F,3,1,1,1,2127.66,2023-02-27,ativo
+1083,Fernando Pimenta,M,3,4,17,2,2285.49,2023-08-20,ativo
+1084,Luiz Miguel Borges,M,3,1,3,3,3360.64,2023-05-27,ativo
+1085,Letícia Camargo,F,3,2,7,2,3061.24,2024-04-27,inativo
+1086,Ana Laura Santos,F,3,2,9,4,5915.61,2022-11-04,ativo
+1087,Maria Laura Pereira,F,3,2,7,2,2736.81,2022-12-12,ativo
+1088,Dr. Carlos Eduardo Gonçalves,M,3,1,4,4,5226.43,2024-12-09,inativo
+1089,Anthony Nunes,M,3,6,27,4,7247.09,2023-12-15,ativo
+1090,Theo Macedo,M,3,2,10,4,6550.44,2023-03-06,inativo
+1091,Carolina Correia,F,3,3,13,3,3845.25,2024-04-17,ativo
+1092,Liz Rezende,F,3,1,2,3,2434.0,2022-09-25,ativo
+1093,Matteo da Conceição,M,3,1,2,2,2387.35,2022-12-03,ativo
+1094,Sra. Alexia Teixeira,F,3,2,7,2,3082.56,2024-05-24,inativo
+1095,Sr. Theodoro Silveira,M,3,1,1,2,2050.8,2022-09-20,ativo
+1096,Hadassa da Mata,F,3,1,1,2,2094.74,2023-12-05,inativo
+1097,Ana Sophia Cavalcanti,F,3,7,30,4,4841.51,2023-12-28,ativo
+1098,Maria Eduarda Fernandes,F,3,5,23,4,4709.96,2024-12-09,ativo
+1099,Leandro Lima,M,3,2,7,2,3044.98,2022-07-29,ativo
+1100,Daniel Borges,M,3,1,1,1,1969.95,2024-09-11,ativo
+1101,Bernardo Siqueira,M,3,4,18,2,2847.17,2023-07-04,ativo
+1102,Bella Vasconcelos,F,3,7,30,4,4921.73,2022-12-09,ativo
+1103,Bento Porto,M,3,4,17,3,2222.71,2022-09-08,ativo
+1104,Levi da Costa,M,3,1,1,1,2023.61,2024-04-25,ativo
+1105,Dr. Ian Gomes,M,3,1,2,2,2270.65,2024-02-15,ativo
+1106,Sr. Nicolas Guerra,M,3,4,17,1,2153.77,2023-09-26,inativo
+1107,Thomas Ramos,M,3,5,22,2,3122.33,2022-05-28,inativo
+1108,Rael da Mata,M,3,3,13,2,4400.29,2024-09-09,ativo
+1109,Sra. Juliana Camargo,F,3,1,1,2,2054.58,2024-07-17,ativo
+1110,Dra. Milena Guerra,F,3,1,2,2,2574.15,2023-05-01,inativo
+1111,Renan Machado,M,3,1,2,2,2465.86,2022-07-10,inativo
+1112,Stella Aragão,F,3,3,14,4,5561.1,2022-07-03,ativo
+1113,Dr. Luiz Fernando Casa Grande,M,3,3,12,1,3199.17,2024-09-10,ativo
+1114,Arthur Miguel Melo,M,3,3,13,2,4462.38,2023-03-07,ativo
+1115,Maria Júlia Campos,F,3,6,26,4,4710.38,2024-04-11,ativo
+1116,Felipe Vasconcelos,M,3,7,29,4,2144.41,2024-12-26,ativo
+1117,Sr. Matheus Rodrigues,M,3,1,1,1,1867.26,2023-01-19,ativo
+1118,Arthur Miguel Moraes,M,3,1,2,3,2301.51,2023-11-07,ativo
+1119,Sra. Ana Clara Moreira,F,3,1,1,2,1856.98,2023-06-22,ativo
+1120,Alice Fogaça,F,3,1,1,3,2100.85,2023-05-09,ativo
+1121,Clarice Barbosa,F,3,1,1,2,1824.25,2024-04-22,ativo
+1122,Sr. Erick Almeida,M,3,3,15,4,6037.25,2023-05-29,ativo
+1123,Luana Sales,F,3,1,2,3,2467.59,2024-10-30,ativo
+1124,Maria Mendes,F,3,1,6,4,14128.09,2024-07-23,ativo
+1125,Maria Luiza Albuquerque,F,3,7,30,4,4479.59,2022-01-11,ativo
+1126,Maria Julia Porto,F,3,1,1,2,2072.0,2023-03-21,ativo
+1127,Yago Cunha,M,3,1,3,2,3563.08,2022-07-12,ativo
+1128,Kaique Peixoto,M,3,1,2,2,2367.67,2023-03-17,ativo
+1129,Allana Pires,F,3,1,2,2,2405.58,2024-07-25,ativo
+1130,Luna Santos,F,3,1,1,2,2183.6,2022-02-11,inativo
+1131,Sr. João Felipe Monteiro,M,3,7,30,4,3506.42,2022-12-31,ativo
+1132,Raquel Sampaio,F,3,4,19,4,4807.2,2022-03-14,inativo
+1133,Eloah Carvalho,F,3,2,7,2,3180.43,2024-01-13,ativo
+1134,Melissa Campos,F,3,5,24,4,7249.53,2023-02-09,ativo
+1135,Vitor Hugo Ramos,M,3,1,1,2,2168.56,2023-02-06,ativo
+1136,Caleb Aragão,M,3,1,3,2,3234.26,2024-01-23,ativo
+1137,Bernardo Barros,M,3,4,18,3,2405.71,2024-03-31,ativo
+1138,Gael Pereira,M,3,2,7,3,2635.64,2023-01-04,ativo
+1139,Levi Monteiro,M,3,1,1,1,2027.96,2024-12-16,ativo
+1140,Kaique Nogueira,M,3,5,22,2,3969.81,2024-07-27,ativo
+1141,Arthur Gabriel Freitas,M,3,4,19,4,5280.79,2024-06-13,ativo
+1142,Theo Leão,M,3,1,2,3,2497.34,2022-04-09,inativo
+1143,Henry Cardoso,M,3,1,2,1,2469.32,2024-03-22,ativo
+1144,João Felipe Sales,M,3,3,12,3,3316.21,2024-05-26,inativo
+1145,Luísa Vargas,F,3,1,1,3,1825.14,2022-07-27,ativo
+1146,João Felipe Pimenta,M,3,1,3,2,3935.06,2023-05-31,ativo
+1147,Théo Vieira,M,3,1,1,1,1933.44,2022-06-08,ativo
+1148,Asafe Dias,M,3,4,18,1,2863.15,2022-05-14,inativo
+1149,Yago Garcia,M,3,6,26,4,4673.97,2024-07-03,ativo
+1150,Benjamim Vargas,M,3,2,7,1,2539.05,2023-09-05,ativo
+1151,Lucas Freitas,M,3,3,13,3,4364.58,2022-01-31,ativo
+1152,Bento Vieira,M,3,2,8,3,3301.28,2022-03-04,ativo
+1153,Rael Costa,M,3,1,1,1,2038.07,2023-02-10,inativo
+1154,Kaique Ramos,M,3,2,8,3,3681.4,2024-07-08,ativo
+1155,Sr. Leandro Montenegro,M,3,1,1,3,2033.81,2024-01-12,ativo
+1156,Srta. Ana Cecília Cavalcante,F,3,4,17,2,1985.2,2023-08-29,ativo
+1157,Vitor Barbosa,M,3,3,14,4,4585.98,2024-05-23,ativo
+1158,Bruna Lopes,F,3,3,12,1,2847.88,2024-09-10,ativo
+1159,Dra. Esther Brito,F,3,3,12,2,3204.89,2023-09-15,ativo
+1160,Sr. Igor Alves,M,3,2,9,4,4563.29,2022-01-17,ativo
+1161,Lavínia Lopes,F,3,2,7,2,2836.52,2024-02-18,ativo
+1162,Raul Barros,M,3,7,30,4,3610.6,2022-09-02,ativo
+1163,Enzo Gabriel Cunha,M,3,3,15,4,6719.82,2023-02-21,ativo
+1164,Dom Lopes,M,3,6,27,4,6179.63,2023-01-10,ativo
+1165,Luiz Fernando Alves,M,3,1,1,1,2132.58,2024-02-25,ativo
+1166,Bruna Cassiano,F,3,1,1,2,1982.48,2024-02-11,ativo
+1167,Rebeca Caldeira,F,3,7,32,4,12526.66,2022-09-09,ativo
+1168,Maria Sophia Oliveira,F,3,5,22,2,3378.2,2023-10-23,ativo
+1169,Dra. Maria Laura Casa Grande,F,3,1,1,1,2046.41,2023-09-04,ativo
+1170,Breno Abreu,M,3,1,3,3,3872.85,2024-10-07,ativo
+1171,Davi Luiz Vargas,M,3,2,9,4,4597.31,2024-11-17,ativo
+1172,Juan Barbosa,M,3,1,3,2,3525.48,2024-10-19,ativo
+1173,Kevin Siqueira,M,3,3,14,4,5474.61,2023-04-04,inativo
+1174,Leandro Macedo,M,3,1,1,2,1970.01,2022-11-27,inativo
+1175,Ryan Moreira,M,3,3,12,2,2858.82,2024-12-07,ativo
+1176,Thiago Duarte,M,3,2,8,2,3626.1,2024-06-13,ativo
+1177,Hadassa Andrade,F,3,1,1,1,1871.83,2023-07-07,ativo
+1178,Mathias Pires,M,3,1,3,3,3512.79,2022-06-19,ativo
+1179,Allana Mendonça,F,3,1,1,1,1815.31,2023-11-24,ativo
+1180,Oliver da Mata,M,3,1,3,2,3683.54,2023-02-04,ativo
+1181,Maria Eduarda Lopes,F,3,7,31,4,6609.73,2022-01-27,ativo
+1182,Oliver Alves,M,3,1,6,4,14783.26,2024-09-02,ativo
+1183,Maria Luiza Peixoto,F,3,7,31,4,5841.37,2024-09-07,ativo
+1184,Diego Peixoto,M,3,3,13,2,4314.4,2022-07-04,ativo
+1185,Dr. Rhavi Mendes,M,3,4,19,4,4314.38,2022-03-12,ativo
+1186,Breno Ferreira,M,3,1,5,4,7019.36,2023-12-06,ativo
+1187,Antony Almeida,M,3,4,19,4,5035.78,2023-11-08,ativo
+1188,Luiz Henrique Casa Grande,M,3,1,1,2,2190.9,2024-03-20,inativo
+1189,Enzo Gabriel Correia,M,3,1,2,1,2313.0,2023-11-14,ativo
+1190,Marcelo Freitas,M,3,6,25,4,2283.45,2022-03-16,ativo
+1191,Paulo Siqueira,M,3,1,1,2,2164.54,2023-08-14,ativo
+1192,Caio da Cruz,M,3,2,8,1,3568.65,2022-12-27,ativo
+1193,Vitória das Neves,F,3,1,6,4,11516.55,2024-09-15,ativo
+1194,Dr. Anthony Correia,M,3,6,25,4,2896.36,2024-06-13,ativo
+1195,Raquel da Costa,F,3,1,2,1,2386.19,2024-11-04,ativo
+1196,Henry da Luz,M,3,1,6,4,12782.93,2023-05-30,ativo
+1197,Olivia Melo,F,3,6,26,4,4364.2,2023-08-22,ativo
+1198,Sara Almeida,F,3,1,3,2,3792.35,2023-01-03,ativo
+1199,Dr. Anthony Gabriel da Luz,M,3,3,13,3,3884.66,2023-01-20,ativo
+1200,Luiz Gustavo Teixeira,M,3,4,17,1,2331.33,2023-07-24,inativo
+1201,Renan Câmara,M,3,3,12,1,3308.58,2024-10-16,ativo
+1202,Maria Isis Castro,F,3,1,1,3,2102.16,2023-11-08,ativo
+1203,Enrico Pastor,M,3,1,1,3,1810.69,2024-08-12,ativo
+1204,Laura Mendes,F,3,6,26,4,3516.11,2022-10-16,ativo
+1205,Maria Laura Siqueira,F,3,2,7,1,2883.9,2024-06-24,ativo
+1206,Dra. Giovanna da Cunha,F,3,5,22,1,3018.07,2023-01-07,ativo
+1207,Ian Andrade,M,3,1,1,3,2105.44,2023-07-23,ativo
+1208,Matteo Cavalcanti,M,3,1,1,1,2070.02,2024-07-03,ativo
+1209,Sra. Clara Pires,F,3,5,23,4,5574.62,2024-03-19,ativo
+1210,Gustavo Carvalho,M,3,3,12,1,3064.18,2023-06-05,ativo
+1211,Apollo Ferreira,M,3,1,2,2,2793.57,2023-02-07,ativo
+1212,Davi Nunes,M,3,7,29,4,2668.31,2022-12-18,ativo
+1213,Levi Ribeiro,M,3,5,22,1,3626.79,2024-03-29,inativo
+1214,Gael Henrique Souza,M,3,1,1,2,1869.45,2023-10-19,ativo
+1215,Léo Barbosa,M,3,1,2,3,2367.07,2024-02-04,ativo
+1216,Dra. Bruna Cirino,F,3,1,3,1,3499.58,2022-12-27,ativo
+1217,Arthur Gabriel Andrade,M,3,1,2,3,2433.14,2022-10-09,ativo
+1218,Marina da Cunha,F,3,6,26,4,4777.33,2022-05-28,ativo
+1219,Oliver Viana,M,3,3,13,1,4140.59,2024-11-06,ativo
+1220,Sra. Elisa Campos,F,3,1,2,2,2738.07,2023-05-09,ativo
+1221,Maria Alice Ribeiro,F,3,3,12,2,3062.17,2023-02-27,ativo
+1222,Benício Cavalcanti,M,3,1,4,4,5897.11,2023-11-14,ativo
+1223,Sr. Benjamin Gomes,M,3,4,17,2,2275.07,2023-08-23,ativo
+1224,Rael Ribeiro,M,3,4,17,1,1923.49,2023-06-02,ativo
+1225,Sra. Sara Barros,F,3,1,4,4,5782.21,2024-07-03,ativo
+1226,Dante Marques,M,3,2,11,4,10208.43,2023-03-04,ativo
+1227,João Guilherme Garcia,M,3,3,14,4,4806.56,2024-05-31,ativo
+1228,Apollo Farias,M,3,4,17,1,1905.86,2023-09-22,ativo
+1229,Benício das Neves,M,3,3,12,1,3346.9,2024-01-16,ativo
+1230,Davi Lucca Andrade,M,3,2,8,1,3934.93,2024-09-23,ativo
+1231,Dr. Thiago Lima,M,3,5,23,4,5882.3,2023-01-04,ativo
+1232,Liam Silveira,M,3,2,8,1,3806.03,2023-11-23,ativo
+1233,Rodrigo Ramos,M,3,1,1,3,1805.13,2024-02-15,ativo
+1234,Sophia Gomes,F,3,7,32,4,10492.58,2023-10-02,ativo
+1235,Théo Freitas,M,3,1,1,2,2168.64,2022-12-08,ativo
+1236,André da Conceição,M,3,1,4,4,6083.37,2024-02-03,ativo
+1237,Fernanda Almeida,F,3,7,30,4,3863.53,2024-01-20,ativo
+1238,Sra. Emanuella Casa Grande,F,3,4,18,2,2609.06,2022-11-07,ativo
+1239,Dr. Rael Machado,M,3,7,31,4,5518.51,2024-03-07,ativo
+1240,Carlos Eduardo Sá,M,3,6,26,4,3783.23,2022-12-15,ativo
+1241,Dr. Gael Nascimento,M,3,1,5,4,8316.97,2023-10-02,ativo
+1242,Maitê Silveira,F,3,7,31,4,5663.91,2022-10-29,ativo
+1243,Paulo Moura,M,3,4,19,4,4009.63,2024-10-13,ativo
+1244,Vitor Gabriel da Rosa,M,3,4,18,3,2923.62,2024-06-10,ativo
+1245,Davi Luiz Cavalcanti,M,3,4,17,1,1909.19,2024-07-20,ativo
+1246,Benício Gomes,M,3,1,3,1,3809.18,2023-06-25,inativo
+1247,Sra. Maria Luiza Cavalcanti,F,3,2,10,4,5663.79,2022-06-22,ativo
+1248,Sr. João Felipe Monteiro,M,3,1,1,2,2034.26,2024-09-29,ativo
+1249,Fernando Oliveira,M,3,1,3,3,3007.23,2022-04-05,ativo
+1250,Dr. Mateus Teixeira,M,3,1,2,2,2792.14,2024-10-01,ativo
+1251,Arthur Aragão,M,3,2,8,2,4090.15,2023-05-15,inativo
+1252,Mariana Correia,F,3,1,1,2,1942.41,2022-08-03,ativo
+1253,Yasmin Pastor,F,3,1,3,1,3925.04,2022-09-18,inativo
+1254,Sr. Raul Martins,M,3,4,19,4,4552.64,2024-11-29,ativo
+1255,Vinícius Ramos,M,3,7,32,4,12250.48,2024-01-17,inativo
+1256,Dra. Hadassa Dias,F,3,4,19,4,4350.34,2024-04-08,ativo
+1257,Dra. Ana Vitória Cirino,F,3,1,5,4,8882.96,2022-08-03,ativo
+1258,Davi Luiz Mendonça,M,3,1,1,3,2008.02,2024-11-08,ativo
+1259,Theo Oliveira,M,3,1,3,2,3996.3,2022-12-20,inativo
+1260,Evelyn da Rosa,F,3,2,8,1,3443.36,2022-07-12,ativo
+1261,Nina Moraes,F,3,1,4,4,5489.75,2023-08-07,ativo
+1262,Gael Henrique Souza,M,3,2,10,4,5684.65,2024-10-13,ativo
+1263,Maria Liz Gomes,F,3,6,28,4,13065.35,2023-12-13,ativo
+1264,Cecília Fogaça,F,3,4,18,3,2913.68,2024-06-22,ativo
+1265,Pedro Cunha,M,3,1,1,3,1835.66,2023-01-30,ativo
+1266,Davi Porto,M,3,1,4,4,6431.1,2023-10-08,ativo
+1267,Vitor Castro,M,3,5,24,4,7639.29,2022-09-25,ativo
+1268,Vinicius Montenegro,M,3,1,1,2,2015.32,2023-10-19,ativo
+1269,Marina Rios,F,3,5,22,2,3455.78,2022-11-04,ativo
+1270,Manuella Andrade,F,3,5,22,1,3320.14,2023-07-24,inativo
+1271,Heloísa Campos,F,3,2,9,4,5242.54,2022-05-10,inativo
+1272,Leandro Vargas,M,3,5,22,1,3732.66,2022-04-27,inativo
+1273,Ester Castro,F,3,6,27,4,6098.2,2022-02-23,ativo
+1274,Benicio Viana,M,3,4,21,4,12030.86,2022-06-06,ativo
+1275,Otávio Fernandes,M,3,4,17,2,2313.75,2022-07-28,ativo
+1276,Eduarda Abreu,F,3,3,14,4,5774.71,2024-08-04,ativo
+1277,Valentim Novaes,M,3,2,8,1,4097.22,2023-04-01,ativo
+1278,Dr. Yuri Dias,M,3,3,13,1,4356.14,2022-11-08,ativo
+1279,Emanuella Ramos,F,3,4,17,2,1833.8,2024-09-06,ativo
+1280,Heitor Caldeira,M,3,7,30,4,4390.09,2024-04-16,ativo
+1281,Sr. Cauã Sousa,M,3,1,1,1,2038.46,2024-02-17,ativo
+1282,Srta. Hadassa Campos,F,3,4,17,3,2078.2,2024-03-02,ativo
+1283,Laís Machado,F,3,1,1,2,1833.05,2024-11-18,ativo
+1284,Vitor Hugo Albuquerque,M,3,7,30,4,4540.59,2023-01-15,ativo
+1285,Isabela Caldeira,F,3,4,17,2,1875.14,2022-05-20,ativo
+1286,Joana Porto,F,3,2,8,2,3900.74,2024-12-30,ativo
+1287,Daniel Sá,M,3,3,14,4,5685.1,2023-03-10,inativo
+1288,Ana Laura Vargas,F,3,1,2,3,2307.96,2024-07-13,ativo
+1289,Theo Jesus,M,3,1,1,3,1864.48,2023-06-19,inativo
+1290,Bernardo Vieira,M,3,7,30,4,4045.34,2024-05-25,inativo
+1291,Srta. Brenda Sampaio,F,3,1,1,2,2178.32,2024-07-09,ativo
+1292,Dr. Rodrigo Rodrigues,M,3,1,4,4,6495.2,2022-07-31,ativo
+1293,Sr. Leandro Camargo,M,3,1,1,1,2142.43,2022-10-11,ativo
+1294,Mateus da Costa,M,3,1,1,1,2048.93,2023-06-16,ativo
+1295,Sra. Melissa Silveira,F,3,1,2,3,2766.84,2024-05-30,inativo
+1296,Vinicius Ribeiro,M,3,1,2,3,2361.64,2023-02-08,ativo
+1297,Sr. Henrique Nogueira,M,3,3,13,1,3664.04,2023-10-19,inativo
+1298,Yago Sampaio,M,3,1,2,1,2246.51,2022-08-23,ativo
+1299,Luiz Fernando Dias,M,3,1,1,2,2163.7,2022-11-05,inativo
+1300,Thiago Araújo,M,3,1,1,2,2187.51,2022-08-13,ativo
+1301,Pedro Ribeiro,M,3,2,10,4,6383.24,2022-07-24,ativo
+1302,Melina Rezende,F,3,6,26,4,4411.2,2022-12-25,ativo
+1303,Eloah Sales,F,3,1,3,3,3677.81,2024-04-13,ativo
+1304,Davi Luiz Rocha,M,3,1,2,1,2293.29,2022-10-29,ativo
+1305,Sra. Daniela Garcia,F,3,1,3,3,3974.5,2023-06-04,ativo
+1306,Arthur Miguel Gomes,M,3,2,8,2,3554.0,2024-11-03,ativo
+1307,Juliana da Luz,F,3,2,9,4,5885.72,2023-09-27,ativo
+1308,Mathias Albuquerque,M,3,1,3,3,3845.25,2022-06-21,ativo
+1309,Paulo Fonseca,M,3,1,2,2,2250.75,2024-10-15,ativo
+1310,Dr. Miguel Pacheco,M,3,7,30,4,4898.66,2024-09-18,ativo
+1311,Isabel Gomes,F,3,4,18,1,2499.75,2023-02-03,inativo
+1312,Elisa Cavalcante,F,3,4,19,4,5124.5,2024-12-26,ativo
+1313,Lucas Moura,M,3,2,7,3,3151.13,2023-04-15,ativo
+1314,Anthony Sá,M,3,1,1,2,1820.36,2024-02-25,ativo
+1315,Ana Luiza da Cruz,F,3,1,2,1,2699.04,2023-08-27,ativo
+1316,Gael Souza,M,3,1,3,1,3568.84,2023-09-26,inativo
+1317,Alana da Mota,F,3,2,10,4,6903.12,2022-05-07,ativo
+1318,Enrico Rios,M,3,1,1,3,1802.06,2023-01-26,ativo
+1319,Kaique Moraes,M,3,2,7,1,2870.37,2024-04-30,ativo
+1320,Sr. João Felipe Fogaça,M,3,1,2,2,2335.66,2024-02-15,ativo
+1321,Diogo Pastor,M,3,1,3,2,3108.69,2024-06-27,ativo
+1322,Cauê Abreu,M,3,2,8,1,4070.51,2022-08-24,ativo
+1323,Vicente Leão,M,3,1,3,1,3901.0,2023-02-21,inativo
+1324,Emilly Viana,F,3,7,29,4,2391.25,2022-09-27,ativo
+1325,Hadassa Sampaio,F,3,6,26,4,4885.34,2022-10-06,ativo
+1326,Ravi Lucca Rezende,M,3,1,1,3,2000.0,2023-05-09,ativo
+1327,Agatha Macedo,F,3,2,8,2,3208.03,2023-08-25,ativo
+1328,Gael Henrique Leão,M,3,2,8,1,3929.25,2023-06-04,ativo
+1329,Dr. Henry Cardoso,M,3,1,3,2,3666.33,2023-02-20,ativo
+1330,Maysa da Luz,F,3,1,3,1,3611.1,2022-11-10,ativo
+1331,Sr. Arthur Miguel Viana,M,3,1,6,4,14716.39,2022-02-15,ativo
+1332,Arthur Abreu,M,3,1,2,3,2383.87,2023-04-28,ativo
+1333,Luiz Felipe Fogaça,M,3,1,2,1,2230.99,2023-07-15,ativo
+1334,Alexia Pastor,F,3,4,17,1,2337.06,2022-04-03,ativo
+1335,Maria Clara Nunes,F,3,1,1,3,1912.06,2022-08-04,ativo
+1336,Oliver da Cunha,M,3,2,7,3,2578.07,2022-02-06,ativo
+1337,Antonella Porto,F,3,1,1,3,2124.01,2024-12-28,ativo
+1338,Arthur Oliveira,M,3,1,2,1,2252.34,2022-10-04,ativo
+1339,João Pedro Farias,M,3,1,5,4,8768.08,2023-02-09,ativo
+1340,Fernanda Aragão,F,3,1,2,3,2405.74,2024-09-07,inativo
+1341,Benjamim Rios,M,3,4,17,3,1915.02,2023-06-11,inativo
+1342,Laura Mendes,F,3,5,23,4,5021.01,2024-07-16,ativo
+1343,Davi Teixeira,M,3,2,8,3,3723.76,2022-02-23,ativo
+1344,Daniel Caldeira,M,3,7,29,4,2764.64,2023-02-03,ativo
+1345,Bryan Martins,M,3,4,20,4,6957.31,2024-06-24,ativo
+1346,Noah Aragão,M,3,4,18,1,2617.2,2022-01-17,ativo
+1347,Luiz Miguel Sousa,M,3,4,20,4,6685.97,2024-11-06,ativo
+1348,João Felipe Pinto,M,3,1,1,3,2083.3,2022-09-10,ativo
+1349,Luiz Felipe da Mata,M,3,1,1,2,1859.26,2022-10-09,ativo
+1350,Ana Liz Correia,F,3,3,12,3,3376.39,2022-09-04,ativo
+1351,Eduardo Costa,M,3,3,13,3,3583.25,2023-07-04,ativo
+1352,Diogo Cavalcanti,M,3,3,12,1,2840.08,2024-01-08,ativo
+1353,Olivia Rezende,F,3,1,5,4,8074.78,2024-03-02,inativo
+1354,Gael Barbosa,M,3,3,13,2,3706.16,2023-04-06,ativo
+1355,Theodoro da Mata,M,3,3,15,4,6790.93,2023-04-29,ativo
+1356,Igor Aparecida,M,3,1,2,2,2497.58,2023-01-23,ativo
+1357,Dr. José Martins,M,3,3,15,4,6360.81,2022-02-22,ativo
+1358,Ana Beatriz Siqueira,F,3,5,23,4,4781.77,2022-06-06,ativo
+1359,Dr. Luan Ribeiro,M,3,3,13,1,4224.31,2022-02-03,ativo
+1360,Luigi da Paz,M,3,1,3,3,3763.45,2022-04-09,ativo
+1361,Nina Novais,F,3,1,5,4,8199.27,2022-08-15,ativo
+1362,Ana Lívia Farias,F,3,5,22,2,3139.23,2022-12-10,ativo
+1363,Valentim Pimenta,M,3,1,2,3,2360.47,2022-09-19,ativo
+1364,Sr. Theodoro da Rocha,M,3,3,12,2,3420.52,2022-10-27,ativo
+1365,Bryan Sousa,M,3,1,1,2,1941.32,2023-04-17,inativo
+1366,Rafaela Silveira,F,3,4,19,4,5352.42,2022-12-23,inativo
+1367,Thomas Lima,M,3,7,29,4,2061.03,2022-09-09,ativo
+1368,Laura Novais,F,3,1,1,2,1860.44,2024-12-31,ativo
+1369,Davi Lucas Monteiro,M,3,2,10,4,6530.74,2023-12-24,inativo
+1370,Carlos Eduardo Abreu,M,3,2,8,3,3465.4,2022-06-15,ativo
+1371,Catarina Carvalho,F,3,7,31,4,5719.88,2024-03-19,ativo
+1372,Sara da Mota,F,3,7,31,4,5669.75,2023-08-03,ativo
+1373,Otávio Nascimento,M,3,1,3,2,3352.61,2024-05-27,ativo
+1374,Lorena Andrade,F,3,3,13,3,3638.22,2023-05-28,ativo
+1375,Theo Abreu,M,3,2,8,1,3736.21,2024-03-07,ativo
+1376,Dra. Anna Liz Peixoto,F,3,2,9,4,5716.94,2022-07-07,ativo
+1377,Vinícius da Rocha,M,3,7,29,4,2446.7,2022-08-23,ativo
+1378,Luiz Otávio Borges,M,3,5,24,4,8638.02,2024-08-09,ativo
+1379,Valentina Oliveira,F,3,7,32,4,9969.99,2022-05-04,ativo
+1380,Pedro Henrique Correia,M,3,4,17,3,2239.85,2024-05-28,ativo
+1381,Yasmin Novais,F,3,3,12,1,3386.21,2022-03-12,ativo
+1382,Thales Garcia,M,3,1,1,2,2132.43,2022-11-12,ativo
+1383,Dom da Rocha,M,3,1,2,2,2769.26,2024-05-01,ativo
+1384,Bento Nogueira,M,3,3,12,1,2877.89,2022-03-16,ativo
+1385,Anthony Gabriel Araújo,M,3,1,1,2,1969.45,2023-06-22,inativo
+1386,Benjamim Castro,M,3,4,18,1,2525.44,2024-12-13,ativo
+1387,Juliana Vieira,F,3,4,18,2,2444.8,2023-01-21,ativo
+1388,Olívia Silva,F,3,3,12,2,3284.7,2023-10-13,ativo
+1389,Anthony Gabriel Santos,M,3,1,1,2,1948.59,2023-02-12,ativo
+1390,Joaquim Duarte,M,3,1,3,1,3335.47,2023-08-10,ativo
+1391,Luan Freitas,M,3,1,1,1,2163.87,2023-02-27,ativo
+1392,Dr. Isaac Moreira,M,3,1,5,4,8129.59,2022-04-13,ativo
+1393,Antônio Moreira,M,3,1,6,4,14006.72,2024-10-30,ativo
+1394,Rebeca Casa Grande,F,3,4,21,4,11810.63,2023-11-19,ativo
+1395,Emilly Vargas,F,3,1,3,3,3150.19,2024-03-02,ativo
+1396,Olivia Farias,F,3,1,1,1,2072.95,2022-07-20,inativo
+1397,Dante Aragão,M,3,1,2,3,2284.52,2022-12-05,inativo
+1398,Dom Novaes,M,3,7,30,4,4284.93,2024-07-14,ativo
+1399,Erick Vargas,M,3,1,4,4,5646.35,2023-05-14,ativo
+1400,Davi Lucas Vieira,M,3,1,1,2,2051.12,2022-07-28,ativo

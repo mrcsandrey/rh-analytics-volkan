@@ -1,0 +1,200 @@
+IDdesligamento,IDfuncionario,data,tipo,motivo
+1,10,2024-05-29,voluntario,Mudança de cidade
+2,18,2023-10-17,involuntario,Corte de headcount
+3,23,2019-07-11,voluntario,Mudança de cidade
+4,24,2020-07-16,involuntario,Baixo desempenho
+5,48,2023-04-19,voluntario,Mudança de cidade
+6,50,2023-01-25,voluntario,Insatisfação salarial
+7,51,2024-05-18,voluntario,Retorno aos estudos
+8,52,2023-03-07,involuntario,Fim de contrato
+9,55,2022-12-01,involuntario,Corte de headcount
+10,59,2024-02-14,voluntario,Mudança de cidade
+11,69,2024-12-31,voluntario,Motivos pessoais
+12,70,2022-04-21,involuntario,Fim de contrato
+13,78,2020-03-11,voluntario,Motivos pessoais
+14,84,2024-11-22,voluntario,Retorno aos estudos
+15,91,2019-01-05,voluntario,Proposta de outra empresa
+16,92,2024-09-17,involuntario,Baixo desempenho
+17,93,2023-07-18,involuntario,Corte de headcount
+18,99,2022-08-20,involuntario,Justa causa
+19,102,2018-02-17,voluntario,Retorno aos estudos
+20,105,2024-01-19,voluntario,Retorno aos estudos
+21,106,2024-09-16,voluntario,Retorno aos estudos
+22,115,2020-10-25,involuntario,Fim de contrato
+23,122,2022-03-20,voluntario,Proposta de outra empresa
+24,129,2024-04-12,involuntario,Baixo desempenho
+25,130,2022-09-20,voluntario,Mudança de cidade
+26,144,2024-09-25,involuntario,Fim de contrato
+27,149,2023-10-11,involuntario,Fim de contrato
+28,153,2024-12-30,voluntario,Proposta de outra empresa
+29,156,2024-11-06,involuntario,Baixo desempenho
+30,158,2020-05-29,voluntario,Motivos pessoais
+31,167,2016-08-17,involuntario,Fim de contrato
+32,168,2024-12-04,involuntario,Justa causa
+33,178,2023-04-10,voluntario,Retorno aos estudos
+34,180,2024-06-21,voluntario,Proposta de outra empresa
+35,188,2018-12-11,involuntario,Justa causa
+36,192,2019-01-04,involuntario,Corte de headcount
+37,199,2020-09-30,voluntario,Retorno aos estudos
+38,215,2023-10-26,voluntario,Retorno aos estudos
+39,225,2020-08-27,voluntario,Mudança de cidade
+40,243,2021-12-27,involuntario,Corte de headcount
+41,251,2021-12-26,voluntario,Mudança de cidade
+42,262,2021-08-27,voluntario,Retorno aos estudos
+43,267,2024-10-08,voluntario,Insatisfação salarial
+44,269,2024-03-23,voluntario,Motivos pessoais
+45,289,2024-01-12,involuntario,Reestruturação
+46,294,2024-03-25,voluntario,Motivos pessoais
+47,305,2016-01-30,voluntario,Mudança de cidade
+48,307,2024-12-30,voluntario,Retorno aos estudos
+49,308,2022-11-22,voluntario,Mudança de cidade
+50,316,2022-12-18,involuntario,Fim de contrato
+51,317,2020-10-28,voluntario,Proposta de outra empresa
+52,323,2023-09-07,involuntario,Baixo desempenho
+53,335,2021-10-19,involuntario,Reestruturação
+54,336,2021-02-27,voluntario,Insatisfação salarial
+55,342,2024-08-09,involuntario,Baixo desempenho
+56,343,2017-10-10,voluntario,Mudança de cidade
+57,347,2019-10-10,involuntario,Reestruturação
+58,365,2024-02-19,voluntario,Mudança de cidade
+59,377,2024-11-30,voluntario,Mudança de cidade
+60,378,2023-12-18,involuntario,Corte de headcount
+61,382,2023-08-22,involuntario,Fim de contrato
+62,389,2024-12-26,voluntario,Mudança de cidade
+63,397,2020-12-24,voluntario,Mudança de cidade
+64,402,2024-03-02,involuntario,Fim de contrato
+65,408,2024-02-09,voluntario,Motivos pessoais
+66,410,2020-06-30,voluntario,Retorno aos estudos
+67,415,2022-06-22,voluntario,Retorno aos estudos
+68,417,2016-09-03,involuntario,Corte de headcount
+69,427,2024-11-21,involuntario,Corte de headcount
+70,433,2024-08-12,involuntario,Reestruturação
+71,437,2023-06-10,voluntario,Motivos pessoais
+72,444,2024-10-17,voluntario,Retorno aos estudos
+73,467,2023-05-19,involuntario,Corte de headcount
+74,476,2023-03-30,voluntario,Retorno aos estudos
+75,486,2022-10-12,voluntario,Retorno aos estudos
+76,501,2024-10-08,voluntario,Insatisfação salarial
+77,506,2024-10-06,voluntario,Proposta de outra empresa
+78,518,2022-11-09,involuntario,Fim de contrato
+79,519,2024-11-05,involuntario,Fim de contrato
+80,526,2024-04-12,involuntario,Baixo desempenho
+81,530,2023-08-18,voluntario,Mudança de cidade
+82,545,2024-06-08,involuntario,Fim de contrato
+83,562,2024-01-19,voluntario,Retorno aos estudos
+84,567,2023-04-26,voluntario,Insatisfação salarial
+85,577,2023-12-18,involuntario,Reestruturação
+86,579,2024-10-21,voluntario,Insatisfação salarial
+87,583,2023-09-09,involuntario,Baixo desempenho
+88,584,2024-11-07,involuntario,Baixo desempenho
+89,585,2024-01-07,involuntario,Corte de headcount
+90,596,2019-12-31,involuntario,Fim de contrato
+91,598,2022-05-11,involuntario,Fim de contrato
+92,599,2023-12-09,voluntario,Mudança de cidade
+93,602,2021-04-07,voluntario,Insatisfação salarial
+94,613,2024-12-13,involuntario,Baixo desempenho
+95,617,2024-10-09,voluntario,Motivos pessoais
+96,643,2024-10-10,voluntario,Mudança de cidade
+97,644,2019-10-17,voluntario,Mudança de cidade
+98,646,2021-02-14,voluntario,Proposta de outra empresa
+99,652,2022-09-07,voluntario,Motivos pessoais
+100,659,2021-03-17,voluntario,Motivos pessoais
+101,681,2020-09-16,involuntario,Corte de headcount
+102,686,2023-06-26,involuntario,Justa causa
+103,701,2018-09-04,voluntario,Insatisfação salarial
+104,728,2024-10-08,voluntario,Insatisfação salarial
+105,730,2021-06-17,involuntario,Corte de headcount
+106,746,2018-10-14,voluntario,Insatisfação salarial
+107,751,2022-01-18,involuntario,Reestruturação
+108,753,2020-09-18,voluntario,Motivos pessoais
+109,755,2021-07-15,voluntario,Mudança de cidade
+110,761,2018-03-05,involuntario,Corte de headcount
+111,762,2020-08-08,voluntario,Mudança de cidade
+112,763,2024-08-19,voluntario,Retorno aos estudos
+113,771,2022-12-19,voluntario,Proposta de outra empresa
+114,802,2024-01-19,involuntario,Corte de headcount
+115,803,2023-09-18,involuntario,Fim de contrato
+116,820,2024-04-07,involuntario,Fim de contrato
+117,828,2021-05-22,voluntario,Proposta de outra empresa
+118,837,2020-10-27,involuntario,Reestruturação
+119,841,2023-02-03,voluntario,Mudança de cidade
+120,843,2024-04-15,voluntario,Motivos pessoais
+121,844,2021-12-16,voluntario,Insatisfação salarial
+122,850,2023-11-19,involuntario,Corte de headcount
+123,853,2022-03-22,involuntario,Reestruturação
+124,894,2018-04-12,voluntario,Insatisfação salarial
+125,900,2025-01-30,involuntario,Corte de headcount
+126,901,2018-02-28,voluntario,Insatisfação salarial
+127,907,2023-10-29,voluntario,Insatisfação salarial
+128,908,2023-10-03,voluntario,Insatisfação salarial
+129,923,2024-11-03,voluntario,Motivos pessoais
+130,934,2022-09-09,voluntario,Retorno aos estudos
+131,938,2023-12-26,voluntario,Retorno aos estudos
+132,943,2024-06-08,voluntario,Insatisfação salarial
+133,950,2024-09-17,involuntario,Justa causa
+134,959,2020-07-16,voluntario,Motivos pessoais
+135,961,2023-05-23,voluntario,Insatisfação salarial
+136,977,2023-07-11,voluntario,Retorno aos estudos
+137,984,2019-07-22,involuntario,Justa causa
+138,993,2021-07-25,involuntario,Reestruturação
+139,1001,2024-12-11,voluntario,Motivos pessoais
+140,1004,2023-05-02,voluntario,Proposta de outra empresa
+141,1006,2023-05-19,voluntario,Proposta de outra empresa
+142,1007,2023-11-30,voluntario,Retorno aos estudos
+143,1012,2020-03-16,involuntario,Reestruturação
+144,1015,2024-12-11,voluntario,Proposta de outra empresa
+145,1034,2021-11-19,involuntario,Fim de contrato
+146,1038,2018-12-17,voluntario,Proposta de outra empresa
+147,1041,2022-08-09,involuntario,Justa causa
+148,1047,2021-06-08,involuntario,Corte de headcount
+149,1065,2024-11-18,voluntario,Proposta de outra empresa
+150,1069,2024-11-01,voluntario,Motivos pessoais
+151,1071,2024-04-06,involuntario,Reestruturação
+152,1072,2024-08-10,voluntario,Motivos pessoais
+153,1077,2024-07-03,voluntario,Proposta de outra empresa
+154,1085,2024-08-14,voluntario,Motivos pessoais
+155,1088,2025-01-09,involuntario,Fim de contrato
+156,1090,2023-12-23,voluntario,Mudança de cidade
+157,1094,2024-12-27,voluntario,Retorno aos estudos
+158,1096,2024-10-05,voluntario,Mudança de cidade
+159,1106,2024-03-21,voluntario,Retorno aos estudos
+160,1107,2023-09-22,involuntario,Reestruturação
+161,1110,2024-05-16,voluntario,Proposta de outra empresa
+162,1111,2022-10-12,voluntario,Motivos pessoais
+163,1130,2022-09-23,involuntario,Justa causa
+164,1132,2022-07-19,involuntario,Fim de contrato
+165,1142,2022-08-17,involuntario,Reestruturação
+166,1144,2024-09-10,voluntario,Proposta de outra empresa
+167,1148,2024-08-21,voluntario,Retorno aos estudos
+168,1153,2024-04-29,voluntario,Mudança de cidade
+169,1173,2024-05-18,voluntario,Motivos pessoais
+170,1174,2024-04-02,voluntario,Proposta de outra empresa
+171,1188,2024-10-22,voluntario,Retorno aos estudos
+172,1200,2024-12-26,involuntario,Corte de headcount
+173,1213,2024-07-23,voluntario,Motivos pessoais
+174,1246,2024-11-18,voluntario,Proposta de outra empresa
+175,1251,2024-01-25,voluntario,Proposta de outra empresa
+176,1253,2023-08-05,involuntario,Fim de contrato
+177,1255,2024-10-21,voluntario,Insatisfação salarial
+178,1259,2023-03-25,involuntario,Reestruturação
+179,1270,2024-03-02,involuntario,Corte de headcount
+180,1271,2022-11-29,involuntario,Corte de headcount
+181,1272,2022-10-10,voluntario,Mudança de cidade
+182,1287,2024-06-30,voluntario,Motivos pessoais
+183,1289,2023-11-26,voluntario,Insatisfação salarial
+184,1290,2024-09-24,involuntario,Corte de headcount
+185,1295,2024-12-02,voluntario,Insatisfação salarial
+186,1297,2024-12-08,involuntario,Fim de contrato
+187,1299,2024-07-21,voluntario,Proposta de outra empresa
+188,1311,2024-09-04,voluntario,Motivos pessoais
+189,1316,2024-06-06,involuntario,Justa causa
+190,1323,2024-01-08,involuntario,Fim de contrato
+191,1340,2024-12-28,voluntario,Mudança de cidade
+192,1341,2024-11-09,voluntario,Motivos pessoais
+193,1353,2024-11-24,involuntario,Baixo desempenho
+194,1365,2023-09-15,voluntario,Retorno aos estudos
+195,1366,2024-07-14,voluntario,Insatisfação salarial
+196,1369,2024-11-27,involuntario,Baixo desempenho
+197,1385,2024-11-09,voluntario,Insatisfação salarial
+198,1396,2024-03-27,involuntario,Reestruturação
+199,1397,2024-06-11,involuntario,Justa causa

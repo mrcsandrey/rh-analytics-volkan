@@ -1,0 +1,1397 @@
+IDabsenteismo,IDfuncionario,tipo_falta,motivo,datestart,dateend,justificada
+1,374,Saída antecipada,Problema familiar,2023-11-07 08:00:00,2023-11-07 10:00:00,False
+2,374,Atestado médico,Consulta médica,2022-08-15 10:45:00,2022-08-16 02:45:00,True
+3,374,Falta injustificada,Motivo não informado,2022-08-28 10:30:00,2022-08-29 08:30:00,False
+4,1206,Atestado médico,Acidente de trabalho,2024-02-14 06:45:00,2024-02-16 14:45:00,True
+5,1206,Saída antecipada,Mal-estar,2024-11-11 07:30:00,2024-11-11 09:30:00,False
+6,258,Atestado médico,Acidente de trabalho,2024-12-07 06:00:00,2024-12-07 17:00:00,True
+7,258,Atraso,Trânsito,2024-10-24 06:00:00,2024-10-24 08:00:00,False
+8,258,Saída antecipada,Problema familiar,2024-11-16 07:15:00,2024-11-16 08:15:00,False
+9,318,Atraso,Transporte público,2023-10-25 09:00:00,2023-10-25 10:00:00,False
+10,318,Atraso,Trânsito,2019-10-15 06:45:00,2019-10-15 08:45:00,False
+11,529,Atraso,Trânsito,2018-05-01 08:00:00,2018-05-01 11:00:00,False
+12,529,Atestado médico,Consulta médica,2023-07-12 10:15:00,2023-07-13 19:15:00,True
+13,529,Atestado médico,Cirurgia,2023-12-29 08:15:00,2023-12-30 17:15:00,True
+14,529,Atraso,Transporte público,2022-04-22 07:00:00,2022-04-22 10:00:00,False
+15,529,Falta injustificada,Transporte,2017-06-17 07:00:00,2017-06-17 19:00:00,False
+16,868,Atestado médico,Cirurgia,2024-11-12 06:30:00,2024-11-13 13:30:00,True
+17,918,Atestado médico,Consulta médica,2024-08-31 09:30:00,2024-09-02 14:30:00,True
+18,918,Atraso,Problema pessoal,2019-10-25 06:45:00,2019-10-25 08:45:00,False
+19,918,Atraso,Trânsito,2024-08-26 06:15:00,2024-08-26 09:15:00,False
+20,918,Atestado médico,Doença,2023-11-11 07:00:00,2023-11-13 09:00:00,True
+21,918,Falta injustificada,Problema pessoal,2021-02-01 09:30:00,2021-02-01 19:30:00,False
+22,1080,Saída antecipada,Consulta médica,2024-06-17 10:15:00,2024-06-17 13:15:00,False
+23,1080,Atestado médico,Doença,2024-06-29 06:45:00,2024-06-30 23:45:00,True
+24,1225,Falta injustificada,Problema pessoal,2024-09-07 07:30:00,2024-09-07 16:30:00,False
+25,491,Atestado médico,Acidente de trabalho,2021-08-28 07:45:00,2021-08-29 00:45:00,True
+26,491,Atraso,Problema pessoal,2024-09-23 06:30:00,2024-09-23 07:30:00,False
+27,953,Atestado médico,Doença,2023-02-11 09:15:00,2023-02-13 03:15:00,True
+28,953,Atraso,Trânsito,2017-04-30 09:15:00,2017-04-30 12:15:00,False
+29,953,Atestado médico,Cirurgia,2020-05-01 07:00:00,2020-05-01 22:00:00,True
+30,953,Falta injustificada,Motivo não informado,2022-12-03 10:45:00,2022-12-03 18:45:00,False
+31,457,Atestado médico,Cirurgia,2023-07-28 07:45:00,2023-07-30 21:45:00,True
+32,457,Atestado médico,Doença,2023-11-29 06:30:00,2023-12-01 11:30:00,True
+33,457,Falta injustificada,Problema pessoal,2021-10-12 07:15:00,2021-10-12 17:15:00,False
+34,457,Atestado médico,Consulta médica,2023-10-09 10:00:00,2023-10-09 19:00:00,True
+35,457,Atraso,Trânsito,2021-10-10 06:00:00,2021-10-10 07:00:00,False
+36,173,Falta injustificada,Motivo não informado,2019-07-18 08:15:00,2019-07-19 01:15:00,False
+37,173,Falta injustificada,Problema pessoal,2021-05-22 06:00:00,2021-05-22 16:00:00,False
+38,173,Atestado médico,Consulta médica,2021-07-28 08:15:00,2021-07-31 00:15:00,True
+39,173,Atraso,Transporte público,2024-10-08 10:30:00,2024-10-08 13:30:00,False
+40,670,Atestado médico,Acidente de trabalho,2022-08-16 10:00:00,2022-08-17 00:00:00,True
+41,670,Atestado médico,Cirurgia,2024-07-01 08:00:00,2024-07-02 18:00:00,True
+42,1009,Atraso,Problema pessoal,2024-08-06 08:15:00,2024-08-06 09:15:00,False
+43,1009,Atestado médico,Consulta médica,2024-06-17 07:45:00,2024-06-20 01:45:00,True
+44,400,Falta injustificada,Motivo não informado,2024-03-20 08:45:00,2024-03-21 01:45:00,False
+45,735,Falta injustificada,Transporte,2022-01-09 09:00:00,2022-01-10 05:00:00,False
+46,1379,Atestado médico,Consulta médica,2022-11-30 09:15:00,2022-12-03 00:15:00,True
+47,1379,Atestado médico,Acidente de trabalho,2022-06-05 10:30:00,2022-06-05 21:30:00,True
+48,1379,Saída antecipada,Problema familiar,2024-12-03 08:15:00,2024-12-03 09:15:00,False
+49,1379,Atestado médico,Cirurgia,2024-10-06 09:00:00,2024-10-07 06:00:00,True
+50,250,Atestado médico,Acidente de trabalho,2024-12-03 10:45:00,2024-12-06 00:45:00,True
+51,250,Atestado médico,Acidente de trabalho,2024-06-08 09:45:00,2024-06-09 23:45:00,True
+52,250,Falta injustificada,Motivo não informado,2024-07-08 08:00:00,2024-07-08 23:00:00,False
+53,250,Atraso,Transporte público,2024-07-23 10:45:00,2024-07-23 11:45:00,False
+54,250,Atraso,Transporte público,2024-07-05 08:00:00,2024-07-05 09:00:00,False
+55,359,Atestado médico,Acidente de trabalho,2021-03-26 07:45:00,2021-03-29 02:45:00,True
+56,359,Falta injustificada,Motivo não informado,2023-07-01 06:30:00,2023-07-02 05:30:00,False
+57,359,Atraso,Problema pessoal,2020-09-16 09:00:00,2020-09-16 12:00:00,False
+58,1103,Atestado médico,Acidente de trabalho,2022-11-12 09:15:00,2022-11-14 02:15:00,True
+59,261,Atestado médico,Cirurgia,2018-07-22 07:15:00,2018-07-23 09:15:00,True
+60,261,Atraso,Problema pessoal,2017-09-07 07:00:00,2017-09-07 10:00:00,False
+61,261,Falta injustificada,Transporte,2022-10-23 09:30:00,2022-10-23 18:30:00,False
+62,270,Atraso,Trânsito,2023-02-09 08:00:00,2023-02-09 11:00:00,False
+63,270,Atraso,Transporte público,2024-09-07 06:15:00,2024-09-07 08:15:00,False
+64,270,Falta injustificada,Transporte,2024-02-22 06:00:00,2024-02-22 21:00:00,False
+65,270,Atestado médico,Acidente de trabalho,2023-12-27 06:45:00,2023-12-29 02:45:00,True
+66,270,Falta injustificada,Problema pessoal,2023-09-04 08:45:00,2023-09-05 03:45:00,False
+67,578,Saída antecipada,Problema familiar,2023-04-17 06:15:00,2023-04-17 09:15:00,False
+68,578,Falta injustificada,Motivo não informado,2024-12-01 10:00:00,2024-12-01 21:00:00,False
+69,578,Atraso,Transporte público,2022-09-02 10:30:00,2022-09-02 11:30:00,False
+70,578,Atestado médico,Doença,2023-06-28 07:45:00,2023-06-29 01:45:00,True
+71,38,Saída antecipada,Consulta médica,2024-01-12 10:45:00,2024-01-12 11:45:00,False
+72,1102,Atraso,Problema pessoal,2024-04-05 10:45:00,2024-04-05 12:45:00,False
+73,1102,Atestado médico,Acidente de trabalho,2023-08-15 08:15:00,2023-08-17 14:15:00,True
+74,1102,Atestado médico,Acidente de trabalho,2023-04-06 07:45:00,2023-04-08 19:45:00,True
+75,1102,Atestado médico,Acidente de trabalho,2024-07-04 10:00:00,2024-07-06 16:00:00,True
+76,1102,Atraso,Problema pessoal,2023-08-01 09:45:00,2023-08-01 10:45:00,False
+77,456,Atraso,Trânsito,2022-02-25 07:45:00,2022-02-25 10:45:00,False
+78,456,Atestado médico,Consulta médica,2022-11-30 08:30:00,2022-12-02 11:30:00,True
+79,456,Atestado médico,Doença,2020-09-14 09:15:00,2020-09-17 08:15:00,True
+80,456,Atraso,Trânsito,2018-02-20 09:00:00,2018-02-20 10:00:00,False
+81,456,Falta injustificada,Problema pessoal,2024-09-15 10:45:00,2024-09-15 21:45:00,False
+82,642,Atraso,Transporte público,2019-06-05 07:00:00,2019-06-05 08:00:00,False
+83,642,Atestado médico,Cirurgia,2023-11-22 08:15:00,2023-11-24 19:15:00,True
+84,71,Atestado médico,Acidente de trabalho,2019-06-11 08:30:00,2019-06-12 05:30:00,True
+85,71,Saída antecipada,Consulta médica,2018-12-08 08:45:00,2018-12-08 12:45:00,False
+86,71,Atraso,Problema pessoal,2022-12-29 08:45:00,2022-12-29 11:45:00,False
+87,71,Falta injustificada,Motivo não informado,2024-09-19 10:00:00,2024-09-19 22:00:00,False
+88,71,Atraso,Problema pessoal,2024-10-04 08:45:00,2024-10-04 10:45:00,False
+89,1140,Atestado médico,Acidente de trabalho,2024-08-20 07:30:00,2024-08-23 06:30:00,True
+90,1140,Atestado médico,Cirurgia,2024-10-08 08:45:00,2024-10-10 08:45:00,True
+91,1140,Atraso,Trânsito,2024-08-06 07:45:00,2024-08-06 10:45:00,False
+92,1266,Atestado médico,Acidente de trabalho,2023-11-27 08:30:00,2023-11-28 13:30:00,True
+93,1266,Falta injustificada,Problema pessoal,2024-06-13 09:15:00,2024-06-13 22:15:00,False
+94,1266,Atestado médico,Acidente de trabalho,2024-08-13 06:15:00,2024-08-15 01:15:00,True
+95,1081,Falta injustificada,Transporte,2024-12-13 07:00:00,2024-12-13 16:00:00,False
+96,1081,Saída antecipada,Mal-estar,2024-12-15 07:00:00,2024-12-15 11:00:00,False
+97,839,Atestado médico,Acidente de trabalho,2024-02-06 09:45:00,2024-02-07 09:45:00,True
+98,639,Atestado médico,Doença,2024-05-13 06:45:00,2024-05-15 21:45:00,True
+99,639,Atestado médico,Doença,2017-11-13 08:00:00,2017-11-15 13:00:00,True
+100,639,Atraso,Problema pessoal,2018-10-30 06:30:00,2018-10-30 07:30:00,False
+101,639,Atestado médico,Acidente de trabalho,2021-06-02 10:00:00,2021-06-04 10:00:00,True
+102,287,Atestado médico,Acidente de trabalho,2020-09-25 10:00:00,2020-09-25 19:00:00,True
+103,1317,Falta injustificada,Problema pessoal,2024-10-16 07:15:00,2024-10-16 23:15:00,False
+104,1317,Atestado médico,Cirurgia,2024-08-17 07:45:00,2024-08-19 03:45:00,True
+105,210,Falta injustificada,Motivo não informado,2022-07-08 07:00:00,2022-07-09 04:00:00,False
+106,210,Falta injustificada,Transporte,2023-08-01 07:15:00,2023-08-01 16:15:00,False
+107,847,Atraso,Problema pessoal,2020-11-21 10:15:00,2020-11-21 13:15:00,False
+108,847,Atestado médico,Consulta médica,2019-12-29 07:30:00,2020-01-01 05:30:00,True
+109,847,Atestado médico,Cirurgia,2023-05-01 08:45:00,2023-05-03 05:45:00,True
+110,847,Falta injustificada,Motivo não informado,2019-11-06 09:45:00,2019-11-07 03:45:00,False
+111,1028,Atraso,Trânsito,2019-10-05 09:30:00,2019-10-05 12:30:00,False
+112,1028,Falta injustificada,Transporte,2022-04-01 07:45:00,2022-04-02 06:45:00,False
+113,512,Atestado médico,Consulta médica,2022-06-06 08:30:00,2022-06-09 08:30:00,True
+114,512,Atestado médico,Cirurgia,2022-07-09 10:30:00,2022-07-11 03:30:00,True
+115,512,Atraso,Transporte público,2023-06-12 09:45:00,2023-06-12 11:45:00,False
+116,512,Atestado médico,Doença,2023-02-06 09:15:00,2023-02-08 12:15:00,True
+117,512,Atraso,Trânsito,2023-03-19 09:45:00,2023-03-19 10:45:00,False
+118,367,Atraso,Problema pessoal,2023-03-05 06:30:00,2023-03-05 07:30:00,False
+119,367,Atraso,Trânsito,2024-08-14 06:45:00,2024-08-14 07:45:00,False
+120,367,Atraso,Transporte público,2023-08-02 10:00:00,2023-08-02 13:00:00,False
+121,367,Falta injustificada,Motivo não informado,2023-08-11 10:15:00,2023-08-11 23:15:00,False
+122,367,Atraso,Transporte público,2024-08-10 07:30:00,2024-08-10 08:30:00,False
+123,945,Atestado médico,Consulta médica,2024-04-03 07:00:00,2024-04-03 19:00:00,True
+124,945,Atraso,Problema pessoal,2019-03-16 10:45:00,2019-03-16 12:45:00,False
+125,945,Falta injustificada,Problema pessoal,2021-06-08 06:15:00,2021-06-08 21:15:00,False
+126,1201,Atestado médico,Doença,2024-12-03 09:15:00,2024-12-05 03:15:00,True
+127,1027,Falta injustificada,Transporte,2023-09-27 09:00:00,2023-09-27 17:00:00,False
+128,1214,Atraso,Trânsito,2023-12-06 10:45:00,2023-12-06 11:45:00,False
+129,1214,Atraso,Transporte público,2024-11-23 08:45:00,2024-11-23 11:45:00,False
+130,1214,Atraso,Transporte público,2024-03-07 09:15:00,2024-03-07 10:15:00,False
+131,1214,Atestado médico,Cirurgia,2024-04-28 08:45:00,2024-04-29 03:45:00,True
+132,1214,Atestado médico,Cirurgia,2024-08-01 08:45:00,2024-08-03 04:45:00,True
+133,797,Atestado médico,Cirurgia,2018-05-03 09:45:00,2018-05-05 16:45:00,True
+134,797,Atraso,Problema pessoal,2019-05-11 09:15:00,2019-05-11 12:15:00,False
+135,797,Saída antecipada,Problema familiar,2020-09-29 09:30:00,2020-09-29 13:30:00,False
+136,797,Atestado médico,Acidente de trabalho,2021-11-14 07:00:00,2021-11-15 03:00:00,True
+137,797,Atestado médico,Consulta médica,2023-08-21 10:15:00,2023-08-22 04:15:00,True
+138,134,Atestado médico,Cirurgia,2024-12-18 10:15:00,2024-12-19 01:15:00,True
+139,134,Atraso,Transporte público,2024-12-04 08:30:00,2024-12-04 09:30:00,False
+140,1052,Atestado médico,Cirurgia,2024-06-01 08:15:00,2024-06-04 06:15:00,True
+141,658,Atestado médico,Consulta médica,2023-09-09 09:45:00,2023-09-10 03:45:00,True
+142,658,Saída antecipada,Problema familiar,2022-04-26 09:15:00,2022-04-26 10:15:00,False
+143,658,Falta injustificada,Transporte,2022-07-25 07:15:00,2022-07-26 05:15:00,False
+144,658,Atraso,Trânsito,2022-02-06 09:45:00,2022-02-06 10:45:00,False
+145,658,Atraso,Problema pessoal,2024-08-12 07:45:00,2024-08-12 09:45:00,False
+146,881,Atestado médico,Cirurgia,2023-08-20 08:30:00,2023-08-22 15:30:00,True
+147,240,Atraso,Trânsito,2022-07-25 10:15:00,2022-07-25 13:15:00,False
+148,240,Saída antecipada,Problema familiar,2023-11-06 10:30:00,2023-11-06 14:30:00,False
+149,240,Atestado médico,Acidente de trabalho,2024-12-21 07:15:00,2024-12-24 03:15:00,True
+150,240,Falta injustificada,Problema pessoal,2021-12-10 07:45:00,2021-12-10 17:45:00,False
+151,240,Saída antecipada,Consulta médica,2022-09-07 07:15:00,2022-09-07 08:15:00,False
+152,124,Atestado médico,Doença,2021-07-10 10:45:00,2021-07-11 14:45:00,True
+153,124,Falta injustificada,Transporte,2024-04-25 07:30:00,2024-04-25 15:30:00,False
+154,124,Saída antecipada,Problema familiar,2022-10-10 09:30:00,2022-10-10 12:30:00,False
+155,124,Atraso,Transporte público,2022-08-10 10:15:00,2022-08-10 11:15:00,False
+156,124,Atestado médico,Doença,2022-05-24 08:15:00,2022-05-26 01:15:00,True
+157,912,Falta injustificada,Transporte,2024-08-01 09:30:00,2024-08-02 01:30:00,False
+158,912,Saída antecipada,Mal-estar,2024-11-26 09:15:00,2024-11-26 11:15:00,False
+159,912,Falta injustificada,Motivo não informado,2020-06-04 06:15:00,2020-06-04 18:15:00,False
+160,912,Falta injustificada,Motivo não informado,2021-08-16 06:00:00,2021-08-16 18:00:00,False
+161,912,Atestado médico,Cirurgia,2022-10-08 09:30:00,2022-10-10 07:30:00,True
+162,1008,Atraso,Trânsito,2023-06-24 09:45:00,2023-06-24 12:45:00,False
+163,1008,Atestado médico,Acidente de trabalho,2024-12-03 08:00:00,2024-12-04 19:00:00,True
+164,1008,Saída antecipada,Mal-estar,2022-03-08 07:45:00,2022-03-08 11:45:00,False
+165,1008,Atestado médico,Acidente de trabalho,2020-06-01 10:45:00,2020-06-03 14:45:00,True
+166,1008,Falta injustificada,Problema pessoal,2024-04-18 08:45:00,2024-04-18 22:45:00,False
+167,471,Atestado médico,Consulta médica,2019-04-21 08:15:00,2019-04-21 17:15:00,True
+168,471,Falta injustificada,Problema pessoal,2020-11-29 07:00:00,2020-11-30 00:00:00,False
+169,471,Atestado médico,Acidente de trabalho,2017-11-10 10:00:00,2017-11-12 04:00:00,True
+170,471,Falta injustificada,Problema pessoal,2022-03-18 09:45:00,2022-03-18 18:45:00,False
+171,471,Saída antecipada,Mal-estar,2017-11-07 08:00:00,2017-11-07 09:00:00,False
+172,706,Saída antecipada,Mal-estar,2024-02-03 09:15:00,2024-02-03 13:15:00,False
+173,706,Atraso,Problema pessoal,2024-12-02 10:00:00,2024-12-02 11:00:00,False
+174,706,Atestado médico,Consulta médica,2024-10-17 07:15:00,2024-10-18 01:15:00,True
+175,706,Atestado médico,Doença,2022-12-22 09:00:00,2022-12-24 09:00:00,True
+176,460,Atraso,Transporte público,2022-03-02 10:00:00,2022-03-02 12:00:00,False
+177,958,Atraso,Trânsito,2023-01-18 10:00:00,2023-01-18 13:00:00,False
+178,958,Atestado médico,Doença,2019-09-02 07:15:00,2019-09-04 01:15:00,True
+179,958,Falta injustificada,Problema pessoal,2019-06-10 08:15:00,2019-06-11 08:15:00,False
+180,431,Falta injustificada,Transporte,2024-11-08 06:30:00,2024-11-08 22:30:00,False
+181,431,Atestado médico,Doença,2024-02-25 09:00:00,2024-02-28 04:00:00,True
+182,431,Falta injustificada,Motivo não informado,2023-12-06 06:15:00,2023-12-07 00:15:00,False
+183,431,Atestado médico,Doença,2024-09-30 07:00:00,2024-10-01 18:00:00,True
+184,666,Atestado médico,Consulta médica,2024-06-12 07:15:00,2024-06-14 06:15:00,True
+185,666,Falta injustificada,Transporte,2024-06-01 07:30:00,2024-06-01 19:30:00,False
+186,666,Atestado médico,Cirurgia,2024-05-01 07:30:00,2024-05-02 16:30:00,True
+187,1263,Saída antecipada,Problema familiar,2024-12-04 09:30:00,2024-12-04 10:30:00,False
+188,1263,Atestado médico,Acidente de trabalho,2024-06-08 10:45:00,2024-06-09 15:45:00,True
+189,1181,Saída antecipada,Mal-estar,2024-03-26 07:15:00,2024-03-26 11:15:00,False
+190,1236,Atraso,Problema pessoal,2024-06-29 07:30:00,2024-06-29 10:30:00,False
+191,1236,Saída antecipada,Mal-estar,2024-06-19 06:15:00,2024-06-19 09:15:00,False
+192,1236,Atestado médico,Acidente de trabalho,2024-02-19 06:15:00,2024-02-22 02:15:00,True
+193,1032,Atestado médico,Acidente de trabalho,2019-08-20 10:45:00,2019-08-20 22:45:00,True
+194,1032,Atestado médico,Doença,2022-07-09 08:00:00,2022-07-10 12:00:00,True
+195,266,Atestado médico,Acidente de trabalho,2019-04-05 07:30:00,2019-04-07 06:30:00,True
+196,266,Falta injustificada,Transporte,2020-03-22 06:45:00,2020-03-23 04:45:00,False
+197,266,Atestado médico,Cirurgia,2022-08-12 09:15:00,2022-08-14 01:15:00,True
+198,266,Atraso,Problema pessoal,2021-12-03 09:45:00,2021-12-03 11:45:00,False
+199,126,Saída antecipada,Consulta médica,2023-11-09 06:45:00,2023-11-09 10:45:00,False
+200,603,Saída antecipada,Problema familiar,2023-10-27 06:15:00,2023-10-27 08:15:00,False
+201,603,Saída antecipada,Mal-estar,2024-12-28 10:15:00,2024-12-28 12:15:00,False
+202,603,Falta injustificada,Problema pessoal,2017-10-09 06:30:00,2017-10-09 18:30:00,False
+203,272,Atestado médico,Consulta médica,2024-08-21 06:15:00,2024-08-22 15:15:00,True
+204,272,Atraso,Transporte público,2023-10-12 06:15:00,2023-10-12 07:15:00,False
+205,272,Atraso,Transporte público,2022-07-24 07:15:00,2022-07-24 10:15:00,False
+206,531,Atraso,Transporte público,2020-01-04 09:15:00,2020-01-04 11:15:00,False
+207,531,Falta injustificada,Transporte,2023-10-31 09:15:00,2023-11-01 08:15:00,False
+208,531,Atraso,Transporte público,2023-12-10 07:00:00,2023-12-10 09:00:00,False
+209,531,Falta injustificada,Motivo não informado,2022-03-22 08:30:00,2022-03-23 05:30:00,False
+210,531,Atestado médico,Doença,2021-12-04 09:00:00,2021-12-05 21:00:00,True
+211,280,Falta injustificada,Motivo não informado,2023-10-10 08:30:00,2023-10-11 08:30:00,False
+212,280,Atraso,Problema pessoal,2024-06-02 09:00:00,2024-06-02 12:00:00,False
+213,280,Atestado médico,Cirurgia,2023-04-08 06:15:00,2023-04-10 04:15:00,True
+214,280,Atestado médico,Acidente de trabalho,2023-10-26 07:45:00,2023-10-27 10:45:00,True
+215,280,Atestado médico,Cirurgia,2024-08-19 09:00:00,2024-08-21 02:00:00,True
+216,1347,Falta injustificada,Problema pessoal,2024-12-19 10:00:00,2024-12-20 08:00:00,False
+217,1347,Atraso,Transporte público,2024-12-19 06:45:00,2024-12-19 07:45:00,False
+218,1347,Falta injustificada,Motivo não informado,2024-12-12 10:45:00,2024-12-13 08:45:00,False
+219,1347,Falta injustificada,Transporte,2024-12-18 09:45:00,2024-12-18 18:45:00,False
+220,88,Atestado médico,Doença,2024-11-07 10:30:00,2024-11-10 06:30:00,True
+221,88,Atraso,Problema pessoal,2024-09-24 06:15:00,2024-09-24 08:15:00,False
+222,88,Atestado médico,Cirurgia,2024-05-01 07:00:00,2024-05-03 10:00:00,True
+223,641,Atestado médico,Cirurgia,2024-08-17 06:45:00,2024-08-19 02:45:00,True
+224,641,Falta injustificada,Problema pessoal,2024-08-30 08:00:00,2024-08-31 03:00:00,False
+225,641,Atestado médico,Acidente de trabalho,2024-12-18 08:00:00,2024-12-20 02:00:00,True
+226,641,Falta injustificada,Problema pessoal,2024-08-08 06:45:00,2024-08-09 00:45:00,False
+227,641,Atestado médico,Doença,2024-11-08 06:30:00,2024-11-08 18:30:00,True
+228,573,Atraso,Trânsito,2023-10-25 06:00:00,2023-10-25 07:00:00,False
+229,573,Atraso,Problema pessoal,2024-09-15 09:30:00,2024-09-15 11:30:00,False
+230,573,Saída antecipada,Mal-estar,2024-01-03 10:45:00,2024-01-03 11:45:00,False
+231,573,Falta injustificada,Problema pessoal,2023-06-07 07:00:00,2023-06-08 03:00:00,False
+232,573,Atestado médico,Doença,2024-04-08 08:45:00,2024-04-10 19:45:00,True
+233,165,Falta injustificada,Transporte,2018-08-05 06:45:00,2018-08-05 17:45:00,False
+234,1268,Atestado médico,Acidente de trabalho,2024-08-29 10:15:00,2024-08-30 00:15:00,True
+235,1268,Atestado médico,Cirurgia,2024-02-06 09:30:00,2024-02-07 16:30:00,True
+236,247,Atestado médico,Doença,2022-07-08 09:15:00,2022-07-10 05:15:00,True
+237,247,Atestado médico,Cirurgia,2018-01-22 06:45:00,2018-01-23 06:45:00,True
+238,247,Atestado médico,Cirurgia,2022-06-15 08:00:00,2022-06-16 20:00:00,True
+239,665,Falta injustificada,Problema pessoal,2020-08-12 06:30:00,2020-08-13 04:30:00,False
+240,665,Atestado médico,Acidente de trabalho,2024-03-16 09:45:00,2024-03-16 18:45:00,True
+241,546,Atestado médico,Acidente de trabalho,2024-05-12 09:15:00,2024-05-15 04:15:00,True
+242,546,Atraso,Transporte público,2017-07-01 10:15:00,2017-07-01 13:15:00,False
+243,546,Atestado médico,Cirurgia,2015-07-02 10:00:00,2015-07-05 08:00:00,True
+244,964,Saída antecipada,Consulta médica,2021-12-28 10:30:00,2021-12-28 13:30:00,False
+245,964,Atestado médico,Acidente de trabalho,2023-05-11 09:00:00,2023-05-12 12:00:00,True
+246,964,Atraso,Trânsito,2024-04-29 08:45:00,2024-04-29 10:45:00,False
+247,964,Saída antecipada,Consulta médica,2022-06-02 10:45:00,2022-06-02 12:45:00,False
+248,964,Atestado médico,Consulta médica,2022-12-13 10:00:00,2022-12-14 06:00:00,True
+249,932,Atestado médico,Doença,2023-07-31 08:15:00,2023-08-01 12:15:00,True
+250,932,Atraso,Problema pessoal,2021-09-04 10:45:00,2021-09-04 12:45:00,False
+251,932,Atraso,Transporte público,2023-11-25 08:30:00,2023-11-25 10:30:00,False
+252,932,Atraso,Problema pessoal,2024-11-18 08:45:00,2024-11-18 09:45:00,False
+253,935,Atestado médico,Cirurgia,2021-06-12 09:15:00,2021-06-13 15:15:00,True
+254,935,Atestado médico,Doença,2024-03-17 08:45:00,2024-03-18 14:45:00,True
+255,935,Atraso,Trânsito,2022-07-15 10:45:00,2022-07-15 12:45:00,False
+256,935,Atestado médico,Doença,2020-10-01 07:00:00,2020-10-03 19:00:00,True
+257,248,Atestado médico,Consulta médica,2017-09-10 10:45:00,2017-09-11 05:45:00,True
+258,532,Falta injustificada,Transporte,2023-12-18 09:15:00,2023-12-18 22:15:00,False
+259,532,Atestado médico,Consulta médica,2017-01-25 09:15:00,2017-01-27 10:15:00,True
+260,532,Falta injustificada,Motivo não informado,2015-06-14 07:45:00,2015-06-15 05:45:00,False
+261,648,Atraso,Transporte público,2021-08-12 07:45:00,2021-08-12 10:45:00,False
+262,648,Atraso,Problema pessoal,2022-08-13 07:15:00,2022-08-13 09:15:00,False
+263,1185,Falta injustificada,Motivo não informado,2024-06-21 10:45:00,2024-06-22 06:45:00,False
+264,497,Atraso,Transporte público,2024-11-27 10:00:00,2024-11-27 13:00:00,False
+265,419,Atraso,Problema pessoal,2023-11-25 06:45:00,2023-11-25 08:45:00,False
+266,419,Atraso,Trânsito,2019-03-03 09:00:00,2019-03-03 11:00:00,False
+267,419,Atestado médico,Cirurgia,2020-09-09 06:00:00,2020-09-10 08:00:00,True
+268,419,Atraso,Problema pessoal,2024-05-02 06:15:00,2024-05-02 08:15:00,False
+269,419,Atestado médico,Acidente de trabalho,2017-06-23 07:45:00,2017-06-24 17:45:00,True
+270,492,Falta injustificada,Transporte,2020-02-15 09:45:00,2020-02-16 00:45:00,False
+271,492,Atraso,Transporte público,2022-08-09 09:30:00,2022-08-09 11:30:00,False
+272,492,Atraso,Problema pessoal,2022-05-19 10:00:00,2022-05-19 11:00:00,False
+273,829,Atestado médico,Doença,2024-09-25 08:30:00,2024-09-27 05:30:00,True
+274,829,Atestado médico,Consulta médica,2024-11-08 08:45:00,2024-11-11 00:45:00,True
+275,692,Falta injustificada,Transporte,2018-02-23 07:30:00,2018-02-24 03:30:00,False
+276,692,Atestado médico,Consulta médica,2017-01-07 07:30:00,2017-01-08 09:30:00,True
+277,692,Atestado médico,Acidente de trabalho,2020-10-15 10:45:00,2020-10-18 07:45:00,True
+278,1296,Saída antecipada,Problema familiar,2024-11-28 07:30:00,2024-11-28 10:30:00,False
+279,1296,Atestado médico,Cirurgia,2024-12-02 07:45:00,2024-12-03 13:45:00,True
+280,1296,Atestado médico,Cirurgia,2023-02-22 06:30:00,2023-02-23 18:30:00,True
+281,1296,Atestado médico,Consulta médica,2023-07-11 08:00:00,2023-07-12 17:00:00,True
+282,1296,Atestado médico,Cirurgia,2024-09-13 06:15:00,2024-09-14 15:15:00,True
+283,7,Atraso,Transporte público,2022-07-15 06:30:00,2022-07-15 09:30:00,False
+284,7,Falta injustificada,Transporte,2021-07-05 10:00:00,2021-07-05 19:00:00,False
+285,7,Atestado médico,Consulta médica,2018-04-04 08:15:00,2018-04-05 23:15:00,True
+286,233,Atraso,Transporte público,2024-03-25 06:30:00,2024-03-25 09:30:00,False
+287,233,Atestado médico,Consulta médica,2024-01-27 07:30:00,2024-01-27 22:30:00,True
+288,452,Atestado médico,Cirurgia,2022-06-10 06:00:00,2022-06-12 06:00:00,True
+289,452,Atraso,Trânsito,2019-06-09 09:00:00,2019-06-09 11:00:00,False
+290,1203,Atestado médico,Doença,2024-12-28 10:15:00,2024-12-31 08:15:00,True
+291,1141,Atestado médico,Cirurgia,2024-07-11 09:15:00,2024-07-14 03:15:00,True
+292,1141,Saída antecipada,Problema familiar,2024-12-23 09:30:00,2024-12-23 13:30:00,False
+293,1141,Atraso,Transporte público,2024-10-20 09:30:00,2024-10-20 12:30:00,False
+294,731,Atestado médico,Consulta médica,2024-01-08 08:30:00,2024-01-11 00:30:00,True
+295,731,Falta injustificada,Motivo não informado,2024-11-03 06:30:00,2024-11-04 06:30:00,False
+296,731,Atestado médico,Consulta médica,2023-02-10 06:45:00,2023-02-12 04:45:00,True
+297,1359,Saída antecipada,Problema familiar,2024-01-05 10:15:00,2024-01-05 12:15:00,False
+298,416,Atraso,Trânsito,2024-05-31 10:30:00,2024-05-31 12:30:00,False
+299,754,Atestado médico,Acidente de trabalho,2024-12-06 07:15:00,2024-12-08 08:15:00,True
+300,754,Falta injustificada,Problema pessoal,2022-06-23 07:15:00,2022-06-24 01:15:00,False
+301,754,Saída antecipada,Problema familiar,2024-11-07 09:30:00,2024-11-07 11:30:00,False
+302,754,Saída antecipada,Problema familiar,2023-03-20 08:15:00,2023-03-20 11:15:00,False
+303,754,Atestado médico,Acidente de trabalho,2023-04-13 09:30:00,2023-04-15 23:30:00,True
+304,175,Atestado médico,Cirurgia,2023-06-06 09:00:00,2023-06-08 21:00:00,True
+305,175,Atestado médico,Consulta médica,2024-09-10 08:00:00,2024-09-11 17:00:00,True
+306,175,Atestado médico,Acidente de trabalho,2024-03-28 08:00:00,2024-03-30 09:00:00,True
+307,175,Atestado médico,Cirurgia,2024-04-29 10:15:00,2024-04-30 21:15:00,True
+308,175,Atraso,Transporte público,2024-03-07 06:00:00,2024-03-07 07:00:00,False
+309,406,Atestado médico,Cirurgia,2024-12-28 09:00:00,2024-12-30 18:00:00,True
+310,406,Atraso,Problema pessoal,2024-11-04 07:30:00,2024-11-04 10:30:00,False
+311,1371,Atestado médico,Doença,2024-04-16 08:30:00,2024-04-18 15:30:00,True
+312,1371,Atestado médico,Acidente de trabalho,2024-05-14 09:15:00,2024-05-15 02:15:00,True
+313,1371,Atestado médico,Cirurgia,2024-06-04 07:30:00,2024-06-05 16:30:00,True
+314,1371,Atestado médico,Cirurgia,2024-07-22 08:30:00,2024-07-24 05:30:00,True
+315,1371,Atraso,Trânsito,2024-04-22 08:30:00,2024-04-22 10:30:00,False
+316,794,Falta injustificada,Problema pessoal,2019-04-18 09:30:00,2019-04-19 03:30:00,False
+317,794,Falta injustificada,Transporte,2019-08-24 08:00:00,2019-08-24 20:00:00,False
+318,1087,Atraso,Transporte público,2024-01-21 09:00:00,2024-01-21 12:00:00,False
+319,348,Saída antecipada,Mal-estar,2023-03-06 06:45:00,2023-03-06 07:45:00,False
+320,31,Atraso,Transporte público,2024-06-05 10:45:00,2024-06-05 12:45:00,False
+321,31,Atestado médico,Doença,2023-10-21 06:00:00,2023-10-22 04:00:00,True
+322,31,Atestado médico,Doença,2022-01-01 09:15:00,2022-01-02 02:15:00,True
+323,31,Atraso,Transporte público,2024-09-26 08:45:00,2024-09-26 10:45:00,False
+324,31,Atraso,Problema pessoal,2017-04-10 08:00:00,2017-04-10 09:00:00,False
+325,1136,Atestado médico,Cirurgia,2024-02-02 09:30:00,2024-02-02 17:30:00,True
+326,1136,Atraso,Transporte público,2024-02-01 06:15:00,2024-02-01 08:15:00,False
+327,1136,Atestado médico,Acidente de trabalho,2024-05-16 10:30:00,2024-05-19 04:30:00,True
+328,1136,Atraso,Trânsito,2024-11-12 08:15:00,2024-11-12 09:15:00,False
+329,1136,Atraso,Trânsito,2024-06-28 07:00:00,2024-06-28 08:00:00,False
+330,1021,Atraso,Trânsito,2018-06-20 10:30:00,2018-06-20 11:30:00,False
+331,1021,Atestado médico,Acidente de trabalho,2019-08-15 07:15:00,2019-08-17 05:15:00,True
+332,1021,Falta injustificada,Problema pessoal,2019-08-27 07:30:00,2019-08-27 15:30:00,False
+333,1021,Falta injustificada,Problema pessoal,2018-06-03 09:00:00,2018-06-04 07:00:00,False
+334,1021,Atraso,Problema pessoal,2019-05-19 09:00:00,2019-05-19 11:00:00,False
+335,798,Atestado médico,Consulta médica,2023-08-20 10:00:00,2023-08-21 05:00:00,True
+336,798,Saída antecipada,Mal-estar,2020-09-24 07:15:00,2020-09-24 08:15:00,False
+337,798,Saída antecipada,Mal-estar,2023-05-21 08:45:00,2023-05-21 10:45:00,False
+338,798,Atestado médico,Doença,2023-05-27 09:30:00,2023-05-28 07:30:00,True
+339,47,Falta injustificada,Problema pessoal,2021-05-19 09:00:00,2021-05-20 04:00:00,False
+340,47,Atestado médico,Acidente de trabalho,2017-05-27 09:30:00,2017-05-28 22:30:00,True
+341,47,Saída antecipada,Consulta médica,2023-12-19 09:45:00,2023-12-19 10:45:00,False
+342,47,Saída antecipada,Problema familiar,2024-11-07 08:00:00,2024-11-07 10:00:00,False
+343,434,Falta injustificada,Motivo não informado,2021-10-16 10:15:00,2021-10-16 22:15:00,False
+344,434,Atraso,Trânsito,2021-06-01 10:15:00,2021-06-01 13:15:00,False
+345,636,Atestado médico,Cirurgia,2022-06-12 09:15:00,2022-06-13 15:15:00,True
+346,636,Saída antecipada,Consulta médica,2022-07-31 08:00:00,2022-07-31 10:00:00,False
+347,636,Falta injustificada,Motivo não informado,2023-04-12 09:30:00,2023-04-13 01:30:00,False
+348,194,Atestado médico,Doença,2024-02-17 06:45:00,2024-02-17 18:45:00,True
+349,194,Atraso,Trânsito,2024-12-11 09:00:00,2024-12-11 12:00:00,False
+350,194,Atestado médico,Consulta médica,2023-11-20 06:00:00,2023-11-22 10:00:00,True
+351,194,Atraso,Trânsito,2024-04-02 06:00:00,2024-04-02 08:00:00,False
+352,194,Atestado médico,Cirurgia,2024-11-12 10:45:00,2024-11-13 11:45:00,True
+353,418,Atraso,Trânsito,2021-06-29 09:45:00,2021-06-29 11:45:00,False
+354,418,Falta injustificada,Transporte,2022-10-10 08:00:00,2022-10-11 07:00:00,False
+355,418,Atestado médico,Consulta médica,2020-06-14 07:15:00,2020-06-15 09:15:00,True
+356,418,Atestado médico,Doença,2023-12-01 06:45:00,2023-12-03 02:45:00,True
+357,418,Atraso,Trânsito,2021-02-23 07:30:00,2021-02-23 08:30:00,False
+358,22,Atestado médico,Cirurgia,2024-12-26 10:30:00,2024-12-27 10:30:00,True
+359,22,Atestado médico,Acidente de trabalho,2023-12-08 10:00:00,2023-12-10 19:00:00,True
+360,22,Atraso,Trânsito,2024-01-15 06:15:00,2024-01-15 09:15:00,False
+361,840,Atraso,Trânsito,2021-11-27 09:30:00,2021-11-27 10:30:00,False
+362,1135,Atestado médico,Acidente de trabalho,2023-08-17 10:45:00,2023-08-20 03:45:00,True
+363,1135,Saída antecipada,Problema familiar,2024-11-03 08:45:00,2024-11-03 09:45:00,False
+364,1135,Atraso,Problema pessoal,2024-07-16 08:30:00,2024-07-16 09:30:00,False
+365,1135,Atestado médico,Cirurgia,2024-08-21 09:00:00,2024-08-23 12:00:00,True
+366,1135,Atraso,Transporte público,2023-04-11 08:45:00,2023-04-11 11:45:00,False
+367,3,Saída antecipada,Consulta médica,2020-07-25 07:45:00,2020-07-25 08:45:00,False
+368,1169,Atestado médico,Acidente de trabalho,2023-11-07 08:30:00,2023-11-10 01:30:00,True
+369,597,Atestado médico,Doença,2024-11-05 10:15:00,2024-11-07 20:15:00,True
+370,597,Atraso,Problema pessoal,2017-04-23 07:15:00,2017-04-23 08:15:00,False
+371,597,Falta injustificada,Transporte,2019-02-03 10:15:00,2019-02-04 10:15:00,False
+372,597,Atestado médico,Acidente de trabalho,2021-03-04 07:15:00,2021-03-06 14:15:00,True
+373,1131,Falta injustificada,Motivo não informado,2024-10-11 10:15:00,2024-10-11 22:15:00,False
+374,1131,Atestado médico,Cirurgia,2023-07-26 08:00:00,2023-07-28 19:00:00,True
+375,268,Atestado médico,Cirurgia,2023-04-12 09:30:00,2023-04-13 10:30:00,True
+376,268,Atraso,Transporte público,2020-08-10 06:30:00,2020-08-10 09:30:00,False
+377,268,Atestado médico,Acidente de trabalho,2021-10-11 10:00:00,2021-10-12 01:00:00,True
+378,114,Falta injustificada,Problema pessoal,2024-01-10 07:45:00,2024-01-10 20:45:00,False
+379,114,Atraso,Transporte público,2024-02-13 07:30:00,2024-02-13 08:30:00,False
+380,114,Atestado médico,Acidente de trabalho,2023-12-20 09:00:00,2023-12-21 12:00:00,True
+381,114,Atestado médico,Consulta médica,2024-05-07 08:00:00,2024-05-08 07:00:00,True
+382,40,Atestado médico,Doença,2024-06-22 10:45:00,2024-06-23 23:45:00,True
+383,40,Atraso,Transporte público,2017-03-22 10:45:00,2017-03-22 11:45:00,False
+384,40,Falta injustificada,Transporte,2019-08-26 08:00:00,2019-08-27 04:00:00,False
+385,40,Atraso,Transporte público,2017-02-01 09:45:00,2017-02-01 12:45:00,False
+386,40,Falta injustificada,Transporte,2023-07-30 09:30:00,2023-07-31 00:30:00,False
+387,698,Falta injustificada,Transporte,2023-09-07 10:30:00,2023-09-08 01:30:00,False
+388,698,Atraso,Problema pessoal,2023-01-27 09:45:00,2023-01-27 10:45:00,False
+389,698,Atraso,Transporte público,2024-05-11 08:30:00,2024-05-11 11:30:00,False
+390,698,Atestado médico,Cirurgia,2024-01-15 08:30:00,2024-01-16 02:30:00,True
+391,698,Falta injustificada,Transporte,2024-10-26 09:15:00,2024-10-27 08:15:00,False
+392,550,Atestado médico,Acidente de trabalho,2023-09-19 09:45:00,2023-09-21 17:45:00,True
+393,550,Falta injustificada,Motivo não informado,2023-09-13 10:00:00,2023-09-13 21:00:00,False
+394,1288,Atestado médico,Cirurgia,2024-10-21 06:30:00,2024-10-23 22:30:00,True
+395,1288,Atraso,Problema pessoal,2024-11-23 06:45:00,2024-11-23 09:45:00,False
+396,407,Atraso,Trânsito,2023-10-20 10:15:00,2023-10-20 11:15:00,False
+397,407,Atraso,Transporte público,2023-06-22 08:45:00,2023-06-22 09:45:00,False
+398,407,Atraso,Transporte público,2024-03-14 08:30:00,2024-03-14 09:30:00,False
+399,407,Atestado médico,Doença,2024-02-08 09:30:00,2024-02-09 13:30:00,True
+400,358,Atestado médico,Acidente de trabalho,2022-11-13 08:15:00,2022-11-16 07:15:00,True
+401,358,Atraso,Transporte público,2022-04-24 10:15:00,2022-04-24 12:15:00,False
+402,232,Falta injustificada,Transporte,2020-05-07 09:30:00,2020-05-08 08:30:00,False
+403,232,Atraso,Transporte público,2021-08-08 08:45:00,2021-08-08 10:45:00,False
+404,232,Atestado médico,Cirurgia,2023-05-22 07:15:00,2023-05-24 08:15:00,True
+405,245,Falta injustificada,Transporte,2024-05-01 10:30:00,2024-05-01 23:30:00,False
+406,727,Atraso,Trânsito,2020-08-05 06:00:00,2020-08-05 09:00:00,False
+407,727,Atestado médico,Cirurgia,2024-04-05 08:15:00,2024-04-07 11:15:00,True
+408,727,Atestado médico,Cirurgia,2020-03-24 09:00:00,2020-03-26 06:00:00,True
+409,727,Atraso,Trânsito,2021-04-19 07:45:00,2021-04-19 08:45:00,False
+410,801,Atestado médico,Acidente de trabalho,2020-02-14 09:15:00,2020-02-15 21:15:00,True
+411,801,Atestado médico,Consulta médica,2022-06-11 07:15:00,2022-06-11 16:15:00,True
+412,1391,Atestado médico,Doença,2024-11-14 09:45:00,2024-11-16 22:45:00,True
+413,1391,Atestado médico,Consulta médica,2024-04-24 07:45:00,2024-04-26 16:45:00,True
+414,1391,Atraso,Problema pessoal,2024-03-05 08:45:00,2024-03-05 10:45:00,False
+415,1175,Saída antecipada,Consulta médica,2024-12-17 10:30:00,2024-12-17 11:30:00,False
+416,1175,Saída antecipada,Consulta médica,2024-12-17 07:15:00,2024-12-17 08:15:00,False
+417,1175,Saída antecipada,Mal-estar,2024-12-29 09:30:00,2024-12-29 10:30:00,False
+418,836,Atestado médico,Acidente de trabalho,2024-09-27 10:15:00,2024-09-30 05:15:00,True
+419,836,Atestado médico,Doença,2023-09-15 10:45:00,2023-09-18 09:45:00,True
+420,836,Atestado médico,Doença,2022-01-31 06:45:00,2022-01-31 21:45:00,True
+421,836,Atraso,Transporte público,2021-12-14 06:30:00,2021-12-14 07:30:00,False
+422,836,Saída antecipada,Problema familiar,2024-04-26 08:00:00,2024-04-26 12:00:00,False
+423,623,Atraso,Trânsito,2021-04-23 07:45:00,2021-04-23 09:45:00,False
+424,623,Atestado médico,Acidente de trabalho,2020-07-27 07:45:00,2020-07-28 09:45:00,True
+425,623,Atraso,Problema pessoal,2023-06-12 08:00:00,2023-06-12 11:00:00,False
+426,623,Falta injustificada,Problema pessoal,2023-06-15 06:00:00,2023-06-15 16:00:00,False
+427,1165,Atestado médico,Consulta médica,2024-06-03 07:15:00,2024-06-04 14:15:00,True
+428,1165,Falta injustificada,Problema pessoal,2024-04-26 08:00:00,2024-04-26 19:00:00,False
+429,1165,Saída antecipada,Mal-estar,2024-09-10 09:45:00,2024-09-10 13:45:00,False
+430,1165,Falta injustificada,Problema pessoal,2024-05-28 06:30:00,2024-05-29 01:30:00,False
+431,1165,Falta injustificada,Problema pessoal,2024-07-03 09:00:00,2024-07-03 22:00:00,False
+432,614,Atestado médico,Consulta médica,2021-07-15 06:30:00,2021-07-17 23:30:00,True
+433,614,Atraso,Problema pessoal,2020-06-27 06:00:00,2020-06-27 09:00:00,False
+434,614,Falta injustificada,Problema pessoal,2018-09-02 07:00:00,2018-09-03 07:00:00,False
+435,870,Falta injustificada,Problema pessoal,2023-04-08 06:30:00,2023-04-08 16:30:00,False
+436,1098,Falta injustificada,Transporte,2024-12-24 07:15:00,2024-12-25 02:15:00,False
+437,1098,Falta injustificada,Transporte,2024-12-13 10:30:00,2024-12-13 23:30:00,False
+438,32,Atraso,Trânsito,2022-07-22 07:45:00,2022-07-22 08:45:00,False
+439,32,Atraso,Problema pessoal,2018-03-19 08:30:00,2018-03-19 09:30:00,False
+440,32,Atestado médico,Consulta médica,2023-06-26 10:15:00,2023-06-27 06:15:00,True
+441,32,Atestado médico,Consulta médica,2023-09-28 08:45:00,2023-09-30 17:45:00,True
+442,842,Saída antecipada,Mal-estar,2024-08-17 06:30:00,2024-08-17 08:30:00,False
+443,842,Atestado médico,Consulta médica,2023-11-30 07:45:00,2023-11-30 20:45:00,True
+444,842,Atestado médico,Cirurgia,2019-07-08 10:00:00,2019-07-10 11:00:00,True
+445,842,Saída antecipada,Mal-estar,2024-11-09 10:45:00,2024-11-09 12:45:00,False
+446,720,Atestado médico,Cirurgia,2024-07-06 07:30:00,2024-07-08 21:30:00,True
+447,720,Atestado médico,Cirurgia,2022-08-09 09:00:00,2022-08-12 07:00:00,True
+448,720,Falta injustificada,Transporte,2023-09-24 10:45:00,2023-09-25 03:45:00,False
+449,1348,Saída antecipada,Problema familiar,2024-11-07 06:00:00,2024-11-07 08:00:00,False
+450,1348,Saída antecipada,Problema familiar,2024-05-03 10:15:00,2024-05-03 13:15:00,False
+451,1348,Atraso,Problema pessoal,2022-10-08 06:30:00,2022-10-08 08:30:00,False
+452,1348,Falta injustificada,Transporte,2022-11-02 09:15:00,2022-11-03 09:15:00,False
+453,1160,Atraso,Trânsito,2023-04-01 06:45:00,2023-04-01 07:45:00,False
+454,1160,Atraso,Problema pessoal,2023-11-03 06:15:00,2023-11-03 08:15:00,False
+455,1160,Atestado médico,Doença,2022-04-19 09:15:00,2022-04-20 07:15:00,True
+456,275,Falta injustificada,Motivo não informado,2022-03-23 07:45:00,2022-03-23 22:45:00,False
+457,275,Atestado médico,Cirurgia,2019-01-07 07:15:00,2019-01-08 22:15:00,True
+458,275,Atraso,Transporte público,2023-04-04 10:30:00,2023-04-04 11:30:00,False
+459,651,Atestado médico,Doença,2023-11-22 09:45:00,2023-11-24 04:45:00,True
+460,651,Atraso,Trânsito,2024-09-13 08:00:00,2024-09-13 11:00:00,False
+461,651,Atraso,Trânsito,2024-04-06 07:15:00,2024-04-06 08:15:00,False
+462,1314,Falta injustificada,Problema pessoal,2024-03-30 07:30:00,2024-03-30 20:30:00,False
+463,360,Saída antecipada,Mal-estar,2024-09-17 08:30:00,2024-09-17 11:30:00,False
+464,360,Atraso,Transporte público,2024-04-22 06:45:00,2024-04-22 07:45:00,False
+465,360,Saída antecipada,Mal-estar,2024-11-07 07:15:00,2024-11-07 08:15:00,False
+466,976,Atestado médico,Doença,2022-05-30 06:45:00,2022-05-31 13:45:00,True
+467,976,Falta injustificada,Transporte,2021-07-04 07:45:00,2021-07-05 02:45:00,False
+468,976,Atestado médico,Consulta médica,2023-08-10 10:00:00,2023-08-13 10:00:00,True
+469,976,Atraso,Trânsito,2022-04-22 08:00:00,2022-04-22 11:00:00,False
+470,533,Saída antecipada,Problema familiar,2024-07-07 08:15:00,2024-07-07 11:15:00,False
+471,1276,Atestado médico,Doença,2024-11-12 09:15:00,2024-11-14 06:15:00,True
+472,1276,Atestado médico,Consulta médica,2024-09-20 07:30:00,2024-09-22 23:30:00,True
+473,1276,Falta injustificada,Problema pessoal,2024-08-21 07:30:00,2024-08-21 20:30:00,False
+474,1276,Falta injustificada,Problema pessoal,2024-08-18 06:00:00,2024-08-19 03:00:00,False
+475,855,Atestado médico,Consulta médica,2024-11-20 08:30:00,2024-11-20 20:30:00,True
+476,855,Falta injustificada,Motivo não informado,2024-08-31 07:00:00,2024-09-01 03:00:00,False
+477,855,Falta injustificada,Motivo não informado,2023-01-01 10:00:00,2023-01-02 01:00:00,False
+478,855,Atraso,Trânsito,2023-12-28 10:00:00,2023-12-28 11:00:00,False
+479,855,Atraso,Transporte público,2024-01-13 09:30:00,2024-01-13 12:30:00,False
+480,1191,Atestado médico,Consulta médica,2024-07-28 09:30:00,2024-07-30 13:30:00,True
+481,1191,Saída antecipada,Mal-estar,2024-04-02 09:15:00,2024-04-02 13:15:00,False
+482,1191,Atestado médico,Acidente de trabalho,2023-12-06 07:30:00,2023-12-07 13:30:00,True
+483,1191,Saída antecipada,Problema familiar,2023-12-23 07:30:00,2023-12-23 08:30:00,False
+484,1191,Atestado médico,Acidente de trabalho,2023-10-26 06:45:00,2023-10-28 18:45:00,True
+485,76,Atraso,Transporte público,2021-09-26 08:15:00,2021-09-26 10:15:00,False
+486,76,Atestado médico,Cirurgia,2023-08-14 09:45:00,2023-08-16 18:45:00,True
+487,76,Atestado médico,Acidente de trabalho,2022-11-11 09:15:00,2022-11-12 19:15:00,True
+488,76,Atestado médico,Consulta médica,2024-03-22 07:30:00,2024-03-25 02:30:00,True
+489,76,Atestado médico,Cirurgia,2023-02-19 08:15:00,2023-02-21 18:15:00,True
+490,590,Atestado médico,Cirurgia,2024-03-20 10:45:00,2024-03-21 00:45:00,True
+491,590,Falta injustificada,Problema pessoal,2024-12-02 07:45:00,2024-12-03 07:45:00,False
+492,1350,Falta injustificada,Problema pessoal,2022-09-28 07:45:00,2022-09-28 20:45:00,False
+493,1350,Atestado médico,Consulta médica,2024-06-21 09:15:00,2024-06-22 12:15:00,True
+494,1350,Atestado médico,Cirurgia,2023-05-13 07:45:00,2023-05-15 07:45:00,True
+495,1350,Atraso,Problema pessoal,2024-02-29 06:00:00,2024-02-29 07:00:00,False
+496,860,Falta injustificada,Motivo não informado,2024-02-03 06:30:00,2024-02-04 01:30:00,False
+497,498,Atraso,Trânsito,2022-07-02 06:30:00,2022-07-02 09:30:00,False
+498,498,Saída antecipada,Mal-estar,2023-04-13 09:30:00,2023-04-13 11:30:00,False
+499,221,Atestado médico,Consulta médica,2022-09-05 07:45:00,2022-09-06 06:45:00,True
+500,221,Atestado médico,Cirurgia,2022-09-18 10:45:00,2022-09-20 05:45:00,True
+501,221,Atraso,Trânsito,2022-06-18 07:45:00,2022-06-18 08:45:00,False
+502,470,Falta injustificada,Problema pessoal,2022-08-29 09:45:00,2022-08-29 22:45:00,False
+503,898,Atestado médico,Acidente de trabalho,2020-11-30 10:15:00,2020-12-03 03:15:00,True
+504,264,Saída antecipada,Mal-estar,2023-01-04 08:30:00,2023-01-04 09:30:00,False
+505,661,Falta injustificada,Motivo não informado,2022-05-13 08:45:00,2022-05-13 20:45:00,False
+506,661,Falta injustificada,Transporte,2017-07-29 08:30:00,2017-07-29 18:30:00,False
+507,661,Atestado médico,Cirurgia,2015-07-18 10:45:00,2015-07-19 15:45:00,True
+508,1073,Atraso,Trânsito,2024-08-16 08:00:00,2024-08-16 10:00:00,False
+509,1073,Atestado médico,Consulta médica,2023-05-02 07:30:00,2023-05-04 00:30:00,True
+510,1073,Atestado médico,Cirurgia,2024-02-18 06:30:00,2024-02-21 00:30:00,True
+511,428,Atestado médico,Doença,2021-12-06 10:00:00,2021-12-06 20:00:00,True
+512,1361,Atestado médico,Cirurgia,2023-09-08 09:00:00,2023-09-10 03:00:00,True
+513,1361,Atraso,Transporte público,2023-08-25 10:45:00,2023-08-25 12:45:00,False
+514,1361,Atraso,Trânsito,2023-08-04 08:15:00,2023-08-04 10:15:00,False
+515,832,Atestado médico,Cirurgia,2024-01-15 06:30:00,2024-01-16 04:30:00,True
+516,832,Falta injustificada,Motivo não informado,2017-09-15 07:00:00,2017-09-15 20:00:00,False
+517,832,Atestado médico,Consulta médica,2022-12-02 07:00:00,2022-12-03 00:00:00,True
+518,792,Atraso,Problema pessoal,2022-07-25 10:00:00,2022-07-25 11:00:00,False
+519,930,Atraso,Transporte público,2023-02-10 08:00:00,2023-02-10 11:00:00,False
+520,930,Falta injustificada,Transporte,2017-08-04 07:00:00,2017-08-04 20:00:00,False
+521,930,Falta injustificada,Motivo não informado,2016-01-29 09:15:00,2016-01-29 23:15:00,False
+522,930,Falta injustificada,Motivo não informado,2020-05-16 08:15:00,2020-05-17 07:15:00,False
+523,930,Atraso,Problema pessoal,2021-08-03 10:15:00,2021-08-03 12:15:00,False
+524,992,Atraso,Problema pessoal,2024-11-11 06:45:00,2024-11-11 07:45:00,False
+525,992,Atestado médico,Doença,2022-12-07 07:30:00,2022-12-08 09:30:00,True
+526,992,Atraso,Problema pessoal,2022-12-20 06:00:00,2022-12-20 07:00:00,False
+527,1332,Atraso,Trânsito,2023-10-11 09:30:00,2023-10-11 12:30:00,False
+528,1332,Atestado médico,Acidente de trabalho,2023-12-07 09:30:00,2023-12-09 13:30:00,True
+529,739,Atestado médico,Acidente de trabalho,2023-07-26 07:00:00,2023-07-26 22:00:00,True
+530,739,Falta injustificada,Problema pessoal,2022-04-29 10:45:00,2022-04-29 20:45:00,False
+531,463,Falta injustificada,Transporte,2023-05-18 06:30:00,2023-05-19 01:30:00,False
+532,463,Atraso,Problema pessoal,2023-06-02 06:30:00,2023-06-02 09:30:00,False
+533,463,Atraso,Transporte público,2019-10-30 09:30:00,2019-10-30 11:30:00,False
+534,463,Atestado médico,Cirurgia,2019-04-30 10:15:00,2019-05-01 23:15:00,True
+535,104,Falta injustificada,Transporte,2021-09-27 09:45:00,2021-09-28 07:45:00,False
+536,104,Atestado médico,Cirurgia,2022-12-25 09:45:00,2022-12-26 12:45:00,True
+537,104,Falta injustificada,Problema pessoal,2022-06-27 06:15:00,2022-06-28 00:15:00,False
+538,104,Atestado médico,Consulta médica,2022-04-06 08:00:00,2022-04-08 23:00:00,True
+539,104,Atraso,Problema pessoal,2019-09-20 07:15:00,2019-09-20 08:15:00,False
+540,696,Falta injustificada,Problema pessoal,2024-05-16 08:30:00,2024-05-16 22:30:00,False
+541,628,Atestado médico,Consulta médica,2023-07-11 10:30:00,2023-07-12 23:30:00,True
+542,1237,Atestado médico,Cirurgia,2024-08-28 09:15:00,2024-08-31 07:15:00,True
+543,1237,Saída antecipada,Consulta médica,2024-07-18 06:00:00,2024-07-18 09:00:00,False
+544,420,Atraso,Trânsito,2021-02-11 10:45:00,2021-02-11 11:45:00,False
+545,420,Atestado médico,Doença,2021-12-06 07:30:00,2021-12-08 06:30:00,True
+546,420,Atraso,Transporte público,2019-11-05 10:15:00,2019-11-05 13:15:00,False
+547,420,Atestado médico,Acidente de trabalho,2019-11-30 08:45:00,2019-12-01 00:45:00,True
+548,1199,Atestado médico,Cirurgia,2023-09-29 07:30:00,2023-09-30 20:30:00,True
+549,733,Atraso,Transporte público,2024-03-24 10:30:00,2024-03-24 13:30:00,False
+550,733,Atraso,Problema pessoal,2023-12-27 07:30:00,2023-12-27 10:30:00,False
+551,733,Atestado médico,Consulta médica,2024-02-08 07:45:00,2024-02-11 03:45:00,True
+552,154,Atestado médico,Doença,2023-12-09 07:30:00,2023-12-10 01:30:00,True
+553,523,Atestado médico,Acidente de trabalho,2020-09-23 09:45:00,2020-09-24 17:45:00,True
+554,523,Atraso,Transporte público,2024-05-05 07:30:00,2024-05-05 08:30:00,False
+555,523,Atestado médico,Consulta médica,2023-11-26 06:30:00,2023-11-28 11:30:00,True
+556,523,Atraso,Transporte público,2023-07-03 07:30:00,2023-07-03 09:30:00,False
+557,523,Atestado médico,Acidente de trabalho,2023-09-29 10:15:00,2023-09-30 18:15:00,True
+558,947,Atraso,Transporte público,2024-10-20 07:30:00,2024-10-20 08:30:00,False
+559,947,Atraso,Transporte público,2024-10-14 08:30:00,2024-10-14 09:30:00,False
+560,947,Falta injustificada,Motivo não informado,2024-10-16 09:00:00,2024-10-17 04:00:00,False
+561,947,Atestado médico,Consulta médica,2024-12-09 09:15:00,2024-12-12 01:15:00,True
+562,947,Atraso,Trânsito,2024-11-17 09:30:00,2024-11-17 10:30:00,False
+563,548,Atestado médico,Consulta médica,2024-02-01 07:30:00,2024-02-01 17:30:00,True
+564,548,Falta injustificada,Problema pessoal,2023-12-28 09:30:00,2023-12-28 21:30:00,False
+565,548,Atestado médico,Cirurgia,2023-12-26 06:45:00,2023-12-28 07:45:00,True
+566,548,Atestado médico,Acidente de trabalho,2024-02-28 06:30:00,2024-03-01 07:30:00,True
+567,548,Atestado médico,Doença,2024-12-01 10:00:00,2024-12-02 10:00:00,True
+568,682,Falta injustificada,Motivo não informado,2021-12-07 07:00:00,2021-12-08 07:00:00,False
+569,682,Falta injustificada,Transporte,2022-06-20 06:30:00,2022-06-21 01:30:00,False
+570,682,Atestado médico,Cirurgia,2023-01-28 06:45:00,2023-01-30 17:45:00,True
+571,682,Atestado médico,Cirurgia,2024-09-30 09:15:00,2024-10-01 04:15:00,True
+572,1227,Atestado médico,Doença,2024-12-12 08:15:00,2024-12-13 22:15:00,True
+573,1227,Falta injustificada,Transporte,2024-10-20 06:00:00,2024-10-20 21:00:00,False
+574,944,Falta injustificada,Motivo não informado,2019-06-08 07:15:00,2019-06-09 07:15:00,False
+575,944,Atestado médico,Cirurgia,2023-12-10 09:00:00,2023-12-12 06:00:00,True
+576,944,Atestado médico,Cirurgia,2022-12-29 06:00:00,2022-12-30 15:00:00,True
+577,944,Atestado médico,Consulta médica,2019-05-27 10:45:00,2019-05-27 18:45:00,True
+578,1330,Atraso,Problema pessoal,2023-11-21 10:15:00,2023-11-21 12:15:00,False
+579,1330,Atestado médico,Doença,2024-08-13 10:30:00,2024-08-15 04:30:00,True
+580,1330,Atestado médico,Cirurgia,2023-04-22 07:30:00,2023-04-24 09:30:00,True
+581,424,Atestado médico,Acidente de trabalho,2023-02-28 06:30:00,2023-03-02 23:30:00,True
+582,424,Falta injustificada,Transporte,2024-06-30 09:15:00,2024-06-30 22:15:00,False
+583,353,Falta injustificada,Motivo não informado,2023-06-20 07:15:00,2023-06-21 00:15:00,False
+584,138,Atraso,Transporte público,2024-11-21 09:00:00,2024-11-21 12:00:00,False
+585,138,Atraso,Problema pessoal,2024-11-07 07:00:00,2024-11-07 09:00:00,False
+586,1161,Atestado médico,Consulta médica,2024-08-06 07:45:00,2024-08-08 16:45:00,True
+587,9,Atestado médico,Cirurgia,2024-05-08 07:45:00,2024-05-11 04:45:00,True
+588,9,Atestado médico,Acidente de trabalho,2024-11-22 07:00:00,2024-11-23 04:00:00,True
+589,9,Atraso,Trânsito,2024-05-26 06:00:00,2024-05-26 08:00:00,False
+590,604,Atestado médico,Cirurgia,2024-07-16 07:00:00,2024-07-16 21:00:00,True
+591,1112,Atestado médico,Consulta médica,2023-09-09 08:00:00,2023-09-11 03:00:00,True
+592,1112,Atestado médico,Doença,2023-05-03 06:00:00,2023-05-05 04:00:00,True
+593,1112,Falta injustificada,Problema pessoal,2024-12-27 07:00:00,2024-12-27 15:00:00,False
+594,817,Falta injustificada,Motivo não informado,2022-04-05 07:45:00,2022-04-05 23:45:00,False
+595,817,Atestado médico,Cirurgia,2022-02-17 07:15:00,2022-02-17 23:15:00,True
+596,817,Atestado médico,Cirurgia,2021-12-11 06:45:00,2021-12-13 21:45:00,True
+597,817,Atraso,Transporte público,2022-10-04 06:00:00,2022-10-04 09:00:00,False
+598,185,Saída antecipada,Problema familiar,2023-01-17 08:45:00,2023-01-17 10:45:00,False
+599,560,Falta injustificada,Problema pessoal,2024-07-10 07:45:00,2024-07-10 15:45:00,False
+600,560,Saída antecipada,Consulta médica,2024-10-14 09:45:00,2024-10-14 11:45:00,False
+601,560,Atraso,Problema pessoal,2024-06-04 08:30:00,2024-06-04 09:30:00,False
+602,813,Atestado médico,Cirurgia,2022-02-23 07:30:00,2022-02-25 14:30:00,True
+603,813,Atraso,Problema pessoal,2017-09-03 08:30:00,2017-09-03 10:30:00,False
+604,813,Falta injustificada,Problema pessoal,2020-03-19 09:30:00,2020-03-20 02:30:00,False
+605,813,Falta injustificada,Transporte,2024-06-20 09:45:00,2024-06-21 04:45:00,False
+606,813,Saída antecipada,Consulta médica,2022-10-17 08:15:00,2022-10-17 11:15:00,False
+607,189,Atraso,Transporte público,2023-10-08 10:15:00,2023-10-08 11:15:00,False
+608,189,Atestado médico,Consulta médica,2022-11-25 08:15:00,2022-11-26 09:15:00,True
+609,189,Saída antecipada,Consulta médica,2024-03-01 09:00:00,2024-03-01 13:00:00,False
+610,631,Saída antecipada,Mal-estar,2024-10-28 10:00:00,2024-10-28 11:00:00,False
+611,1158,Saída antecipada,Mal-estar,2024-10-01 07:30:00,2024-10-01 11:30:00,False
+612,1158,Falta injustificada,Transporte,2024-12-26 08:45:00,2024-12-27 08:45:00,False
+613,1158,Atraso,Transporte público,2024-10-08 10:30:00,2024-10-08 13:30:00,False
+614,354,Atraso,Trânsito,2022-09-05 09:15:00,2022-09-05 12:15:00,False
+615,354,Atraso,Trânsito,2021-06-01 10:00:00,2021-06-01 12:00:00,False
+616,354,Falta injustificada,Motivo não informado,2023-02-17 07:45:00,2023-02-18 00:45:00,False
+617,354,Atraso,Problema pessoal,2024-12-28 06:15:00,2024-12-28 07:15:00,False
+618,744,Falta injustificada,Motivo não informado,2017-12-30 07:00:00,2017-12-30 17:00:00,False
+619,672,Atestado médico,Doença,2023-09-18 08:45:00,2023-09-18 17:45:00,True
+620,672,Atraso,Transporte público,2022-10-30 09:30:00,2022-10-30 10:30:00,False
+621,672,Atestado médico,Cirurgia,2019-06-14 09:00:00,2019-06-17 08:00:00,True
+622,1278,Atestado médico,Acidente de trabalho,2024-10-25 09:45:00,2024-10-26 05:45:00,True
+623,1278,Atestado médico,Acidente de trabalho,2024-10-09 09:00:00,2024-10-11 17:00:00,True
+624,1278,Falta injustificada,Problema pessoal,2024-12-24 06:45:00,2024-12-24 22:45:00,False
+625,204,Falta injustificada,Motivo não informado,2024-10-28 09:45:00,2024-10-29 03:45:00,False
+626,204,Atestado médico,Cirurgia,2024-10-20 08:30:00,2024-10-23 01:30:00,True
+627,204,Atestado médico,Cirurgia,2024-10-28 06:15:00,2024-10-28 17:15:00,True
+628,204,Saída antecipada,Problema familiar,2024-10-24 10:15:00,2024-10-24 14:15:00,False
+629,204,Atestado médico,Cirurgia,2024-12-23 06:30:00,2024-12-24 05:30:00,True
+630,369,Atestado médico,Cirurgia,2022-09-04 07:00:00,2022-09-06 04:00:00,True
+631,369,Atraso,Transporte público,2020-08-13 07:00:00,2020-08-13 08:00:00,False
+632,369,Atestado médico,Consulta médica,2019-06-14 09:15:00,2019-06-16 17:15:00,True
+633,369,Falta injustificada,Motivo não informado,2021-11-22 08:45:00,2021-11-22 23:45:00,False
+634,369,Atraso,Problema pessoal,2020-09-08 06:15:00,2020-09-08 07:15:00,False
+635,588,Atraso,Problema pessoal,2022-02-28 09:45:00,2022-02-28 11:45:00,False
+636,588,Atraso,Transporte público,2022-02-22 10:30:00,2022-02-22 13:30:00,False
+637,1178,Falta injustificada,Problema pessoal,2022-07-23 08:45:00,2022-07-24 05:45:00,False
+638,1178,Falta injustificada,Motivo não informado,2023-03-15 08:45:00,2023-03-16 04:45:00,False
+639,1178,Atestado médico,Consulta médica,2024-12-01 07:00:00,2024-12-01 18:00:00,True
+640,1178,Falta injustificada,Transporte,2022-12-27 07:45:00,2022-12-28 02:45:00,False
+641,1178,Atestado médico,Cirurgia,2022-08-26 07:45:00,2022-08-27 05:45:00,True
+642,80,Falta injustificada,Motivo não informado,2020-04-25 08:15:00,2020-04-26 04:15:00,False
+643,80,Falta injustificada,Motivo não informado,2024-05-20 06:00:00,2024-05-21 06:00:00,False
+644,80,Atraso,Problema pessoal,2024-08-12 06:30:00,2024-08-12 07:30:00,False
+645,80,Atestado médico,Consulta médica,2024-01-19 07:15:00,2024-01-22 03:15:00,True
+646,80,Atestado médico,Consulta médica,2019-10-10 07:45:00,2019-10-11 00:45:00,True
+647,952,Atraso,Problema pessoal,2023-02-26 06:45:00,2023-02-26 09:45:00,False
+648,952,Saída antecipada,Consulta médica,2024-05-02 07:15:00,2024-05-02 11:15:00,False
+649,1378,Saída antecipada,Problema familiar,2024-11-21 06:45:00,2024-11-21 07:45:00,False
+650,1378,Atraso,Transporte público,2024-08-16 07:30:00,2024-08-16 09:30:00,False
+651,1378,Atestado médico,Consulta médica,2024-09-10 09:45:00,2024-09-11 13:45:00,True
+652,17,Atestado médico,Acidente de trabalho,2024-04-25 06:45:00,2024-04-25 17:45:00,True
+653,17,Atestado médico,Doença,2024-08-09 07:00:00,2024-08-11 14:00:00,True
+654,547,Atestado médico,Cirurgia,2024-06-19 08:30:00,2024-06-21 09:30:00,True
+655,547,Saída antecipada,Problema familiar,2023-09-09 09:45:00,2023-09-09 11:45:00,False
+656,547,Atestado médico,Doença,2024-09-12 09:30:00,2024-09-13 01:30:00,True
+657,46,Atraso,Transporte público,2020-01-19 10:15:00,2020-01-19 12:15:00,False
+658,46,Saída antecipada,Problema familiar,2019-06-30 10:15:00,2019-06-30 13:15:00,False
+659,46,Saída antecipada,Consulta médica,2020-07-26 10:45:00,2020-07-26 13:45:00,False
+660,265,Atestado médico,Consulta médica,2024-10-30 07:30:00,2024-10-31 15:30:00,True
+661,265,Atraso,Transporte público,2024-06-08 10:30:00,2024-06-08 11:30:00,False
+662,265,Atraso,Problema pessoal,2024-04-23 07:00:00,2024-04-23 10:00:00,False
+663,346,Atraso,Trânsito,2022-04-22 08:15:00,2022-04-22 11:15:00,False
+664,346,Atraso,Transporte público,2018-05-10 09:45:00,2018-05-10 12:45:00,False
+665,346,Atestado médico,Cirurgia,2021-08-17 08:15:00,2021-08-19 00:15:00,True
+666,982,Falta injustificada,Motivo não informado,2019-07-11 10:45:00,2019-07-11 18:45:00,False
+667,982,Falta injustificada,Problema pessoal,2020-11-07 09:30:00,2020-11-08 09:30:00,False
+668,982,Atestado médico,Consulta médica,2018-04-13 06:45:00,2018-04-16 04:45:00,True
+669,982,Atestado médico,Cirurgia,2020-03-15 09:30:00,2020-03-16 08:30:00,True
+670,982,Falta injustificada,Motivo não informado,2019-05-10 06:00:00,2019-05-10 16:00:00,False
+671,711,Falta injustificada,Transporte,2019-04-01 07:00:00,2019-04-02 04:00:00,False
+672,711,Atestado médico,Doença,2016-05-07 06:30:00,2016-05-09 01:30:00,True
+673,711,Atestado médico,Consulta médica,2018-10-28 07:30:00,2018-10-30 12:30:00,True
+674,155,Falta injustificada,Transporte,2022-11-07 08:15:00,2022-11-07 21:15:00,False
+675,155,Atraso,Transporte público,2018-07-31 10:00:00,2018-07-31 11:00:00,False
+676,65,Atestado médico,Acidente de trabalho,2024-11-13 06:00:00,2024-11-14 21:00:00,True
+677,1216,Atestado médico,Cirurgia,2024-09-11 07:15:00,2024-09-12 19:15:00,True
+678,1216,Atestado médico,Doença,2023-08-28 08:45:00,2023-08-30 17:45:00,True
+679,1216,Atestado médico,Consulta médica,2023-04-08 06:45:00,2023-04-10 22:45:00,True
+680,1216,Atestado médico,Cirurgia,2024-09-16 09:00:00,2024-09-18 03:00:00,True
+681,372,Atraso,Transporte público,2024-01-14 10:30:00,2024-01-14 12:30:00,False
+682,372,Falta injustificada,Transporte,2024-07-15 09:45:00,2024-07-15 23:45:00,False
+683,6,Falta injustificada,Motivo não informado,2024-07-23 09:15:00,2024-07-24 05:15:00,False
+684,6,Atestado médico,Acidente de trabalho,2023-03-04 09:30:00,2023-03-06 00:30:00,True
+685,6,Atraso,Trânsito,2023-04-27 10:45:00,2023-04-27 11:45:00,False
+686,520,Atestado médico,Doença,2021-09-04 06:45:00,2021-09-06 10:45:00,True
+687,520,Atestado médico,Doença,2022-02-09 09:45:00,2022-02-11 23:45:00,True
+688,520,Falta injustificada,Problema pessoal,2020-07-05 07:30:00,2020-07-06 02:30:00,False
+689,520,Saída antecipada,Problema familiar,2021-12-21 07:15:00,2021-12-21 09:15:00,False
+690,520,Atraso,Problema pessoal,2022-05-28 10:15:00,2022-05-28 11:15:00,False
+691,430,Atestado médico,Consulta médica,2018-07-06 07:00:00,2018-07-06 21:00:00,True
+692,430,Atestado médico,Acidente de trabalho,2022-08-01 07:30:00,2022-08-02 09:30:00,True
+693,430,Atraso,Transporte público,2019-08-03 07:45:00,2019-08-03 09:45:00,False
+694,430,Falta injustificada,Motivo não informado,2020-02-07 06:00:00,2020-02-07 19:00:00,False
+695,790,Atestado médico,Cirurgia,2024-08-28 07:15:00,2024-08-28 17:15:00,True
+696,790,Atraso,Trânsito,2023-01-08 06:00:00,2023-01-08 07:00:00,False
+697,790,Atestado médico,Consulta médica,2022-08-20 06:45:00,2022-08-22 13:45:00,True
+698,1190,Falta injustificada,Motivo não informado,2022-11-22 06:30:00,2022-11-22 19:30:00,False
+699,1190,Atraso,Problema pessoal,2024-06-25 06:00:00,2024-06-25 08:00:00,False
+700,1,Falta injustificada,Problema pessoal,2017-11-23 07:15:00,2017-11-24 02:15:00,False
+701,1,Atestado médico,Acidente de trabalho,2021-05-02 07:45:00,2021-05-03 13:45:00,True
+702,62,Atraso,Trânsito,2024-02-19 10:00:00,2024-02-19 11:00:00,False
+703,304,Falta injustificada,Problema pessoal,2024-10-19 10:45:00,2024-10-20 06:45:00,False
+704,304,Atestado médico,Cirurgia,2024-11-21 09:30:00,2024-11-23 20:30:00,True
+705,304,Atraso,Problema pessoal,2024-09-22 07:45:00,2024-09-22 08:45:00,False
+706,304,Atraso,Trânsito,2024-04-04 10:30:00,2024-04-04 12:30:00,False
+707,174,Atraso,Transporte público,2019-12-18 09:30:00,2019-12-18 11:30:00,False
+708,1205,Atestado médico,Consulta médica,2024-06-28 07:45:00,2024-06-29 09:45:00,True
+709,1048,Atraso,Problema pessoal,2017-07-26 08:45:00,2017-07-26 09:45:00,False
+710,1048,Falta injustificada,Motivo não informado,2020-12-03 08:45:00,2020-12-04 04:45:00,False
+711,1048,Atestado médico,Cirurgia,2020-03-01 07:45:00,2020-03-02 07:45:00,True
+712,1048,Atestado médico,Doença,2018-10-02 07:00:00,2018-10-04 04:00:00,True
+713,1220,Falta injustificada,Problema pessoal,2024-06-07 09:00:00,2024-06-08 02:00:00,False
+714,1220,Atestado médico,Cirurgia,2023-06-19 09:00:00,2023-06-21 14:00:00,True
+715,1220,Atestado médico,Acidente de trabalho,2024-10-08 07:00:00,2024-10-09 03:00:00,True
+716,1307,Atraso,Problema pessoal,2024-02-12 06:00:00,2024-02-12 09:00:00,False
+717,1307,Atestado médico,Acidente de trabalho,2023-10-09 09:45:00,2023-10-11 11:45:00,True
+718,1024,Atestado médico,Acidente de trabalho,2019-07-06 08:00:00,2019-07-07 07:00:00,True
+719,1024,Atraso,Transporte público,2021-03-05 10:00:00,2021-03-05 13:00:00,False
+720,1024,Atraso,Problema pessoal,2024-09-17 10:00:00,2024-09-17 11:00:00,False
+721,1024,Saída antecipada,Problema familiar,2020-01-07 09:30:00,2020-01-07 11:30:00,False
+722,1024,Falta injustificada,Motivo não informado,2017-05-11 10:45:00,2017-05-12 02:45:00,False
+723,608,Atestado médico,Doença,2024-01-03 06:15:00,2024-01-04 14:15:00,True
+724,608,Atestado médico,Consulta médica,2024-04-29 07:45:00,2024-04-30 23:45:00,True
+725,608,Saída antecipada,Consulta médica,2023-02-27 06:15:00,2023-02-27 07:15:00,False
+726,608,Atestado médico,Cirurgia,2023-05-05 07:45:00,2023-05-06 12:45:00,True
+727,795,Falta injustificada,Transporte,2024-08-12 08:30:00,2024-08-13 07:30:00,False
+728,795,Saída antecipada,Problema familiar,2024-12-10 10:30:00,2024-12-10 13:30:00,False
+729,795,Atestado médico,Acidente de trabalho,2024-12-28 07:15:00,2024-12-28 17:15:00,True
+730,795,Atestado médico,Acidente de trabalho,2024-03-31 10:30:00,2024-04-03 09:30:00,True
+731,916,Falta injustificada,Transporte,2020-03-19 08:00:00,2020-03-19 20:00:00,False
+732,916,Atestado médico,Consulta médica,2019-08-20 09:15:00,2019-08-21 05:15:00,True
+733,916,Atraso,Problema pessoal,2020-11-30 09:45:00,2020-11-30 11:45:00,False
+734,916,Atestado médico,Acidente de trabalho,2017-10-03 07:15:00,2017-10-06 04:15:00,True
+735,675,Atraso,Trânsito,2023-06-09 09:45:00,2023-06-09 10:45:00,False
+736,195,Atestado médico,Doença,2023-02-22 08:00:00,2023-02-24 07:00:00,True
+737,195,Atestado médico,Cirurgia,2024-10-23 09:15:00,2024-10-25 20:15:00,True
+738,195,Atestado médico,Consulta médica,2023-01-05 07:15:00,2023-01-07 10:15:00,True
+739,195,Falta injustificada,Problema pessoal,2023-11-15 09:00:00,2023-11-15 20:00:00,False
+740,110,Falta injustificada,Transporte,2022-04-14 07:45:00,2022-04-15 06:45:00,False
+741,854,Saída antecipada,Mal-estar,2022-05-27 06:00:00,2022-05-27 10:00:00,False
+742,330,Falta injustificada,Problema pessoal,2024-04-02 08:00:00,2024-04-02 17:00:00,False
+743,330,Falta injustificada,Problema pessoal,2024-01-18 06:00:00,2024-01-18 16:00:00,False
+744,181,Atraso,Trânsito,2021-01-20 09:45:00,2021-01-20 10:45:00,False
+745,874,Atestado médico,Doença,2024-10-24 10:30:00,2024-10-25 11:30:00,True
+746,874,Falta injustificada,Transporte,2024-11-14 08:15:00,2024-11-15 08:15:00,False
+747,874,Falta injustificada,Transporte,2023-02-10 08:00:00,2023-02-11 04:00:00,False
+748,241,Atraso,Problema pessoal,2023-04-01 09:30:00,2023-04-01 12:30:00,False
+749,241,Atestado médico,Cirurgia,2022-12-10 07:30:00,2022-12-12 08:30:00,True
+750,241,Atestado médico,Cirurgia,2021-06-06 07:00:00,2021-06-07 01:00:00,True
+751,522,Atestado médico,Doença,2021-04-26 06:45:00,2021-04-27 06:45:00,True
+752,703,Atraso,Transporte público,2024-04-22 08:30:00,2024-04-22 11:30:00,False
+753,703,Atestado médico,Cirurgia,2020-07-20 09:00:00,2020-07-22 07:00:00,True
+754,1099,Atraso,Problema pessoal,2022-09-01 08:15:00,2022-09-01 10:15:00,False
+755,1099,Falta injustificada,Motivo não informado,2022-09-17 06:30:00,2022-09-18 02:30:00,False
+756,101,Atraso,Transporte público,2024-12-20 09:30:00,2024-12-20 11:30:00,False
+757,101,Falta injustificada,Problema pessoal,2024-12-31 09:30:00,2024-12-31 22:30:00,False
+758,355,Atraso,Trânsito,2018-07-09 09:00:00,2018-07-09 11:00:00,False
+759,1254,Falta injustificada,Motivo não informado,2024-12-14 10:45:00,2024-12-15 02:45:00,False
+760,1254,Saída antecipada,Mal-estar,2024-12-10 09:00:00,2024-12-10 10:00:00,False
+761,1254,Atraso,Problema pessoal,2024-12-20 10:30:00,2024-12-20 12:30:00,False
+762,37,Falta injustificada,Transporte,2024-12-26 07:15:00,2024-12-27 01:15:00,False
+763,569,Atestado médico,Cirurgia,2024-01-16 10:15:00,2024-01-19 01:15:00,True
+764,569,Atraso,Problema pessoal,2024-10-20 06:45:00,2024-10-20 09:45:00,False
+765,569,Atestado médico,Acidente de trabalho,2024-01-26 09:00:00,2024-01-28 05:00:00,True
+766,569,Atestado médico,Cirurgia,2024-03-18 06:45:00,2024-03-20 19:45:00,True
+767,569,Saída antecipada,Mal-estar,2024-02-29 07:30:00,2024-02-29 09:30:00,False
+768,1267,Atestado médico,Doença,2023-05-17 10:30:00,2023-05-19 20:30:00,True
+769,1267,Atestado médico,Consulta médica,2022-11-05 07:45:00,2022-11-06 21:45:00,True
+770,1267,Atestado médico,Cirurgia,2022-11-12 06:30:00,2022-11-14 19:30:00,True
+771,1267,Falta injustificada,Transporte,2024-12-16 08:00:00,2024-12-17 07:00:00,False
+772,301,Atestado médico,Acidente de trabalho,2021-04-26 07:45:00,2021-04-28 09:45:00,True
+773,301,Falta injustificada,Transporte,2021-10-16 06:45:00,2021-10-16 16:45:00,False
+774,301,Atestado médico,Consulta médica,2023-05-11 06:00:00,2023-05-12 06:00:00,True
+775,301,Saída antecipada,Mal-estar,2022-02-11 07:30:00,2022-02-11 10:30:00,False
+776,301,Atestado médico,Cirurgia,2021-10-23 07:30:00,2021-10-24 03:30:00,True
+777,967,Atestado médico,Doença,2022-10-30 07:00:00,2022-10-30 15:00:00,True
+778,967,Saída antecipada,Consulta médica,2024-10-18 08:15:00,2024-10-18 09:15:00,False
+779,967,Atraso,Transporte público,2022-12-15 10:45:00,2022-12-15 13:45:00,False
+780,810,Atestado médico,Acidente de trabalho,2024-05-16 06:30:00,2024-05-17 01:30:00,True
+781,765,Falta injustificada,Motivo não informado,2024-06-20 08:00:00,2024-06-20 18:00:00,False
+782,765,Saída antecipada,Consulta médica,2022-03-25 08:15:00,2022-03-25 10:15:00,False
+783,765,Atestado médico,Acidente de trabalho,2021-07-31 08:45:00,2021-08-02 23:45:00,True
+784,469,Atraso,Transporte público,2020-12-17 07:15:00,2020-12-17 10:15:00,False
+785,510,Atraso,Problema pessoal,2018-09-05 07:45:00,2018-09-05 10:45:00,False
+786,510,Atraso,Transporte público,2021-07-16 08:15:00,2021-07-16 09:15:00,False
+787,510,Falta injustificada,Motivo não informado,2017-12-20 10:30:00,2017-12-20 18:30:00,False
+788,510,Saída antecipada,Problema familiar,2021-09-22 09:00:00,2021-09-22 12:00:00,False
+789,483,Falta injustificada,Motivo não informado,2022-08-18 10:00:00,2022-08-18 22:00:00,False
+790,483,Atestado médico,Acidente de trabalho,2017-04-21 10:00:00,2017-04-23 10:00:00,True
+791,483,Atestado médico,Cirurgia,2019-04-02 06:00:00,2019-04-02 21:00:00,True
+792,483,Saída antecipada,Mal-estar,2017-06-30 08:45:00,2017-06-30 10:45:00,False
+793,1079,Atestado médico,Cirurgia,2022-10-29 10:30:00,2022-10-30 03:30:00,True
+794,1079,Atestado médico,Acidente de trabalho,2023-10-04 06:00:00,2023-10-06 02:00:00,True
+795,1079,Atestado médico,Doença,2023-01-01 10:00:00,2023-01-03 16:00:00,True
+796,1342,Falta injustificada,Problema pessoal,2024-10-09 08:00:00,2024-10-09 21:00:00,False
+797,1063,Atestado médico,Doença,2023-06-22 06:30:00,2023-06-24 05:30:00,True
+798,1063,Atraso,Problema pessoal,2022-08-15 10:30:00,2022-08-15 13:30:00,False
+799,1063,Atraso,Trânsito,2024-06-08 06:30:00,2024-06-08 08:30:00,False
+800,1063,Falta injustificada,Problema pessoal,2023-09-07 06:15:00,2023-09-07 16:15:00,False
+801,1063,Falta injustificada,Transporte,2022-03-13 06:45:00,2022-03-13 15:45:00,False
+802,319,Atraso,Transporte público,2024-12-29 06:30:00,2024-12-29 07:30:00,False
+803,319,Atestado médico,Consulta médica,2024-09-02 08:15:00,2024-09-03 15:15:00,True
+804,319,Atraso,Problema pessoal,2024-09-08 06:45:00,2024-09-08 07:45:00,False
+805,319,Atraso,Trânsito,2024-09-25 10:15:00,2024-09-25 12:15:00,False
+806,368,Atraso,Transporte público,2024-05-14 07:45:00,2024-05-14 10:45:00,False
+807,715,Falta injustificada,Motivo não informado,2024-09-10 09:15:00,2024-09-11 09:15:00,False
+808,715,Atestado médico,Consulta médica,2023-07-11 10:45:00,2023-07-13 06:45:00,True
+809,379,Atestado médico,Doença,2024-12-22 09:30:00,2024-12-25 08:30:00,True
+810,379,Falta injustificada,Motivo não informado,2024-10-06 10:15:00,2024-10-07 02:15:00,False
+811,379,Atraso,Problema pessoal,2024-08-11 10:00:00,2024-08-11 13:00:00,False
+812,216,Falta injustificada,Motivo não informado,2020-08-24 07:00:00,2020-08-24 17:00:00,False
+813,216,Atraso,Trânsito,2020-07-03 08:00:00,2020-07-03 11:00:00,False
+814,678,Atraso,Problema pessoal,2017-04-24 06:45:00,2017-04-24 07:45:00,False
+815,527,Atestado médico,Consulta médica,2018-02-24 06:30:00,2018-02-26 07:30:00,True
+816,527,Saída antecipada,Problema familiar,2023-11-24 10:30:00,2023-11-24 14:30:00,False
+817,527,Atraso,Problema pessoal,2018-02-19 07:45:00,2018-02-19 09:45:00,False
+818,811,Atraso,Problema pessoal,2023-06-03 09:45:00,2023-06-03 11:45:00,False
+819,811,Atestado médico,Acidente de trabalho,2022-01-28 09:45:00,2022-01-29 13:45:00,True
+820,1044,Atraso,Trânsito,2024-11-02 09:30:00,2024-11-02 10:30:00,False
+821,393,Falta injustificada,Problema pessoal,2023-01-05 08:30:00,2023-01-05 21:30:00,False
+822,393,Atestado médico,Doença,2023-12-11 10:00:00,2023-12-14 04:00:00,True
+823,393,Atestado médico,Consulta médica,2023-11-17 07:30:00,2023-11-20 04:30:00,True
+824,393,Saída antecipada,Problema familiar,2023-01-25 09:15:00,2023-01-25 13:15:00,False
+825,957,Falta injustificada,Motivo não informado,2024-10-27 09:15:00,2024-10-28 09:15:00,False
+826,957,Atraso,Trânsito,2023-10-08 08:30:00,2023-10-08 11:30:00,False
+827,695,Atraso,Transporte público,2023-01-04 10:30:00,2023-01-04 13:30:00,False
+828,695,Atestado médico,Doença,2021-12-27 06:15:00,2021-12-29 02:15:00,True
+829,695,Atestado médico,Consulta médica,2024-02-15 10:15:00,2024-02-18 09:15:00,True
+830,1281,Falta injustificada,Motivo não informado,2024-08-02 10:45:00,2024-08-03 04:45:00,False
+831,1281,Falta injustificada,Motivo não informado,2024-05-22 06:30:00,2024-05-23 03:30:00,False
+832,1281,Atestado médico,Acidente de trabalho,2024-12-13 07:45:00,2024-12-15 12:45:00,True
+833,1281,Falta injustificada,Problema pessoal,2024-05-27 07:30:00,2024-05-27 16:30:00,False
+834,1281,Atraso,Transporte público,2024-10-15 07:30:00,2024-10-15 09:30:00,False
+835,815,Atestado médico,Doença,2020-04-01 06:15:00,2020-04-02 19:15:00,True
+836,815,Atestado médico,Doença,2021-09-10 09:45:00,2021-09-11 02:45:00,True
+837,915,Atraso,Problema pessoal,2024-12-27 07:15:00,2024-12-27 10:15:00,False
+838,1242,Atestado médico,Doença,2022-12-05 08:00:00,2022-12-07 20:00:00,True
+839,1242,Falta injustificada,Problema pessoal,2024-08-17 10:45:00,2024-08-18 00:45:00,False
+840,303,Atestado médico,Consulta médica,2023-07-21 06:00:00,2023-07-22 22:00:00,True
+841,171,Atestado médico,Consulta médica,2020-01-26 09:30:00,2020-01-27 14:30:00,True
+842,171,Atraso,Problema pessoal,2023-11-28 06:45:00,2023-11-28 07:45:00,False
+843,171,Atraso,Transporte público,2020-05-19 06:15:00,2020-05-19 09:15:00,False
+844,171,Atestado médico,Cirurgia,2023-09-23 08:30:00,2023-09-26 01:30:00,True
+845,171,Atestado médico,Consulta médica,2019-12-22 06:00:00,2019-12-24 01:00:00,True
+846,503,Falta injustificada,Motivo não informado,2020-10-27 06:15:00,2020-10-27 20:15:00,False
+847,503,Atraso,Trânsito,2019-09-07 08:45:00,2019-09-07 09:45:00,False
+848,668,Atestado médico,Consulta médica,2023-11-07 06:15:00,2023-11-09 12:15:00,True
+849,668,Atraso,Transporte público,2024-12-22 09:15:00,2024-12-22 12:15:00,False
+850,668,Falta injustificada,Motivo não informado,2024-06-20 09:00:00,2024-06-20 22:00:00,False
+851,668,Atestado médico,Consulta médica,2024-10-06 09:00:00,2024-10-07 03:00:00,True
+852,1062,Atestado médico,Consulta médica,2024-04-20 06:45:00,2024-04-21 19:45:00,True
+853,1062,Atraso,Trânsito,2024-02-04 10:30:00,2024-02-04 12:30:00,False
+854,1354,Atraso,Problema pessoal,2024-10-02 10:15:00,2024-10-02 12:15:00,False
+855,1354,Atestado médico,Cirurgia,2024-01-16 08:30:00,2024-01-17 19:30:00,True
+856,371,Falta injustificada,Problema pessoal,2022-09-16 10:45:00,2022-09-16 20:45:00,False
+857,109,Falta injustificada,Transporte,2019-05-22 06:15:00,2019-05-22 17:15:00,False
+858,109,Atestado médico,Cirurgia,2024-06-23 07:00:00,2024-06-24 14:00:00,True
+859,109,Atestado médico,Consulta médica,2019-05-20 07:00:00,2019-05-21 00:00:00,True
+860,109,Atestado médico,Doença,2021-10-08 10:00:00,2021-10-10 03:00:00,True
+861,109,Atestado médico,Consulta médica,2019-12-19 06:45:00,2019-12-22 04:45:00,True
+862,362,Falta injustificada,Motivo não informado,2024-10-22 06:15:00,2024-10-23 04:15:00,False
+863,362,Falta injustificada,Transporte,2024-10-06 10:00:00,2024-10-07 04:00:00,False
+864,1183,Falta injustificada,Problema pessoal,2024-12-24 08:00:00,2024-12-24 17:00:00,False
+865,1183,Atraso,Trânsito,2024-12-15 06:00:00,2024-12-15 07:00:00,False
+866,1183,Atestado médico,Doença,2024-09-17 07:45:00,2024-09-18 03:45:00,True
+867,1183,Atestado médico,Acidente de trabalho,2024-09-14 10:00:00,2024-09-15 13:00:00,True
+868,750,Atestado médico,Doença,2023-09-29 08:30:00,2023-10-01 01:30:00,True
+869,750,Falta injustificada,Transporte,2019-10-01 10:45:00,2019-10-02 03:45:00,False
+870,750,Atestado médico,Doença,2019-10-12 07:30:00,2019-10-15 07:30:00,True
+871,555,Atraso,Transporte público,2022-12-23 09:00:00,2022-12-23 12:00:00,False
+872,555,Atestado médico,Doença,2019-03-20 10:00:00,2019-03-20 18:00:00,True
+873,555,Atraso,Trânsito,2022-12-16 08:30:00,2022-12-16 09:30:00,False
+874,555,Atestado médico,Acidente de trabalho,2024-08-31 07:45:00,2024-09-02 15:45:00,True
+875,555,Atestado médico,Consulta médica,2023-05-09 07:30:00,2023-05-10 20:30:00,True
+876,1345,Atestado médico,Doença,2024-09-25 08:15:00,2024-09-27 16:15:00,True
+877,1345,Atraso,Problema pessoal,2024-12-23 06:45:00,2024-12-23 07:45:00,False
+878,1345,Atestado médico,Consulta médica,2024-10-07 10:45:00,2024-10-09 15:45:00,True
+879,227,Atraso,Problema pessoal,2022-05-23 07:15:00,2022-05-23 08:15:00,False
+880,1387,Atestado médico,Doença,2023-05-26 09:30:00,2023-05-27 08:30:00,True
+881,931,Saída antecipada,Mal-estar,2017-04-01 08:30:00,2017-04-01 10:30:00,False
+882,931,Atestado médico,Cirurgia,2022-10-13 07:15:00,2022-10-15 15:15:00,True
+883,931,Atraso,Trânsito,2023-02-13 06:45:00,2023-02-13 08:45:00,False
+884,931,Atestado médico,Doença,2018-10-12 09:30:00,2018-10-13 14:30:00,True
+885,931,Atestado médico,Acidente de trabalho,2021-10-06 08:15:00,2021-10-06 18:15:00,True
+886,1399,Atraso,Problema pessoal,2023-09-24 08:45:00,2023-09-24 09:45:00,False
+887,1399,Falta injustificada,Problema pessoal,2023-08-06 09:00:00,2023-08-07 05:00:00,False
+888,991,Saída antecipada,Mal-estar,2021-12-22 07:30:00,2021-12-22 10:30:00,False
+889,991,Atraso,Trânsito,2020-11-01 09:15:00,2020-11-01 12:15:00,False
+890,991,Atraso,Transporte público,2022-11-02 07:30:00,2022-11-02 08:30:00,False
+891,528,Atraso,Transporte público,2019-06-12 08:45:00,2019-06-12 10:45:00,False
+892,121,Atestado médico,Doença,2023-05-01 06:30:00,2023-05-02 20:30:00,True
+893,121,Atestado médico,Consulta médica,2023-08-11 08:15:00,2023-08-14 03:15:00,True
+894,121,Atraso,Problema pessoal,2022-05-30 08:00:00,2022-05-30 10:00:00,False
+895,1127,Saída antecipada,Problema familiar,2023-03-13 07:15:00,2023-03-13 09:15:00,False
+896,635,Falta injustificada,Transporte,2022-02-04 10:30:00,2022-02-04 21:30:00,False
+897,635,Atestado médico,Consulta médica,2020-10-16 06:00:00,2020-10-17 02:00:00,True
+898,635,Atraso,Transporte público,2024-06-08 06:00:00,2024-06-08 09:00:00,False
+899,534,Atestado médico,Doença,2024-02-13 07:45:00,2024-02-14 18:45:00,True
+900,534,Falta injustificada,Transporte,2022-05-23 07:00:00,2022-05-24 04:00:00,False
+901,827,Atraso,Trânsito,2024-05-30 10:45:00,2024-05-30 12:45:00,False
+902,381,Falta injustificada,Transporte,2023-12-03 10:00:00,2023-12-03 18:00:00,False
+903,381,Saída antecipada,Consulta médica,2019-08-27 06:00:00,2019-08-27 09:00:00,False
+904,381,Atraso,Trânsito,2020-10-15 10:00:00,2020-10-15 11:00:00,False
+905,381,Atraso,Transporte público,2024-08-26 09:30:00,2024-08-26 12:30:00,False
+906,609,Atraso,Problema pessoal,2023-10-17 09:00:00,2023-10-17 12:00:00,False
+907,609,Atraso,Transporte público,2024-02-21 10:30:00,2024-02-21 11:30:00,False
+908,609,Atraso,Trânsito,2024-01-23 10:00:00,2024-01-23 11:00:00,False
+909,1170,Atraso,Problema pessoal,2024-11-12 06:30:00,2024-11-12 07:30:00,False
+910,1170,Atestado médico,Cirurgia,2024-11-19 06:15:00,2024-11-21 18:15:00,True
+911,1170,Falta injustificada,Transporte,2024-10-27 07:15:00,2024-10-27 17:15:00,False
+912,1170,Atestado médico,Acidente de trabalho,2024-11-18 08:45:00,2024-11-19 01:45:00,True
+913,1170,Falta injustificada,Motivo não informado,2024-11-13 07:45:00,2024-11-13 16:45:00,False
+914,852,Atraso,Transporte público,2022-04-11 09:45:00,2022-04-11 11:45:00,False
+915,852,Atestado médico,Doença,2023-11-09 06:00:00,2023-11-10 06:00:00,True
+916,852,Atestado médico,Doença,2021-03-07 07:00:00,2021-03-08 17:00:00,True
+917,438,Atestado médico,Doença,2021-10-15 09:15:00,2021-10-18 03:15:00,True
+918,438,Falta injustificada,Transporte,2022-10-30 06:15:00,2022-10-30 20:15:00,False
+919,438,Atestado médico,Acidente de trabalho,2023-08-19 06:45:00,2023-08-20 13:45:00,True
+920,563,Atestado médico,Cirurgia,2024-02-17 09:45:00,2024-02-18 11:45:00,True
+921,563,Atraso,Problema pessoal,2024-09-14 08:30:00,2024-09-14 11:30:00,False
+922,563,Saída antecipada,Consulta médica,2023-01-19 08:00:00,2023-01-19 12:00:00,False
+923,563,Atraso,Transporte público,2023-03-18 07:45:00,2023-03-18 10:45:00,False
+924,432,Atraso,Problema pessoal,2023-12-27 09:00:00,2023-12-27 10:00:00,False
+925,432,Atestado médico,Acidente de trabalho,2024-08-28 06:00:00,2024-08-29 03:00:00,True
+926,432,Atraso,Transporte público,2024-10-06 06:00:00,2024-10-06 09:00:00,False
+927,432,Atestado médico,Doença,2024-12-03 08:30:00,2024-12-04 15:30:00,True
+928,432,Saída antecipada,Mal-estar,2024-06-06 08:15:00,2024-06-06 12:15:00,False
+929,515,Atraso,Problema pessoal,2023-06-15 09:45:00,2023-06-15 12:45:00,False
+930,515,Atestado médico,Cirurgia,2017-06-10 10:30:00,2017-06-11 12:30:00,True
+931,515,Atestado médico,Acidente de trabalho,2022-12-06 09:15:00,2022-12-07 11:15:00,True
+932,515,Atestado médico,Doença,2019-09-26 06:30:00,2019-09-27 14:30:00,True
+933,515,Saída antecipada,Consulta médica,2017-08-25 07:15:00,2017-08-25 10:15:00,False
+934,1168,Atraso,Transporte público,2024-05-16 10:00:00,2024-05-16 12:00:00,False
+935,1168,Atraso,Trânsito,2024-08-03 09:15:00,2024-08-03 11:15:00,False
+936,508,Atestado médico,Cirurgia,2015-06-05 09:15:00,2015-06-06 20:15:00,True
+937,496,Atestado médico,Consulta médica,2024-10-18 10:15:00,2024-10-20 11:15:00,True
+938,496,Atraso,Problema pessoal,2024-05-09 07:15:00,2024-05-09 10:15:00,False
+939,496,Atraso,Trânsito,2024-02-20 06:30:00,2024-02-20 08:30:00,False
+940,1050,Saída antecipada,Mal-estar,2023-11-23 08:00:00,2023-11-23 10:00:00,False
+941,33,Atestado médico,Acidente de trabalho,2021-01-08 09:30:00,2021-01-09 04:30:00,True
+942,33,Atraso,Transporte público,2023-08-15 08:45:00,2023-08-15 11:45:00,False
+943,33,Falta injustificada,Motivo não informado,2019-07-19 10:45:00,2019-07-20 07:45:00,False
+944,33,Falta injustificada,Transporte,2021-01-04 07:30:00,2021-01-05 01:30:00,False
+945,673,Atestado médico,Consulta médica,2021-03-16 09:15:00,2021-03-17 23:15:00,True
+946,1231,Atraso,Transporte público,2024-06-08 08:00:00,2024-06-08 09:00:00,False
+947,1231,Atraso,Trânsito,2024-05-07 07:00:00,2024-05-07 08:00:00,False
+948,1231,Atraso,Problema pessoal,2024-03-23 10:45:00,2024-03-23 12:45:00,False
+949,1231,Falta injustificada,Motivo não informado,2023-05-03 09:15:00,2023-05-03 19:15:00,False
+950,1231,Falta injustificada,Motivo não informado,2024-09-21 08:00:00,2024-09-21 17:00:00,False
+951,914,Atestado médico,Doença,2023-07-12 06:30:00,2023-07-12 23:30:00,True
+952,509,Falta injustificada,Problema pessoal,2020-05-01 10:15:00,2020-05-02 08:15:00,False
+953,509,Atraso,Problema pessoal,2019-12-16 06:30:00,2019-12-16 07:30:00,False
+954,509,Atraso,Transporte público,2018-07-14 09:45:00,2018-07-14 11:45:00,False
+955,112,Atestado médico,Consulta médica,2018-09-15 09:15:00,2018-09-17 20:15:00,True
+956,112,Atraso,Transporte público,2019-07-06 10:15:00,2019-07-06 12:15:00,False
+957,112,Falta injustificada,Motivo não informado,2023-07-28 09:45:00,2023-07-28 18:45:00,False
+958,112,Saída antecipada,Mal-estar,2024-10-19 06:30:00,2024-10-19 07:30:00,False
+959,112,Atestado médico,Acidente de trabalho,2018-10-22 07:15:00,2018-10-23 16:15:00,True
+960,1209,Atestado médico,Consulta médica,2024-08-26 08:15:00,2024-08-27 17:15:00,True
+961,1209,Atestado médico,Cirurgia,2024-05-13 09:00:00,2024-05-16 04:00:00,True
+962,1209,Falta injustificada,Motivo não informado,2024-05-10 06:15:00,2024-05-10 14:15:00,False
+963,1209,Atestado médico,Consulta médica,2024-10-21 07:30:00,2024-10-22 07:30:00,True
+964,176,Atestado médico,Acidente de trabalho,2023-08-04 06:15:00,2023-08-05 17:15:00,True
+965,176,Atestado médico,Acidente de trabalho,2023-03-15 08:00:00,2023-03-16 13:00:00,True
+966,176,Atraso,Transporte público,2021-09-30 07:45:00,2021-09-30 09:45:00,False
+967,176,Atestado médico,Doença,2023-11-25 08:30:00,2023-11-25 22:30:00,True
+968,1381,Atestado médico,Acidente de trabalho,2022-10-06 09:45:00,2022-10-07 06:45:00,True
+969,1381,Saída antecipada,Problema familiar,2024-12-29 10:15:00,2024-12-29 12:15:00,False
+970,1363,Falta injustificada,Motivo não informado,2024-07-04 06:45:00,2024-07-04 19:45:00,False
+971,936,Atraso,Transporte público,2022-06-08 09:15:00,2022-06-08 12:15:00,False
+972,295,Atestado médico,Cirurgia,2024-09-05 07:45:00,2024-09-06 20:45:00,True
+973,295,Atraso,Problema pessoal,2024-02-18 06:15:00,2024-02-18 09:15:00,False
+974,295,Atraso,Transporte público,2024-08-06 06:30:00,2024-08-06 07:30:00,False
+975,295,Atestado médico,Cirurgia,2023-07-08 09:45:00,2023-07-10 20:45:00,True
+976,295,Atraso,Trânsito,2024-09-21 09:00:00,2024-09-21 11:00:00,False
+977,697,Atestado médico,Cirurgia,2023-08-01 07:00:00,2023-08-03 13:00:00,True
+978,697,Atraso,Transporte público,2023-11-01 07:00:00,2023-11-01 10:00:00,False
+979,697,Atraso,Trânsito,2020-04-13 08:30:00,2020-04-13 11:30:00,False
+980,697,Falta injustificada,Problema pessoal,2021-11-16 06:30:00,2021-11-17 04:30:00,False
+981,620,Atraso,Transporte público,2024-12-10 07:00:00,2024-12-10 10:00:00,False
+982,455,Falta injustificada,Transporte,2017-03-18 08:45:00,2017-03-19 06:45:00,False
+983,455,Atraso,Trânsito,2021-11-27 10:30:00,2021-11-27 11:30:00,False
+984,161,Atraso,Problema pessoal,2024-03-24 10:00:00,2024-03-24 11:00:00,False
+985,161,Falta injustificada,Motivo não informado,2024-04-15 06:15:00,2024-04-16 03:15:00,False
+986,161,Saída antecipada,Mal-estar,2024-10-29 08:30:00,2024-10-29 10:30:00,False
+987,161,Atestado médico,Acidente de trabalho,2024-11-08 10:00:00,2024-11-09 04:00:00,True
+988,741,Atestado médico,Cirurgia,2024-03-28 06:45:00,2024-03-29 01:45:00,True
+989,741,Atestado médico,Consulta médica,2017-10-16 10:45:00,2017-10-19 03:45:00,True
+990,741,Atestado médico,Consulta médica,2021-03-14 07:00:00,2021-03-17 00:00:00,True
+991,656,Atestado médico,Doença,2024-01-14 06:45:00,2024-01-17 05:45:00,True
+992,656,Atraso,Transporte público,2022-10-01 10:15:00,2022-10-01 13:15:00,False
+993,656,Atestado médico,Cirurgia,2023-06-06 09:15:00,2023-06-07 09:15:00,True
+994,680,Atestado médico,Consulta médica,2024-08-27 06:30:00,2024-08-27 14:30:00,True
+995,680,Atestado médico,Consulta médica,2023-12-09 08:00:00,2023-12-11 02:00:00,True
+996,680,Atraso,Problema pessoal,2024-04-13 09:45:00,2024-04-13 12:45:00,False
+997,1244,Atestado médico,Cirurgia,2024-11-02 06:00:00,2024-11-03 05:00:00,True
+998,1244,Falta injustificada,Transporte,2024-07-25 08:30:00,2024-07-26 00:30:00,False
+999,1244,Atestado médico,Cirurgia,2024-10-05 10:45:00,2024-10-06 19:45:00,True
+1000,1244,Falta injustificada,Transporte,2024-08-24 07:15:00,2024-08-24 19:15:00,False
+1001,1244,Atraso,Problema pessoal,2024-11-04 08:45:00,2024-11-04 09:45:00,False
+1002,1367,Atestado médico,Doença,2023-08-23 09:15:00,2023-08-25 02:15:00,True
+1003,1367,Falta injustificada,Transporte,2023-08-10 07:30:00,2023-08-11 06:30:00,False
+1004,1014,Saída antecipada,Problema familiar,2024-10-10 07:15:00,2024-10-10 11:15:00,False
+1005,1014,Saída antecipada,Consulta médica,2024-07-16 08:30:00,2024-07-16 09:30:00,False
+1006,477,Atraso,Problema pessoal,2021-10-22 10:45:00,2021-10-22 12:45:00,False
+1007,477,Atestado médico,Cirurgia,2024-02-14 08:45:00,2024-02-16 09:45:00,True
+1008,159,Atraso,Transporte público,2022-03-30 08:15:00,2022-03-30 09:15:00,False
+1009,488,Atestado médico,Doença,2024-12-19 10:00:00,2024-12-20 08:00:00,True
+1010,488,Saída antecipada,Mal-estar,2024-09-09 07:00:00,2024-09-09 09:00:00,False
+1011,800,Atraso,Transporte público,2023-12-13 07:30:00,2023-12-13 08:30:00,False
+1012,800,Falta injustificada,Problema pessoal,2019-10-12 09:30:00,2019-10-12 19:30:00,False
+1013,800,Atestado médico,Cirurgia,2018-08-18 08:30:00,2018-08-19 17:30:00,True
+1014,800,Falta injustificada,Transporte,2019-05-15 08:15:00,2019-05-16 05:15:00,False
+1015,800,Atestado médico,Doença,2020-02-04 09:45:00,2020-02-06 09:45:00,True
+1016,1293,Falta injustificada,Transporte,2023-07-10 07:00:00,2023-07-11 00:00:00,False
+1017,556,Falta injustificada,Problema pessoal,2018-01-30 09:45:00,2018-01-31 09:45:00,False
+1018,962,Atraso,Problema pessoal,2024-02-26 10:00:00,2024-02-26 13:00:00,False
+1019,910,Atraso,Trânsito,2023-09-19 08:15:00,2023-09-19 09:15:00,False
+1020,910,Atraso,Problema pessoal,2024-07-08 08:45:00,2024-07-08 09:45:00,False
+1021,626,Saída antecipada,Mal-estar,2024-05-21 09:00:00,2024-05-21 12:00:00,False
+1022,626,Atraso,Problema pessoal,2024-10-29 09:45:00,2024-10-29 12:45:00,False
+1023,554,Atestado médico,Consulta médica,2022-09-23 09:30:00,2022-09-25 12:30:00,True
+1024,554,Saída antecipada,Mal-estar,2023-02-15 10:30:00,2023-02-15 14:30:00,False
+1025,554,Saída antecipada,Problema familiar,2024-07-19 10:30:00,2024-07-19 12:30:00,False
+1026,554,Atestado médico,Acidente de trabalho,2024-01-24 06:00:00,2024-01-26 20:00:00,True
+1027,66,Falta injustificada,Motivo não informado,2020-10-05 06:15:00,2020-10-05 23:15:00,False
+1028,66,Atestado médico,Consulta médica,2023-10-30 07:00:00,2023-10-31 21:00:00,True
+1029,66,Falta injustificada,Motivo não informado,2022-05-15 08:00:00,2022-05-15 22:00:00,False
+1030,108,Atestado médico,Cirurgia,2018-08-23 10:15:00,2018-08-26 00:15:00,True
+1031,67,Atraso,Problema pessoal,2023-11-14 08:30:00,2023-11-14 10:30:00,False
+1032,67,Atraso,Problema pessoal,2024-08-04 09:45:00,2024-08-04 12:45:00,False
+1033,67,Atraso,Problema pessoal,2024-06-01 07:45:00,2024-06-01 10:45:00,False
+1034,67,Saída antecipada,Consulta médica,2024-04-27 09:45:00,2024-04-27 12:45:00,False
+1035,67,Atraso,Trânsito,2024-10-10 06:15:00,2024-10-10 08:15:00,False
+1036,329,Saída antecipada,Mal-estar,2021-07-16 08:30:00,2021-07-16 10:30:00,False
+1037,329,Saída antecipada,Consulta médica,2023-07-19 07:15:00,2023-07-19 08:15:00,False
+1038,329,Atraso,Trânsito,2020-12-13 07:15:00,2020-12-13 10:15:00,False
+1039,329,Falta injustificada,Transporte,2020-08-21 08:00:00,2020-08-21 17:00:00,False
+1040,329,Atestado médico,Doença,2021-02-07 10:15:00,2021-02-09 23:15:00,True
+1041,779,Atestado médico,Consulta médica,2024-04-26 09:30:00,2024-04-26 20:30:00,True
+1042,779,Atestado médico,Cirurgia,2022-08-25 10:00:00,2022-08-28 04:00:00,True
+1043,779,Falta injustificada,Motivo não informado,2022-01-16 09:45:00,2022-01-17 03:45:00,False
+1044,135,Atraso,Transporte público,2024-12-12 08:45:00,2024-12-12 09:45:00,False
+1045,135,Atestado médico,Doença,2024-04-14 07:00:00,2024-04-17 01:00:00,True
+1046,135,Atestado médico,Consulta médica,2023-08-29 09:00:00,2023-08-30 16:00:00,True
+1047,1280,Saída antecipada,Mal-estar,2024-12-12 07:00:00,2024-12-12 11:00:00,False
+1048,1280,Atraso,Trânsito,2024-11-28 07:15:00,2024-11-28 08:15:00,False
+1049,1280,Atestado médico,Consulta médica,2024-07-04 10:15:00,2024-07-06 22:15:00,True
+1050,1280,Atraso,Trânsito,2024-11-20 08:00:00,2024-11-20 11:00:00,False
+1051,712,Atestado médico,Consulta médica,2019-12-01 07:30:00,2019-12-03 13:30:00,True
+1052,712,Atraso,Trânsito,2023-09-28 10:15:00,2023-09-28 12:15:00,False
+1053,712,Atestado médico,Acidente de trabalho,2020-04-03 09:00:00,2020-04-06 07:00:00,True
+1054,123,Atraso,Transporte público,2023-08-26 07:45:00,2023-08-26 09:45:00,False
+1055,123,Atestado médico,Doença,2024-08-20 08:30:00,2024-08-22 00:30:00,True
+1056,123,Atestado médico,Cirurgia,2024-09-30 06:15:00,2024-10-02 23:15:00,True
+1057,123,Atraso,Problema pessoal,2024-04-07 06:15:00,2024-04-07 09:15:00,False
+1058,1372,Atestado médico,Consulta médica,2023-09-28 08:15:00,2023-10-01 03:15:00,True
+1059,1372,Atraso,Transporte público,2023-11-26 07:45:00,2023-11-26 10:45:00,False
+1060,997,Falta injustificada,Transporte,2024-11-06 07:15:00,2024-11-06 19:15:00,False
+1061,997,Falta injustificada,Transporte,2024-07-22 07:30:00,2024-07-23 03:30:00,False
+1062,997,Atraso,Problema pessoal,2024-07-10 10:15:00,2024-07-10 11:15:00,False
+1063,580,Atraso,Transporte público,2024-10-07 10:45:00,2024-10-07 13:45:00,False
+1064,824,Atestado médico,Cirurgia,2024-08-25 07:30:00,2024-08-27 12:30:00,True
+1065,824,Falta injustificada,Transporte,2024-11-28 09:00:00,2024-11-28 18:00:00,False
+1066,824,Atestado médico,Acidente de trabalho,2024-08-01 07:45:00,2024-08-02 01:45:00,True
+1067,824,Atraso,Problema pessoal,2024-08-11 06:45:00,2024-08-11 07:45:00,False
+1068,404,Atraso,Trânsito,2020-10-12 10:00:00,2020-10-12 11:00:00,False
+1069,404,Atraso,Problema pessoal,2024-11-24 07:30:00,2024-11-24 10:30:00,False
+1070,404,Falta injustificada,Problema pessoal,2020-08-27 09:30:00,2020-08-28 09:30:00,False
+1071,75,Falta injustificada,Motivo não informado,2020-05-17 10:45:00,2020-05-18 09:45:00,False
+1072,75,Falta injustificada,Transporte,2023-09-04 09:00:00,2023-09-04 20:00:00,False
+1073,152,Atestado médico,Consulta médica,2022-05-28 06:15:00,2022-05-29 10:15:00,True
+1074,152,Falta injustificada,Transporte,2024-02-19 09:45:00,2024-02-19 21:45:00,False
+1075,882,Falta injustificada,Transporte,2022-05-14 06:00:00,2022-05-15 02:00:00,False
+1076,702,Falta injustificada,Motivo não informado,2018-04-04 06:00:00,2018-04-05 04:00:00,False
+1077,702,Falta injustificada,Problema pessoal,2023-09-21 09:15:00,2023-09-21 23:15:00,False
+1078,702,Saída antecipada,Mal-estar,2020-03-09 06:30:00,2020-03-09 08:30:00,False
+1079,702,Atestado médico,Acidente de trabalho,2020-02-15 10:00:00,2020-02-16 16:00:00,True
+1080,806,Atraso,Problema pessoal,2021-12-23 10:00:00,2021-12-23 11:00:00,False
+1081,806,Atraso,Transporte público,2020-07-28 06:00:00,2020-07-28 08:00:00,False
+1082,806,Falta injustificada,Transporte,2023-01-10 10:15:00,2023-01-11 04:15:00,False
+1083,806,Atraso,Problema pessoal,2022-04-05 07:15:00,2022-04-05 10:15:00,False
+1084,619,Atestado médico,Doença,2024-08-22 10:15:00,2024-08-24 16:15:00,True
+1085,619,Saída antecipada,Problema familiar,2023-12-23 09:00:00,2023-12-23 10:00:00,False
+1086,619,Atraso,Trânsito,2023-12-11 10:30:00,2023-12-11 11:30:00,False
+1087,1344,Atestado médico,Doença,2023-05-13 07:45:00,2023-05-14 06:45:00,True
+1088,1344,Falta injustificada,Motivo não informado,2024-04-12 08:30:00,2024-04-13 03:30:00,False
+1089,1344,Atestado médico,Consulta médica,2023-09-08 06:30:00,2023-09-08 23:30:00,True
+1090,1344,Atraso,Trânsito,2023-03-01 07:45:00,2023-03-01 08:45:00,False
+1091,1344,Atestado médico,Acidente de trabalho,2024-10-23 07:45:00,2024-10-24 20:45:00,True
+1092,858,Atestado médico,Doença,2022-08-27 10:00:00,2022-08-30 02:00:00,True
+1093,858,Atraso,Trânsito,2024-02-21 09:00:00,2024-02-21 11:00:00,False
+1094,858,Atestado médico,Consulta médica,2023-04-20 10:00:00,2023-04-22 13:00:00,True
+1095,858,Atestado médico,Consulta médica,2021-10-06 07:30:00,2021-10-06 19:30:00,True
+1096,858,Atestado médico,Doença,2021-10-25 10:30:00,2021-10-27 21:30:00,True
+1097,995,Atestado médico,Cirurgia,2023-05-31 09:30:00,2023-06-01 01:30:00,True
+1098,995,Atestado médico,Acidente de trabalho,2023-06-07 08:45:00,2023-06-08 14:45:00,True
+1099,995,Saída antecipada,Problema familiar,2024-01-14 06:15:00,2024-01-14 09:15:00,False
+1100,995,Atestado médico,Doença,2021-12-19 06:00:00,2021-12-20 05:00:00,True
+1101,1192,Falta injustificada,Motivo não informado,2023-01-23 09:15:00,2023-01-23 20:15:00,False
+1102,1192,Atestado médico,Acidente de trabalho,2023-03-29 09:15:00,2023-03-31 23:15:00,True
+1103,1192,Atestado médico,Doença,2024-06-08 06:30:00,2024-06-10 23:30:00,True
+1104,1192,Falta injustificada,Transporte,2023-01-27 06:30:00,2023-01-27 15:30:00,False
+1105,1192,Atestado médico,Consulta médica,2024-05-30 06:45:00,2024-06-01 23:45:00,True
+1106,1380,Atestado médico,Cirurgia,2024-11-26 07:30:00,2024-11-27 01:30:00,True
+1107,624,Atraso,Transporte público,2024-11-30 10:30:00,2024-11-30 12:30:00,False
+1108,182,Falta injustificada,Problema pessoal,2018-09-22 06:15:00,2018-09-22 14:15:00,False
+1109,182,Falta injustificada,Problema pessoal,2018-10-20 08:30:00,2018-10-21 06:30:00,False
+1110,182,Atestado médico,Cirurgia,2023-06-13 08:45:00,2023-06-13 19:45:00,True
+1111,676,Falta injustificada,Motivo não informado,2024-04-27 07:15:00,2024-04-28 03:15:00,False
+1112,676,Falta injustificada,Problema pessoal,2024-02-06 09:45:00,2024-02-07 06:45:00,False
+1113,1309,Falta injustificada,Transporte,2024-10-23 10:15:00,2024-10-23 22:15:00,False
+1114,1309,Atraso,Transporte público,2024-10-17 06:00:00,2024-10-17 08:00:00,False
+1115,600,Atestado médico,Doença,2020-07-07 08:00:00,2020-07-08 00:00:00,True
+1116,600,Atraso,Trânsito,2022-01-16 10:45:00,2022-01-16 13:45:00,False
+1117,600,Atestado médico,Acidente de trabalho,2017-06-13 06:30:00,2017-06-14 20:30:00,True
+1118,600,Atestado médico,Doença,2023-05-06 08:00:00,2023-05-08 08:00:00,True
+1119,172,Atraso,Problema pessoal,2019-03-30 08:15:00,2019-03-30 09:15:00,False
+1120,172,Atestado médico,Doença,2021-11-04 10:45:00,2021-11-06 20:45:00,True
+1121,273,Atestado médico,Cirurgia,2024-11-17 07:00:00,2024-11-18 16:00:00,True
+1122,273,Atestado médico,Cirurgia,2023-06-05 09:45:00,2023-06-07 06:45:00,True
+1123,273,Falta injustificada,Problema pessoal,2023-05-14 07:15:00,2023-05-15 06:15:00,False
+1124,273,Atestado médico,Doença,2024-06-12 09:30:00,2024-06-14 00:30:00,True
+1125,273,Atestado médico,Consulta médica,2023-12-29 09:15:00,2023-12-30 19:15:00,True
+1126,807,Atraso,Problema pessoal,2019-12-01 10:00:00,2019-12-01 13:00:00,False
+1127,807,Atestado médico,Doença,2017-06-04 08:15:00,2017-06-06 23:15:00,True
+1128,807,Atraso,Problema pessoal,2018-03-28 06:15:00,2018-03-28 08:15:00,False
+1129,807,Falta injustificada,Problema pessoal,2022-09-26 07:00:00,2022-09-26 17:00:00,False
+1130,807,Atestado médico,Consulta médica,2024-01-31 06:30:00,2024-02-01 02:30:00,True
+1131,768,Saída antecipada,Consulta médica,2024-01-02 08:45:00,2024-01-02 10:45:00,False
+1132,768,Atraso,Trânsito,2024-04-18 06:30:00,2024-04-18 09:30:00,False
+1133,768,Atestado médico,Doença,2024-06-09 09:30:00,2024-06-11 07:30:00,True
+1134,768,Atestado médico,Consulta médica,2024-09-26 06:45:00,2024-09-28 11:45:00,True
+1135,768,Atestado médico,Consulta médica,2024-06-22 09:30:00,2024-06-25 01:30:00,True
+1136,1117,Atestado médico,Doença,2023-02-14 08:00:00,2023-02-16 21:00:00,True
+1137,1056,Atestado médico,Doença,2023-12-13 07:45:00,2023-12-14 01:45:00,True
+1138,1056,Atestado médico,Cirurgia,2023-09-13 06:15:00,2023-09-16 05:15:00,True
+1139,1056,Atraso,Problema pessoal,2024-03-14 07:45:00,2024-03-14 10:45:00,False
+1140,1056,Saída antecipada,Consulta médica,2024-09-28 09:45:00,2024-09-28 10:45:00,False
+1141,1051,Falta injustificada,Problema pessoal,2024-03-03 06:30:00,2024-03-03 16:30:00,False
+1142,1051,Atraso,Transporte público,2023-11-05 08:45:00,2023-11-05 09:45:00,False
+1143,1051,Atestado médico,Consulta médica,2024-01-10 09:30:00,2024-01-11 21:30:00,True
+1144,1086,Atraso,Transporte público,2023-02-21 09:45:00,2023-02-21 10:45:00,False
+1145,1086,Atestado médico,Doença,2024-07-15 09:30:00,2024-07-17 17:30:00,True
+1146,1086,Atestado médico,Consulta médica,2024-11-10 08:45:00,2024-11-10 19:45:00,True
+1147,1349,Atestado médico,Acidente de trabalho,2023-03-13 06:45:00,2023-03-13 15:45:00,True
+1148,1349,Falta injustificada,Problema pessoal,2023-01-21 09:15:00,2023-01-21 22:15:00,False
+1149,1349,Saída antecipada,Problema familiar,2024-05-24 07:45:00,2024-05-24 10:45:00,False
+1150,988,Atestado médico,Doença,2022-11-24 10:15:00,2022-11-26 04:15:00,True
+1151,988,Atestado médico,Consulta médica,2024-02-24 06:45:00,2024-02-25 07:45:00,True
+1152,988,Saída antecipada,Problema familiar,2022-08-22 07:45:00,2022-08-22 08:45:00,False
+1153,988,Atestado médico,Doença,2018-04-06 08:00:00,2018-04-07 19:00:00,True
+1154,988,Saída antecipada,Consulta médica,2023-11-03 07:30:00,2023-11-03 09:30:00,False
+1155,586,Atraso,Trânsito,2024-07-18 07:45:00,2024-07-18 10:45:00,False
+1156,586,Atestado médico,Doença,2024-09-11 07:15:00,2024-09-11 20:15:00,True
+1157,1162,Atestado médico,Doença,2023-10-17 08:00:00,2023-10-18 13:00:00,True
+1158,1162,Atestado médico,Acidente de trabalho,2024-10-09 08:45:00,2024-10-10 10:45:00,True
+1159,1162,Atestado médico,Doença,2023-11-15 08:00:00,2023-11-16 16:00:00,True
+1160,821,Atestado médico,Cirurgia,2020-05-19 06:45:00,2020-05-22 03:45:00,True
+1161,821,Atraso,Problema pessoal,2016-08-09 10:15:00,2016-08-09 13:15:00,False
+1162,821,Atestado médico,Doença,2022-01-02 10:00:00,2022-01-04 21:00:00,True
+1163,246,Atraso,Trânsito,2016-05-18 08:00:00,2016-05-18 10:00:00,False
+1164,246,Atestado médico,Doença,2024-02-14 07:30:00,2024-02-15 14:30:00,True
+1165,246,Saída antecipada,Mal-estar,2019-07-08 08:45:00,2019-07-08 10:45:00,False
+1166,246,Atraso,Problema pessoal,2019-09-25 10:45:00,2019-09-25 12:45:00,False
+1167,143,Atestado médico,Acidente de trabalho,2022-10-24 06:30:00,2022-10-26 09:30:00,True
+1168,143,Atestado médico,Acidente de trabalho,2024-02-07 06:00:00,2024-02-08 05:00:00,True
+1169,143,Atraso,Problema pessoal,2021-10-22 07:00:00,2021-10-22 10:00:00,False
+1170,143,Atraso,Transporte público,2017-11-08 09:00:00,2017-11-08 11:00:00,False
+1171,143,Falta injustificada,Problema pessoal,2015-12-21 09:00:00,2015-12-22 00:00:00,False
+1172,82,Atestado médico,Cirurgia,2024-01-15 09:30:00,2024-01-17 00:30:00,True
+1173,82,Atestado médico,Consulta médica,2023-09-27 10:30:00,2023-09-29 11:30:00,True
+1174,82,Atestado médico,Doença,2024-07-09 09:00:00,2024-07-09 23:00:00,True
+1175,82,Falta injustificada,Transporte,2024-04-20 07:30:00,2024-04-21 07:30:00,False
+1176,82,Saída antecipada,Problema familiar,2023-12-17 06:30:00,2023-12-17 10:30:00,False
+1177,1256,Atraso,Transporte público,2024-11-16 09:45:00,2024-11-16 11:45:00,False
+1178,1256,Falta injustificada,Problema pessoal,2024-08-20 07:00:00,2024-08-21 00:00:00,False
+1179,1256,Atestado médico,Acidente de trabalho,2024-12-14 09:30:00,2024-12-14 20:30:00,True
+1180,1256,Atestado médico,Acidente de trabalho,2024-09-18 07:15:00,2024-09-21 07:15:00,True
+1181,193,Falta injustificada,Motivo não informado,2018-11-15 08:30:00,2018-11-16 04:30:00,False
+1182,193,Atraso,Trânsito,2023-04-04 07:45:00,2023-04-04 09:45:00,False
+1183,193,Atraso,Trânsito,2017-05-15 09:30:00,2017-05-15 12:30:00,False
+1184,193,Atraso,Trânsito,2016-10-02 06:45:00,2016-10-02 07:45:00,False
+1185,193,Atraso,Trânsito,2018-02-11 07:30:00,2018-02-11 08:30:00,False
+1186,722,Atestado médico,Cirurgia,2024-07-09 08:45:00,2024-07-10 09:45:00,True
+1187,722,Atraso,Problema pessoal,2019-12-17 09:00:00,2019-12-17 10:00:00,False
+1188,722,Falta injustificada,Problema pessoal,2020-04-29 06:30:00,2020-04-30 06:30:00,False
+1189,722,Atraso,Transporte público,2023-07-24 06:00:00,2023-07-24 09:00:00,False
+1190,151,Falta injustificada,Transporte,2024-08-03 09:45:00,2024-08-04 08:45:00,False
+1191,1193,Falta injustificada,Motivo não informado,2024-10-07 10:30:00,2024-10-08 08:30:00,False
+1192,1193,Saída antecipada,Consulta médica,2024-12-26 08:45:00,2024-12-26 10:45:00,False
+1193,1193,Saída antecipada,Problema familiar,2024-12-25 08:15:00,2024-12-25 12:15:00,False
+1194,1193,Falta injustificada,Transporte,2024-09-29 07:00:00,2024-09-29 21:00:00,False
+1195,1193,Atestado médico,Consulta médica,2024-12-18 09:30:00,2024-12-19 22:30:00,True
+1196,972,Atestado médico,Cirurgia,2024-08-25 10:00:00,2024-08-28 05:00:00,True
+1197,972,Atestado médico,Consulta médica,2020-05-05 08:15:00,2020-05-07 07:15:00,True
+1198,972,Falta injustificada,Transporte,2022-06-18 07:30:00,2022-06-18 23:30:00,False
+1199,972,Atestado médico,Acidente de trabalho,2016-09-27 06:45:00,2016-09-28 22:45:00,True
+1200,300,Atraso,Transporte público,2024-07-19 09:30:00,2024-07-19 12:30:00,False
+1201,300,Falta injustificada,Motivo não informado,2021-04-28 06:15:00,2021-04-28 20:15:00,False
+1202,300,Falta injustificada,Transporte,2023-05-27 08:45:00,2023-05-27 18:45:00,False
+1203,954,Atestado médico,Cirurgia,2024-11-09 07:15:00,2024-11-11 04:15:00,True
+1204,954,Atraso,Problema pessoal,2024-10-18 07:45:00,2024-10-18 08:45:00,False
+1205,954,Falta injustificada,Transporte,2024-03-23 09:15:00,2024-03-23 19:15:00,False
+1206,954,Atraso,Transporte público,2024-09-19 06:00:00,2024-09-19 07:00:00,False
+1207,132,Atraso,Trânsito,2016-04-21 08:30:00,2016-04-21 11:30:00,False
+1208,132,Atraso,Trânsito,2020-03-04 10:15:00,2020-03-04 12:15:00,False
+1209,132,Atraso,Problema pessoal,2017-06-18 08:15:00,2017-06-18 10:15:00,False
+1210,132,Atraso,Transporte público,2015-12-21 06:00:00,2015-12-21 09:00:00,False
+1211,132,Falta injustificada,Problema pessoal,2020-10-11 09:30:00,2020-10-12 09:30:00,False
+1212,570,Atraso,Transporte público,2018-02-15 08:30:00,2018-02-15 10:30:00,False
+1213,30,Atestado médico,Cirurgia,2017-03-04 10:15:00,2017-03-06 16:15:00,True
+1214,30,Atraso,Transporte público,2023-05-01 10:15:00,2023-05-01 12:15:00,False
+1215,30,Atraso,Problema pessoal,2017-10-09 06:30:00,2017-10-09 07:30:00,False
+1216,611,Falta injustificada,Transporte,2021-08-14 10:30:00,2021-08-15 06:30:00,False
+1217,611,Atraso,Problema pessoal,2022-12-30 09:15:00,2022-12-30 12:15:00,False
+1218,611,Atestado médico,Acidente de trabalho,2020-01-11 09:15:00,2020-01-14 06:15:00,True
+1219,611,Falta injustificada,Problema pessoal,2024-02-20 07:30:00,2024-02-21 03:30:00,False
+1220,611,Atestado médico,Doença,2024-09-03 10:45:00,2024-09-05 02:45:00,True
+1221,536,Atestado médico,Consulta médica,2023-11-15 07:45:00,2023-11-16 11:45:00,True
+1222,536,Atestado médico,Consulta médica,2023-12-31 06:15:00,2024-01-01 04:15:00,True
+1223,474,Atestado médico,Cirurgia,2024-12-28 07:15:00,2024-12-29 13:15:00,True
+1224,474,Atestado médico,Doença,2023-10-24 10:15:00,2023-10-25 15:15:00,True
+1225,474,Falta injustificada,Motivo não informado,2024-12-25 06:00:00,2024-12-25 19:00:00,False
+1226,474,Atestado médico,Doença,2016-01-05 06:45:00,2016-01-08 01:45:00,True
+1227,474,Atestado médico,Doença,2016-05-03 06:45:00,2016-05-05 15:45:00,True
+1228,979,Falta injustificada,Motivo não informado,2023-01-14 07:30:00,2023-01-15 03:30:00,False
+1229,965,Atestado médico,Consulta médica,2023-08-21 08:30:00,2023-08-22 23:30:00,True
+1230,366,Atestado médico,Doença,2024-09-21 09:30:00,2024-09-23 22:30:00,True
+1231,490,Atraso,Trânsito,2019-10-16 08:45:00,2019-10-16 11:45:00,False
+1232,490,Atestado médico,Doença,2016-08-25 06:15:00,2016-08-25 16:15:00,True
+1233,490,Atestado médico,Cirurgia,2018-04-22 06:30:00,2018-04-24 01:30:00,True
+1234,490,Saída antecipada,Mal-estar,2022-11-09 09:45:00,2022-11-09 10:45:00,False
+1235,490,Atestado médico,Doença,2021-02-23 09:45:00,2021-02-25 23:45:00,True
+1236,582,Falta injustificada,Motivo não informado,2024-12-22 08:30:00,2024-12-22 18:30:00,False
+1237,582,Atraso,Problema pessoal,2024-12-11 08:00:00,2024-12-11 10:00:00,False
+1238,582,Atestado médico,Doença,2024-12-22 10:30:00,2024-12-25 06:30:00,True
+1239,228,Atestado médico,Doença,2023-10-30 10:15:00,2023-11-02 01:15:00,True
+1240,285,Atestado médico,Acidente de trabalho,2024-08-06 07:45:00,2024-08-08 18:45:00,True
+1241,285,Falta injustificada,Transporte,2024-05-01 06:15:00,2024-05-02 03:15:00,False
+1242,285,Atestado médico,Doença,2024-05-14 10:45:00,2024-05-15 03:45:00,True
+1243,285,Atestado médico,Acidente de trabalho,2024-09-13 09:15:00,2024-09-15 15:15:00,True
+1244,660,Atraso,Problema pessoal,2023-03-28 09:00:00,2023-03-28 12:00:00,False
+1245,660,Atestado médico,Consulta médica,2018-05-23 06:15:00,2018-05-25 21:15:00,True
+1246,660,Atraso,Transporte público,2023-03-28 10:15:00,2023-03-28 12:15:00,False
+1247,660,Falta injustificada,Motivo não informado,2024-05-06 06:30:00,2024-05-06 18:30:00,False
+1248,1395,Atraso,Transporte público,2024-08-20 10:30:00,2024-08-20 11:30:00,False
+1249,1189,Atestado médico,Acidente de trabalho,2024-11-09 06:15:00,2024-11-12 04:15:00,True
+1250,1189,Atestado médico,Consulta médica,2024-12-19 06:00:00,2024-12-20 08:00:00,True
+1251,1189,Atestado médico,Cirurgia,2024-01-23 09:30:00,2024-01-24 15:30:00,True
+1252,1189,Falta injustificada,Transporte,2024-07-15 08:00:00,2024-07-16 06:00:00,False
+1253,1167,Atraso,Transporte público,2024-09-16 08:30:00,2024-09-16 09:30:00,False
+1254,1322,Atraso,Transporte público,2024-07-21 08:30:00,2024-07-21 10:30:00,False
+1255,787,Atestado médico,Consulta médica,2017-12-10 10:15:00,2017-12-11 10:15:00,True
+1256,737,Atestado médico,Doença,2018-10-29 06:00:00,2018-10-31 17:00:00,True
+1257,737,Atestado médico,Acidente de trabalho,2023-03-23 08:00:00,2023-03-26 02:00:00,True
+1258,737,Falta injustificada,Motivo não informado,2021-09-30 09:15:00,2021-10-01 09:15:00,False
+1259,1286,Saída antecipada,Mal-estar,2024-12-31 08:00:00,2024-12-31 09:00:00,False
+1260,1286,Falta injustificada,Transporte,2024-12-30 07:30:00,2024-12-31 05:30:00,False
+1261,1108,Falta injustificada,Problema pessoal,2024-09-18 09:30:00,2024-09-18 17:30:00,False
+1262,1108,Atestado médico,Doença,2024-12-18 08:00:00,2024-12-19 03:00:00,True
+1263,184,Atestado médico,Doença,2024-04-27 07:45:00,2024-04-28 04:45:00,True
+1264,764,Atestado médico,Cirurgia,2023-10-26 06:30:00,2023-10-27 19:30:00,True
+1265,27,Falta injustificada,Transporte,2024-12-01 07:00:00,2024-12-01 16:00:00,False
+1266,27,Atestado médico,Cirurgia,2024-12-30 08:00:00,2024-12-30 16:00:00,True
+1267,27,Saída antecipada,Problema familiar,2024-11-28 10:30:00,2024-11-28 13:30:00,False
+1268,27,Atraso,Trânsito,2024-12-02 10:45:00,2024-12-02 12:45:00,False
+1269,229,Atestado médico,Consulta médica,2022-11-29 08:15:00,2022-12-01 00:15:00,True
+1270,229,Atestado médico,Cirurgia,2019-08-02 09:00:00,2019-08-03 11:00:00,True
+1271,229,Saída antecipada,Consulta médica,2021-10-10 10:00:00,2021-10-10 12:00:00,False
+1272,229,Saída antecipada,Mal-estar,2019-01-30 06:30:00,2019-01-30 09:30:00,False
+1273,229,Falta injustificada,Problema pessoal,2024-08-01 10:45:00,2024-08-02 01:45:00,False
+1274,179,Falta injustificada,Problema pessoal,2021-03-14 08:45:00,2021-03-15 00:45:00,False
+1275,179,Atestado médico,Consulta médica,2022-08-04 07:45:00,2022-08-04 22:45:00,True
+1276,886,Atraso,Problema pessoal,2023-10-13 06:45:00,2023-10-13 08:45:00,False
+1277,886,Falta injustificada,Transporte,2021-05-10 08:30:00,2021-05-11 08:30:00,False
+1278,886,Falta injustificada,Problema pessoal,2020-11-18 08:15:00,2020-11-19 04:15:00,False
+1279,886,Saída antecipada,Mal-estar,2022-03-29 09:15:00,2022-03-29 10:15:00,False
+1280,897,Atestado médico,Cirurgia,2024-04-04 08:00:00,2024-04-06 18:00:00,True
+1281,897,Atestado médico,Acidente de trabalho,2023-09-29 06:30:00,2023-10-01 16:30:00,True
+1282,897,Falta injustificada,Transporte,2022-10-17 06:00:00,2022-10-18 00:00:00,False
+1283,292,Falta injustificada,Problema pessoal,2024-02-21 08:00:00,2024-02-21 19:00:00,False
+1284,292,Atraso,Trânsito,2018-01-08 06:45:00,2018-01-08 09:45:00,False
+1285,292,Saída antecipada,Consulta médica,2023-10-29 06:15:00,2023-10-29 09:15:00,False
+1286,212,Atraso,Transporte público,2024-09-29 09:00:00,2024-09-29 12:00:00,False
+1287,212,Atraso,Trânsito,2024-09-04 06:45:00,2024-09-04 09:45:00,False
+1288,212,Atraso,Trânsito,2024-03-25 08:00:00,2024-03-25 11:00:00,False
+1289,960,Saída antecipada,Consulta médica,2023-12-09 07:45:00,2023-12-09 10:45:00,False
+1290,960,Atraso,Problema pessoal,2024-07-23 06:00:00,2024-07-23 07:00:00,False
+1291,834,Atraso,Problema pessoal,2022-04-09 06:30:00,2022-04-09 07:30:00,False
+1292,834,Atestado médico,Consulta médica,2023-12-07 10:30:00,2023-12-10 02:30:00,True
+1293,834,Atraso,Problema pessoal,2023-11-22 06:45:00,2023-11-22 08:45:00,False
+1294,834,Falta injustificada,Problema pessoal,2022-07-19 09:15:00,2022-07-19 21:15:00,False
+1295,904,Atestado médico,Doença,2020-10-12 10:30:00,2020-10-12 21:30:00,True
+1296,904,Saída antecipada,Mal-estar,2017-07-20 06:00:00,2017-07-20 10:00:00,False
+1297,904,Atestado médico,Consulta médica,2020-03-22 06:15:00,2020-03-23 05:15:00,True
+1298,904,Falta injustificada,Problema pessoal,2018-03-24 06:15:00,2018-03-25 03:15:00,False
+1299,1045,Atestado médico,Acidente de trabalho,2016-03-18 06:30:00,2016-03-19 02:30:00,True
+1300,572,Saída antecipada,Problema familiar,2022-04-06 10:15:00,2022-04-06 13:15:00,False
+1301,572,Atestado médico,Consulta médica,2019-07-22 10:30:00,2019-07-23 12:30:00,True
+1302,576,Atestado médico,Doença,2023-07-24 06:45:00,2023-07-27 04:45:00,True
+1303,1163,Saída antecipada,Consulta médica,2024-12-11 06:45:00,2024-12-11 10:45:00,False
+1304,1163,Saída antecipada,Mal-estar,2023-04-22 06:45:00,2023-04-22 10:45:00,False
+1305,1163,Atestado médico,Doença,2023-10-26 09:30:00,2023-10-27 09:30:00,True
+1306,1163,Atraso,Trânsito,2024-12-30 07:30:00,2024-12-30 09:30:00,False
+1307,1163,Atestado médico,Acidente de trabalho,2023-10-09 06:00:00,2023-10-11 16:00:00,True
+1308,877,Atestado médico,Consulta médica,2021-12-27 08:00:00,2021-12-28 19:00:00,True
+1309,877,Falta injustificada,Problema pessoal,2024-10-04 06:00:00,2024-10-05 05:00:00,False
+1310,877,Atestado médico,Cirurgia,2021-11-14 08:15:00,2021-11-16 18:15:00,True
+1311,877,Falta injustificada,Motivo não informado,2022-09-09 10:30:00,2022-09-09 23:30:00,False
+1312,1228,Falta injustificada,Motivo não informado,2024-08-25 10:15:00,2024-08-26 01:15:00,False
+1313,1228,Atraso,Transporte público,2024-03-09 06:00:00,2024-03-09 07:00:00,False
+1314,1228,Atraso,Trânsito,2024-07-10 06:45:00,2024-07-10 09:45:00,False
+1315,1228,Falta injustificada,Motivo não informado,2023-09-24 10:45:00,2023-09-25 10:45:00,False
+1316,1228,Atestado médico,Doença,2023-12-08 06:00:00,2023-12-10 15:00:00,True
+1317,1326,Atestado médico,Consulta médica,2023-05-15 08:30:00,2023-05-18 02:30:00,True
+1318,1326,Atestado médico,Cirurgia,2024-04-04 10:15:00,2024-04-05 05:15:00,True
+1319,1326,Falta injustificada,Transporte,2024-07-15 08:15:00,2024-07-16 04:15:00,False
+1320,1326,Falta injustificada,Motivo não informado,2024-07-11 07:00:00,2024-07-11 19:00:00,False
+1321,1336,Atestado médico,Consulta médica,2022-07-15 08:45:00,2022-07-18 03:45:00,True
+1322,1336,Atraso,Problema pessoal,2022-10-22 06:45:00,2022-10-22 07:45:00,False
+1323,1336,Falta injustificada,Problema pessoal,2023-01-03 07:00:00,2023-01-03 20:00:00,False
+1324,1336,Falta injustificada,Transporte,2023-01-16 06:15:00,2023-01-16 16:15:00,False
+1325,594,Saída antecipada,Mal-estar,2024-12-31 06:45:00,2024-12-31 07:45:00,False
+1326,594,Atraso,Problema pessoal,2017-03-31 09:00:00,2017-03-31 10:00:00,False
+1327,594,Atestado médico,Consulta médica,2022-03-12 08:30:00,2022-03-13 02:30:00,True
+1328,449,Atraso,Problema pessoal,2024-01-23 09:45:00,2024-01-23 10:45:00,False
+1329,449,Atraso,Trânsito,2021-12-30 10:00:00,2021-12-30 13:00:00,False
+1330,449,Falta injustificada,Problema pessoal,2024-12-31 07:45:00,2024-12-31 21:45:00,False
+1331,449,Falta injustificada,Problema pessoal,2023-04-09 07:45:00,2023-04-09 20:45:00,False
+1332,449,Atraso,Transporte público,2021-09-19 08:00:00,2021-09-19 11:00:00,False
+1333,875,Saída antecipada,Consulta médica,2017-09-10 09:15:00,2017-09-10 10:15:00,False
+1334,334,Falta injustificada,Motivo não informado,2024-02-12 08:15:00,2024-02-12 23:15:00,False
+1335,1018,Atraso,Trânsito,2019-03-08 08:00:00,2019-03-08 10:00:00,False
+1336,1018,Atestado médico,Acidente de trabalho,2020-11-20 07:00:00,2020-11-20 23:00:00,True
+1337,1091,Saída antecipada,Problema familiar,2024-07-26 06:15:00,2024-07-26 07:15:00,False
+1338,1091,Falta injustificada,Transporte,2024-08-01 06:30:00,2024-08-01 18:30:00,False
+1339,1091,Atestado médico,Consulta médica,2024-06-22 09:45:00,2024-06-24 14:45:00,True
+1340,1091,Atraso,Trânsito,2024-06-08 07:30:00,2024-06-08 10:30:00,False
+1341,1247,Falta injustificada,Motivo não informado,2023-11-19 06:45:00,2023-11-20 00:45:00,False
+1342,1247,Atraso,Transporte público,2023-03-08 09:15:00,2023-03-08 10:15:00,False
+1343,975,Atestado médico,Consulta médica,2022-03-14 09:45:00,2022-03-16 14:45:00,True
+1344,558,Saída antecipada,Consulta médica,2024-10-31 07:15:00,2024-10-31 08:15:00,False
+1345,558,Atraso,Problema pessoal,2023-10-12 10:00:00,2023-10-12 12:00:00,False
+1346,558,Atraso,Problema pessoal,2023-07-14 09:30:00,2023-07-14 11:30:00,False
+1347,558,Atraso,Trânsito,2023-10-09 10:15:00,2023-10-09 11:15:00,False
+1348,1059,Atestado médico,Acidente de trabalho,2023-05-25 10:45:00,2023-05-27 20:45:00,True
+1349,513,Falta injustificada,Motivo não informado,2021-02-14 06:45:00,2021-02-15 05:45:00,False
+1350,513,Falta injustificada,Motivo não informado,2022-12-17 09:30:00,2022-12-18 06:30:00,False
+1351,186,Atestado médico,Doença,2019-05-20 07:45:00,2019-05-21 10:45:00,True
+1352,186,Falta injustificada,Transporte,2024-02-07 09:30:00,2024-02-08 04:30:00,False
+1353,186,Falta injustificada,Transporte,2018-04-21 08:30:00,2018-04-21 17:30:00,False
+1354,186,Atestado médico,Cirurgia,2019-06-23 07:30:00,2019-06-24 15:30:00,True
+1355,1273,Atestado médico,Acidente de trabalho,2022-03-12 08:45:00,2022-03-13 13:45:00,True
+1356,1273,Atestado médico,Consulta médica,2023-02-03 09:15:00,2023-02-06 00:15:00,True
+1357,1124,Falta injustificada,Motivo não informado,2024-09-26 07:45:00,2024-09-26 19:45:00,False
+1358,551,Saída antecipada,Mal-estar,2023-06-03 08:30:00,2023-06-03 10:30:00,False
+1359,551,Falta injustificada,Transporte,2024-04-15 10:00:00,2024-04-16 09:00:00,False
+1360,551,Saída antecipada,Mal-estar,2024-11-06 10:00:00,2024-11-06 14:00:00,False
+1361,925,Atraso,Problema pessoal,2020-02-23 06:45:00,2020-02-23 08:45:00,False
+1362,925,Atestado médico,Acidente de trabalho,2019-05-05 07:30:00,2019-05-08 01:30:00,True
+1363,1076,Atraso,Problema pessoal,2022-05-13 08:15:00,2022-05-13 09:15:00,False
+1364,1076,Atestado médico,Consulta médica,2024-11-12 06:15:00,2024-11-12 23:15:00,True
+1365,472,Atraso,Transporte público,2024-11-13 09:45:00,2024-11-13 10:45:00,False
+1366,13,Saída antecipada,Problema familiar,2022-02-11 09:45:00,2022-02-11 12:45:00,False
+1367,13,Atestado médico,Cirurgia,2022-06-21 10:30:00,2022-06-23 12:30:00,True
+1368,13,Saída antecipada,Problema familiar,2020-08-28 09:30:00,2020-08-28 13:30:00,False
+1369,1005,Atestado médico,Cirurgia,2023-06-12 09:15:00,2023-06-14 04:15:00,True
+1370,1005,Falta injustificada,Motivo não informado,2024-03-24 08:30:00,2024-03-24 16:30:00,False
+1371,1005,Atestado médico,Doença,2024-11-14 08:30:00,2024-11-15 03:30:00,True
+1372,1164,Falta injustificada,Problema pessoal,2024-09-11 07:30:00,2024-09-12 02:30:00,False
+1373,1164,Atestado médico,Cirurgia,2023-11-15 09:15:00,2023-11-16 07:15:00,True
+1374,1164,Atraso,Trânsito,2023-01-23 09:30:00,2023-01-23 10:30:00,False
+1375,39,Atestado médico,Doença,2023-04-12 07:45:00,2023-04-13 06:45:00,True
+1376,39,Saída antecipada,Problema familiar,2022-09-05 08:15:00,2022-09-05 10:15:00,False
+1377,774,Saída antecipada,Consulta médica,2024-01-14 08:30:00,2024-01-14 10:30:00,False
+1378,774,Atraso,Trânsito,2024-03-31 10:45:00,2024-03-31 11:45:00,False
+1379,780,Atestado médico,Doença,2015-09-30 10:00:00,2015-10-03 09:00:00,True
+1380,780,Saída antecipada,Problema familiar,2017-04-14 07:00:00,2017-04-14 08:00:00,False
+1381,780,Atestado médico,Cirurgia,2016-06-12 10:30:00,2016-06-14 10:30:00,True
+1382,780,Falta injustificada,Problema pessoal,2024-07-22 08:15:00,2024-07-23 05:15:00,False
+1383,786,Atraso,Transporte público,2021-12-02 09:00:00,2021-12-02 10:00:00,False
+1384,786,Atestado médico,Consulta médica,2024-01-22 06:45:00,2024-01-24 09:45:00,True
+1385,786,Atraso,Trânsito,2021-09-02 09:45:00,2021-09-02 11:45:00,False
+1386,786,Falta injustificada,Problema pessoal,2022-09-01 08:45:00,2022-09-01 22:45:00,False
+1387,786,Falta injustificada,Motivo não informado,2021-01-18 08:00:00,2021-01-18 17:00:00,False
+1388,740,Atraso,Transporte público,2022-04-13 06:00:00,2022-04-13 08:00:00,False
+1389,740,Atestado médico,Doença,2016-08-31 06:15:00,2016-09-03 03:15:00,True
+1390,740,Atraso,Trânsito,2024-06-09 07:00:00,2024-06-09 09:00:00,False
+1391,537,Atestado médico,Consulta médica,2017-05-09 09:00:00,2017-05-11 07:00:00,True
+1392,537,Atestado médico,Doença,2024-08-19 07:45:00,2024-08-20 02:45:00,True
+1393,49,Saída antecipada,Consulta médica,2023-01-13 06:15:00,2023-01-13 10:15:00,False
+1394,49,Atraso,Transporte público,2024-06-19 07:45:00,2024-06-19 08:45:00,False
+1395,49,Saída antecipada,Consulta médica,2024-02-29 07:45:00,2024-02-29 09:45:00,False
+1396,49,Atestado médico,Acidente de trabalho,2024-03-15 08:15:00,2024-03-16 22:15:00,True
