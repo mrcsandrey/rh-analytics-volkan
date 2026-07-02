@@ -171,10 +171,10 @@ EXECUTE FUNCTION registrar_promocao();
 
 | Tecnologia | Uso |
 |---|---|
-| **PostgreSQL 18** | SGBD principal |
-| **DBeaver** | Interface de banco de dados |
-| **Python** | Geração dos dados fictícios (Faker, csv) |
-| **SQL** | Modelagem, carga e análise |
+| **PostgreSQL 18** | SGBD principal — modelagem, carga e análise |
+| **pgAdmin** | Interface gráfica para execução dos scripts |
+
+| **SQL** | DDL, DML, queries analíticas e trigger |
 
 ---
 
